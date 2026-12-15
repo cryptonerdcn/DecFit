@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">DecFit</title>
+  <path fill="#ff6746" d="M12 10h48a54 54 0 0 1 0 108H12z"/>
+  <path fill="#142033" d="M12 28h48a36 36 0 0 1 0 72H12z"/>
+  <path fill="#fff9f1" d="m31 42 23 22-23 22-8-8 15-14-15-14z"/>
+  <path fill="#ff7956" d="M54 75h23v10H54z"/>
+</svg>

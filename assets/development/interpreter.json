@@ -1,0 +1,10 @@
+{
+  "version": "3.12.16",
+  "build": "20261026",
+  "platform": "macos-arm64",
+  "source": "https://github.com/astral-sh/python-build-standalone/releases/download/20261026/cpython-3.12.16%2B20261026-aarch64-apple-darwin-install_only_stripped.tar.gz",
+  "executable_sha256": "7a427de7a538c033f821bae69d18dba1fcf01e1947f8fdfece0d9654f680a787",
+  "restoration": "Fixed verified precompiled distribution; keep previous interpreters and recreate each reference venv from its current lock.",
+  "archive_sha256": "353d5f1b4fd2715e7053f12f068435d5bbad16b91e057006b5d01e0925709a7e",
+  "archive_size": 25035343
+}

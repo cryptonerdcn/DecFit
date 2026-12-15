@@ -1,0 +1,65 @@
+{
+  "version": "14.44.35211.0",
+  "platform": "windows",
+  "architecture": "x86_64",
+  "source": "Microsoft Visual C++ Redistributable 14.44.35211.0 x64; unchanged runtime DLL bytes extracted from the official signed fixed package",
+  "license": "Microsoft Visual Studio Distributable Code",
+  "files": {
+    "concrt140.dll": {
+      "size": 324208,
+      "sha256": "2405355f0a58067b258f8df33c327e3a3d716eaac5a3a5aebb757842d85bd376"
+    },
+    "msvcp140.dll": {
+      "size": 557728,
+      "sha256": "0f885b509a685d2bbfa652fed26b5fb31d88fbdab0a978c641d1c7b8aa460aa9"
+    },
+    "msvcp140_1.dll": {
+      "size": 35952,
+      "sha256": "bfad5aef4c63a669e3c140655cdfdf395b6c979b400a447bd5dcb65ed8826c3d"
+    },
+    "msvcp140_2.dll": {
+      "size": 280200,
+      "sha256": "3ea06f0ee098b4823cb79599df3780e7f23cce52c19aac31d2a0d47efe33a5e9"
+    },
+    "vcruntime140.dll": {
+      "size": 124544,
+      "sha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066"
+    },
+    "vcruntime140_1.dll": {
+      "size": 49792,
+      "sha256": "1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f"
+    },
+    "vcomp140.dll": {
+      "size": 193152,
+      "sha256": "55aba23cdcd6484fbb06f4155b8ca75adfce7a881f10afd0c49457165e677164"
+    }
+  },
+  "source_distribution": {
+    "version": "14.44.35211.0",
+    "url": "https://download.visualstudio.microsoft.com/download/pr/73aabf2e-9532-4f68-99f7-3247081a619c/CC0FF0EB1DC3F5188AE6300FAEF32BF5BEEBA4BDD6E8E445A9184072096B713B/VC_redist.x64.exe",
+    "size": 25635768,
+    "sha256": "cc0ff0eb1dc3f5188ae6300faef32bf5beeba4bdd6e8e445a9184072096b713b",
+    "winget_manifest_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/3956ea1dc1086c62fa6d2d05484952caee010646/manifests/m/Microsoft/VCRedist/2015%2B/x64/14.44.35211.0/Microsoft.VCRedist.2015%2B.x64.installer.yaml",
+    "winget_commit": "3956ea1dc1086c62fa6d2d05484952caee010646",
+    "winget_manifest_sha256": "de0d58bf1227acee24c6a920f31fc0f3f922d263725ccfec2bc5fe7553875f60",
+    "payload_container": "a12",
+    "payload_architecture": "AMD64",
+    "extraction": "CAB data only; installer and MSI programs are not executed"
+  },
+  "publisher_verification": {
+    "method": "Windows Get-AuthenticodeSignature; each exact pinned EXE/DLL returned Valid",
+    "package_signer_thumbprint": "8F985BE8FD256085C90A95D3C74580511A1DB975",
+    "file_signer_thumbprints": {
+      "concrt140.dll": "81915C173D7FFCBF49EAA8CF7594696B29A035E1",
+      "msvcp140.dll": "667BBA1E1F478221AA65DE4F75187A751B03A453",
+      "msvcp140_1.dll": "81915C173D7FFCBF49EAA8CF7594696B29A035E1",
+      "msvcp140_2.dll": "EC5F0D7EE2327688384B4FDF5D7633553A0D055F",
+      "vcruntime140.dll": "667BBA1E1F478221AA65DE4F75187A751B03A453",
+      "vcruntime140_1.dll": "667BBA1E1F478221AA65DE4F75187A751B03A453",
+      "vcomp140.dll": "EC5F0D7EE2327688384B4FDF5D7633553A0D055F"
+    },
+    "pe_file_version": "14.44.35211.0"
+  },
+  "license_source": "https://learn.microsoft.com/en-us/visualstudio/releases/2022/redistribution",
+  "license_conditions": "Unmodified redistribution by licensed Visual Studio users, subject to the applicable Microsoft Software License Terms"
+}

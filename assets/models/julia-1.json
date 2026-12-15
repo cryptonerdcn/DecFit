@@ -1,0 +1,82 @@
+{
+  "id": "julia-1-gguf-q8-cpu",
+  "repo": "ggml-org/Julia-1-GGUF",
+  "revision": "1e6b48a6983d7467f8eedc2cb0d21267b5fc052d",
+  "assets": [
+    {
+      "name": "Julia-1-Q8_0.gguf",
+      "size": 168166496,
+      "sha256": "1ea6a7e87156eeeda88cb7a36a61265b37ba7b993897b7289b99aea5b5e47069",
+      "kind": "gguf",
+      "url": "https://huggingface.co/ggml-org/Julia-1-GGUF/resolve/1e6b48a6983d7467f8eedc2cb0d21267b5fc052d/Julia-1-Q8_0.gguf?download=true"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 34363188,
+      "sha256": "609d8f4c067cd3950f88594c5a802616cea245823836ef5848ee4fc40aab5b6f",
+      "kind": "tokenizer",
+      "url": "https://huggingface.co/SupersonicLabs/Julia-1/resolve/a85b127321d580d65176c89ced8273f305745d85/tokenizer/tokenizer.json?download=true"
+    },
+    {
+      "name": "README.md",
+      "size": 13679,
+      "sha256": "bc46a6785ddbae32b769591841954393510b073f148aa9f7e4fced5a1bba9a81",
+      "kind": "metadata",
+      "url": "https://huggingface.co/SupersonicLabs/Julia-1/resolve/a85b127321d580d65176c89ced8273f305745d85/README.md?download=true"
+    },
+    {
+      "name": "notices/Apache-2.0.txt",
+      "size": 10745,
+      "sha256": "8489ebe7c8abe903fcdaace4080ef1660bba98ea44c8007923bfb91777945e37",
+      "kind": "metadata"
+    },
+    {
+      "name": "notices/DISTRIBUTION_TERMS.md",
+      "size": 916,
+      "sha256": "5c5cad900f4bebac77b4fc6f068cc815c72d31244db5dfea1ba1395c289a6add",
+      "kind": "metadata"
+    },
+    {
+      "name": "notices/GEMMA_PROHIBITED_USE_POLICY.html",
+      "size": 4636,
+      "sha256": "7e50ae0c7a6386ab51d36aa868e1d20a4fb28cbcab38778a5dbdac6a445f5a96",
+      "kind": "metadata"
+    },
+    {
+      "name": "notices/GEMMA_TERMS.html",
+      "size": 13510,
+      "sha256": "01ccbe2f6504a6a1364db0e5d6d91ed37309435229c322a29b20ee5daebebc1a",
+      "kind": "metadata"
+    },
+    {
+      "name": "notices/Gemma-Notice.txt",
+      "size": 97,
+      "sha256": "66f856d7da72797f528fca46b7c80634ab481f917bfe020960e123d84b19f75f",
+      "kind": "metadata"
+    },
+    {
+      "name": "notices/NOTICE.txt",
+      "size": 1916,
+      "sha256": "7a5507a678a7084a8dad64f2818e3ec82026d061a11f183042e36ed8e83b98db",
+      "kind": "metadata"
+    },
+    {
+      "name": "notices/SOURCE_PROVENANCE.json",
+      "size": 1109,
+      "sha256": "e0b41e3d3cb26367fb885707ad96a985c786f8a8ed6536804b4494b531b0bb5d",
+      "kind": "metadata"
+    },
+    {
+      "name": "notices/mmBERT-MIT.txt",
+      "size": 1185,
+      "sha256": "994e343578372503d3b097c96ca32be40620ea334d48020daa1dde85d350e4ba",
+      "kind": "metadata"
+    },
+    {
+      "name": "notices/mmBERT-small-README.md",
+      "size": 29646,
+      "sha256": "a56c26f251c188a1c0b783fcddb461e78f754b61ee948975fafbb2b77c863353",
+      "kind": "metadata"
+    }
+  ]
+}

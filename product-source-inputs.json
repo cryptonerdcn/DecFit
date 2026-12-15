@@ -1,0 +1,61 @@
+{
+  "schema_version": 2,
+  "scope": "Conservative target product inputs; whole source files, declared features and embedded assets. Package licenses and the full maintainer snapshot have separate identities.",
+  "roots": [
+    "src",
+    "assets",
+    "licenses",
+    ".cargo"
+  ],
+  "exclude_subtrees": [
+    "assets/development",
+    "assets/security"
+  ],
+  "files": [
+    "Cargo.toml",
+    "Cargo.lock",
+    "build.rs",
+    "product-source-inputs.json",
+    "assets/security/revoked-assets.json",
+    "assets/security/rust-toolchain.json",
+    "licenses/llama-cpp-MIT.txt"
+  ],
+  "optional_files": [
+    "rust-toolchain",
+    "rust-toolchain.toml"
+  ],
+  "target_exclude_subtrees": {
+    "aarch64-apple-darwin": [
+      "licenses",
+      "src/runtime/linux.rs",
+      "src/runtime/windows.rs",
+      "src/worker_sandbox/linux.rs",
+      "src/worker_sandbox/windows.rs",
+      "src/safe_fs/windows.rs",
+      "src/resources_linux.rs",
+      "src/process_identity/service/linux.rs"
+    ],
+    "x86_64-unknown-linux-gnu": [
+      "licenses",
+      "src/runtime/macos.rs",
+      "src/runtime/windows.rs",
+      "src/worker_sandbox/macos.rs",
+      "src/worker_sandbox/macos_lifetime.rs",
+      "src/worker_sandbox/windows.rs",
+      "src/safe_fs/windows.rs",
+      "src/resources_macos.rs"
+    ],
+    "x86_64-pc-windows-msvc": [
+      "licenses",
+      "src/runtime/linux.rs",
+      "src/runtime/macos.rs",
+      "src/worker_sandbox/linux.rs",
+      "src/worker_sandbox/macos.rs",
+      "src/worker_sandbox/macos_lifetime.rs",
+      "src/safe_fs/unix.rs",
+      "src/resources_linux.rs",
+      "src/resources_macos.rs",
+      "src/process_identity/service"
+    ]
+  }
+}

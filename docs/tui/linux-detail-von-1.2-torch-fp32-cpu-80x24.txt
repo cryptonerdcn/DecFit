@@ -1,0 +1,24 @@
+┌ DecFit - local decision models ──────────────────────────────────────────────┐
+│Intel N100 (sample) | RAM 15 GiB | disk 120 GiB | device cpu                  │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│1 Browse  2 Detail  3 Deploy  4 Service  5 Help                               │
+│Balanced decision any | All | Search:                                         │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Model detail - evidence before ranking ──────────────────────────────────────┐
+│MODEL: von-1.2-torch-fp32-cpu                                                 │
+│PRIMITIVES: choice,noul,score | INPUT: text                                   │
+│DECFIT: ONE-CLICK | FIT: READY                                                │
+│DEVICE: cpu | PRECISION: FP32                                                 │
+│AUTO: process swap observed on N100; swap-free capacity unverified; manual    │
+│selection available                                                           │
+│LIMITS: context unknown / row unknown tokens; head unknown / question unknown │
+│/ option unknown tokens; questions unknown; options unknown; unknown          │
+│LANGUAGE: en                                                                  │
+│TASK SUITE: unmeasured; general quality unknown                               │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Status ──────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                    │
+│Enter deployment  v plan  i import  j/k move  Esc browse  q quit              │
+└──────────────────────────────────────────────────────────────────────────────┘

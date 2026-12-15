@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "id": "rust-toolchain-1.99.1",
+  "version": "1.99.1",
+  "source_commit": "58cf8f9c35b355199727627d07ae34a4e2846d67",
+  "cargo_source_commit": "5f94df4789f005f9a352888e8355ffc645b7ed0e",
+  "distribution_issuer": "Rust Project",
+  "distribution_manifest": {
+    "url": "https://static.rust-lang.org/dist/channel-rust-1.99.1.toml",
+    "sha256": "fb152be80975c194aa5fc684b2aec3a6e14e2b855efe2faa4e5f8ae6e590f463",
+    "sha256_url": "https://static.rust-lang.org/dist/channel-rust-1.99.1.toml.sha256",
+    "date": "2026-10-15"
+  },
+  "targets": {
+    "aarch64-apple-darwin": {
+      "rustc": {
+        "release": "1.99.1",
+        "source_commit": "58cf8f9c35b355199727627d07ae34a4e2846d67",
+        "archive": "rustc-1.99.1-aarch64-apple-darwin.tar.xz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rustc-1.99.1-aarch64-apple-darwin.tar.xz",
+        "sha256": "23948a0a9c162fd2952defb3fb0462c44e8fcfd1a4ab8a274a1e1bdb2cf810a3"
+      },
+      "cargo": {
+        "release": "1.99.1",
+        "source_commit": "5f94df4789f005f9a352888e8355ffc645b7ed0e",
+        "archive": "cargo-1.99.1-aarch64-apple-darwin.tar.xz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/cargo-1.99.1-aarch64-apple-darwin.tar.xz",
+        "sha256": "685e563d94db1f003ffa5f5831439eec02569b9950b69867953c8213269c1eaf",
+        "package_version": "0.100.0"
+      },
+      "rust_std": {
+        "release": "1.99.1",
+        "source_commit": "58cf8f9c35b355199727627d07ae34a4e2846d67",
+        "archive": "rust-std-1.99.1-aarch64-apple-darwin.tar.xz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rust-std-1.99.1-aarch64-apple-darwin.tar.xz",
+        "sha256": "fe79d6ab5a0321de26463999d8c112b8ad3eafbcbcf822d66a2300b45dde1031"
+      },
+      "rustfmt": {
+        "release": "1.10.0",
+        "source_commit": "58cf8f9c35b355199727627d07ae34a4e2846d67",
+        "archive": "rustfmt-1.99.1-aarch64-apple-darwin.tar.xz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rustfmt-1.99.1-aarch64-apple-darwin.tar.xz",
+        "sha256": "8b80dda570f140ee9ced8799294e812bba847a025f185bae4cba85a2ba235570"
+      },
+      "full_distribution": {
+        "archive": "rust-1.99.1-aarch64-apple-darwin.tar.xz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rust-1.99.1-aarch64-apple-darwin.tar.xz",
+        "sha256": "30976378b6aaefd1861ba475905c6ba22a44c981418ce52285006af26337f98c"
+      }
+    },
+    "x86_64-unknown-linux-gnu": {
+      "rustc": {
+        "release": "1.99.1",
+        "source_commit": "58cf8f9c35b355199727627d07ae34a4e2846d67",
+        "archive": "rustc-1.99.1-x86_64-unknown-linux-gnu.tar.xz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rustc-1.99.1-x86_64-unknown-linux-gnu.tar.xz",
+        "sha256": "2ff05ff9c08a90861e7f6e4065b40a8b87463b4576186fd613871c3e37f2091f"
+      },
+      "cargo": {
+        "release": "1.99.1",
+        "source_commit": "5f94df4789f005f9a352888e8355ffc645b7ed0e",
+        "archive": "cargo-1.99.1-x86_64-unknown-linux-gnu.tar.xz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/cargo-1.99.1-x86_64-unknown-linux-gnu.tar.xz",
+        "sha256": "53f3521949404d595efb06a55c12c5658d4ed1c75566f33d3d514eaebe70bd8a",
+        "package_version": "0.100.0"
+      },
+      "rust_std": {
+        "release": "1.99.1",
+        "source_commit": "58cf8f9c35b355199727627d07ae34a4e2846d67",
+        "archive": "rust-std-1.99.1-x86_64-unknown-linux-gnu.tar.xz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rust-std-1.99.1-x86_64-unknown-linux-gnu.tar.xz",
+        "sha256": "109b074225bf5b9ea3820890876bfdf4ed161adbfaf94b2b4b5984c85ee5d958"
+      },
+      "rustfmt": {
+        "release": "1.10.0",
+        "source_commit": "58cf8f9c35b355199727627d07ae34a4e2846d67",
+        "archive": "rustfmt-1.99.1-x86_64-unknown-linux-gnu.tar.xz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rustfmt-1.99.1-x86_64-unknown-linux-gnu.tar.xz",
+        "sha256": "e3b36c4c7ec3486c059d8067ff48787676612007123aad7a4e8ec12c48ee9ba2"
+      },
+      "full_distribution": {
+        "archive": "rust-1.99.1-x86_64-unknown-linux-gnu.tar.xz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rust-1.99.1-x86_64-unknown-linux-gnu.tar.xz",
+        "sha256": "231fcae47ee950621374725b5fc3b5441d2fbda2955ac45dd7dc816d8876cfe7"
+      }
+    },
+    "x86_64-pc-windows-msvc": {
+      "rustc": {
+        "release": "1.99.1",
+        "source_commit": "58cf8f9c35b355199727627d07ae34a4e2846d67",
+        "archive": "rustc-1.99.1-x86_64-pc-windows-msvc.tar.xz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rustc-1.99.1-x86_64-pc-windows-msvc.tar.xz",
+        "sha256": "7da83c2af1f209606b0160f25174d2867c7c7b73667c32c9e5fbcef4f5f45348"
+      },
+      "cargo": {
+        "release": "1.99.1",
+        "source_commit": "5f94df4789f005f9a352888e8355ffc645b7ed0e",
+        "archive": "cargo-1.99.1-x86_64-pc-windows-msvc.tar.xz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/cargo-1.99.1-x86_64-pc-windows-msvc.tar.xz",
+        "sha256": "4adb46c3707dee790682f7769d86983841148111695f561c843c33daa2af0c9b",
+        "package_version": "0.100.0"
+      },
+      "rust_std": {
+        "release": "1.99.1",
+        "source_commit": "58cf8f9c35b355199727627d07ae34a4e2846d67",
+        "archive": "rust-std-1.99.1-x86_64-pc-windows-msvc.tar.xz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rust-std-1.99.1-x86_64-pc-windows-msvc.tar.xz",
+        "sha256": "4fe09430ded40b8b3092b49f0a651178eb1f8154ef4d1f1a73f2a3595b2d956f"
+      },
+      "rustfmt": {
+        "release": "1.10.0",
+        "source_commit": "58cf8f9c35b355199727627d07ae34a4e2846d67",
+        "archive": "rustfmt-1.99.1-x86_64-pc-windows-msvc.tar.xz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rustfmt-1.99.1-x86_64-pc-windows-msvc.tar.xz",
+        "sha256": "1a4d309df5ecacbefe5798c092a03f9d00aa9e1cbc65673c4ace1367c7a25989"
+      },
+      "full_distribution": {
+        "archive": "rust-1.99.1-x86_64-pc-windows-msvc.tar.xz",
+        "url": "https://static.rust-lang.org/dist/2026-10-15/rust-1.99.1-x86_64-pc-windows-msvc.tar.xz",
+        "sha256": "4048445c5fa6fae8d5ca1a956e42c37ac2bdd1456c5f56a1139c0b074a7d1f6c"
+      }
+    }
+  },
+  "embedded_components": [
+    {
+      "id": "rust-cargo",
+      "name": "https://github.com/rust-lang/cargo",
+      "version": "5f94df4789f005f9a352888e8355ffc645b7ed0e",
+      "lookup": "osv_commit",
+      "parent_native_id": "rust-toolchain",
+      "provenance": "assets/security/rust-toolchain.json"
+    }
+  ],
+  "vendor_review": {
+    "reviewed_at_utc": "2026-11-01T00:20:55.887475+00:00",
+    "coverage": "partial",
+    "recursive_coverage": "unknown",
+    "disposition": "Manual vendor fixed-release review, not an advisory-policy exception or a complete safety result.",
+    "source_binary_limit": "Official HTTPS manifest/package hashes and reported versions bind the selected distribution. This is not a reproducible-build or malicious-builder/compiler attestation.",
+    "notices": [
+      {
+        "advisory": "CVE-2026-5222",
+        "fixed_rust_release": "1.96.0",
+        "fixed_cargo_crate": "0.97.0",
+        "selected_release_relation": "1.99.1 is later than the vendor fixed release",
+        "scope": "Cargo maintainer registry client; not embedded std or product CLI",
+        "trigger": "Third-party sparse registries at same-host index and index.git, cross-registry dependencies and a victim credential.",
+        "current_input_boundary": "Product Cargo.lock declares only crates.io; ambient registry/source replacement and cache provenance are not attested. Offline blocks new network fetches, not malicious existing cache content.",
+        "primary": "https://blog.rust-lang.org/2026/05/25/cve-2026-5222/"
+      },
+      {
+        "advisory": "CVE-2026-5223",
+        "fixed_rust_release": "1.96.0",
+        "fixed_cargo_crate": "0.97.0",
+        "selected_release_relation": "1.99.1 is later than the vendor fixed release",
+        "scope": "Cargo maintainer archive extraction; not product CLI",
+        "trigger": "A third-party registry crate containing symlinks overwrites another crate cache.",
+        "current_input_boundary": "The vendor states crates.io rejects symlink uploads and its users are not affected. Local cache/source replacement remains separate.",
+        "primary": "https://blog.rust-lang.org/2026/05/25/cve-2026-5223/"
+      },
+      {
+        "advisory": "CVE-2026-33056",
+        "fixed_rust_release": "1.94.1",
+        "fixed_tar_crate": "0.4.45",
+        "selected_release_relation": "1.99.1 is later than the vendor fixed release",
+        "scope": "Cargo maintainer tar extraction; product tar is independently pinned",
+        "trigger": "A symlink then same-name directory makes tar<=0.4.44 chmod outside the extraction root.",
+        "current_input_boundary": "The vendor blocked crates.io uploads on2026-03-13 and audited published crates without finding exploitation. This does not attest local cache bytes.",
+        "primary": "https://blog.rust-lang.org/2026/03/21/cve-2026-33056/"
+      },
+      {
+        "advisory": "CVE-2026-33055",
+        "fixed_rust_release": "1.94.1",
+        "fixed_tar_crate": "0.4.45",
+        "selected_release_relation": "1.99.1 is later than the vendor fixed release",
+        "scope": "Cargo maintainer tar parser; product tar is independently pinned",
+        "trigger": "PAX/base-header size disagreement makes archive parsers see different content.",
+        "current_input_boundary": "Rust1.94.1 notes say crates.io users are not affected by these tar fixes; do not infer this from symlink protection alone. Local cached content remains separate.",
+        "primary": "https://blog.rust-lang.org/2026/03/26/1.94.1-release/"
+      }
+    ],
+    "std_boundary": "Rust compiler and embedded std share the Rust source commit. Official std notices require separate target/version review; OSV commit queries alone can omit these notices.",
+    "unknown": "No complete recursive toolchain/std/LLVM/vendored-native dependency advisory or malware coverage. An empty query is not a safety result.",
+    "validation_scope": "Fixed distribution metadata is not native execution or product runtime qualification. Record actual host checks separately."
+  },
+  "primary_sources": [
+    "https://rust-lang.org/policies/security/",
+    "https://github.com/rust-lang/rust/security",
+    "https://github.com/rust-lang/cargo/security",
+    "https://api.github.com/repos/rust-lang/rust/contents/src/tools/cargo?ref=1.99.1",
+    "https://github.com/rust-lang/rust/tree/58cf8f9c35b355199727627d07ae34a4e2846d67",
+    "https://github.com/rust-lang/cargo/tree/5f94df4789f005f9a352888e8355ffc645b7ed0e"
+  ]
+}

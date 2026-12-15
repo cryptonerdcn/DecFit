@@ -1,0 +1,36 @@
+┌ DecFit - local decision models ────────────────────────────────────────────────────────────────────────────┐
+│Intel N100 (sample) | RAM 15 GiB | disk free 120 GiB | CPU; GPU routes under research | linux / x86_64      │
+│Selected device: cpu | hardware fit and DecFit integration are separate                                     │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│[1 Browse] [2 Detail] [3 Deployment] [4 Service] [5 Help]   Balanced decision any | All | Search:           │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Model browser (42) ───────────────────────────────────────────────────┐┌ Selected model ───────────────────┐
+│  Model / binding                      Host fit    DecFit       Scope  ││minilm-l6-rerank-onnx-cpu          │
+│  laya-multilingual-coreml             CANDIDATE   RESEARCH     REVIEW ││                                   │
+│  decider-2b-v11-gguf-q4-cpu           CANDIDATE   RESEARCH     REVIEW ││Family: MiniLM                     │
+│  kev-0.8b-mlx                         CANDIDATE   RESEARCH     REVIEW ││Path: L6 FP32 ONNX / Rust CPU      │
+│  von-1.2-mps                          CANDIDATE   RESEARCH     REVIEW ││session                            │
+│  laya-multilingual-mlx                CANDIDATE   RESEARCH     REVIEW ││Fit: READY                         │
+│  laya-typed-decisions-mlx             CANDIDATE   RESEARCH     REVIEW ││DecFit: ONE-CLICK                  │
+│  laya-typed-decisions-coreml          CANDIDATE   RESEARCH     REVIEW ││License: Apache-2.0                │
+│  laya-multilingual-coreml-ane-fp16    CANDIDATE   RESEARCH     REVIEW ││Download: 87 MiB                   │
+│  laya-multilingual-coreml-ane-w8      CANDIDATE   RESEARCH     REVIEW ││                                   │
+│  laya-typed-decisions-apple           CANDIDATE   RESEARCH     REVIEW ││Quality: see detail                │
+│  decider-2b-v11-gguf-q4-metal         CANDIDATE   RESEARCH     REVIEW ││Latency: run decfit bench for this │
+│  frida-decisions-int8-onnx-cpu        CANDIDATE   RESEARCH     REVIEW ││machine                            │
+│  clef-text-0.6b-coreml                CANDIDATE   RESEARCH     REVIEW ││                                   │
+│  intern-decision-0.8b-coreml          CANDIDATE   RESEARCH     REVIEW ││English query/document rerank; raw │
+│  h2o-lightning-4b-gguf-q4-cpu         CANDIDATE   RESEARCH     REVIEW ││relevance logits. 512 tokens per   │
+│  decider-4b-v2.1-gguf-q4-cpu          CANDIDATE   RESEARCH     REVIEW ││pair, 32 pairs, 8192 request       │
+│  decider-2b-mps                       CANDIDATE   RESEARCH     REVIEW ││tokens; no truncation. CPU only.   │
+│  kev-4b-torch-fp32-cpu                CANDIDATE   RESEARCH     REVIEW ││                                   │
+│  kev-4b-mlx                           CANDIDATE   RESEARCH     REVIEW ││Enter: model detail                │
+│  kev-4b-qwen3-mps                     CANDIDATE   RESEARCH     REVIEW ││                                   │
+│  minilm-l6-rerank-int8-onnx-cpu       READY       ONE-CLICK    OTHER  ││                                   │
+│> minilm-l6-rerank-onnx-cpu            READY       ONE-CLICK    OTHER  ││                                   │
+└───────────────────────────────────────────────────────────────────────┘└───────────────────────────────────┘
+┌ Status ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                                                  │
+│Enter details  3 deploy  i import  v plan  c compare  / search  q quit                                      │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘

@@ -1,0 +1,1017 @@
+{
+  "schema_version": 1,
+  "scope": "Direct native inputs and explicitly identified embedded inputs; public commit metadata is queried, no source or binaries uploaded. A zero commit result is not a complete recursive native SBOM or proof of safety.",
+  "components": [
+    {
+      "id": "llama-cpp-b12020",
+      "name": "https://github.com/ggml-org/llama.cpp",
+      "version": "0ec4027a2a0183de87c007069adddc06e665f7de",
+      "release": "b12020",
+      "lookup": "osv_commit",
+      "roles": [
+        "managed Laya CPU/Metal library",
+        "shared native Decider and Gutsy library; platform acceptance is separate"
+      ],
+      "manifests": [
+        "assets/linux/llama-cpu-manifest.json",
+        "assets/windows/llama-cpu-manifest.json",
+        "assets/windows/llama-cuda-manifest.json",
+        "assets/macos/llama-aarch64-manifest.json",
+        "assets/macos/llama-x86_64-manifest.json",
+        "assets/security/native-upgrade-review.json",
+        "assets/security/llama-b12020-abi.json"
+      ],
+      "identity_checks": [
+        {
+          "path": "assets/macos/llama-aarch64-manifest.json",
+          "field": [
+            "version"
+          ],
+          "equals": "b12020"
+        },
+        {
+          "path": "assets/macos/llama-aarch64-manifest.json",
+          "field": [
+            "source_commit"
+          ],
+          "equals": "0ec4027a2a0183de87c007069adddc06e665f7de"
+        },
+        {
+          "path": "assets/macos/llama-x86_64-manifest.json",
+          "field": [
+            "version"
+          ],
+          "equals": "b12020"
+        },
+        {
+          "path": "assets/macos/llama-x86_64-manifest.json",
+          "field": [
+            "source_commit"
+          ],
+          "equals": "0ec4027a2a0183de87c007069adddc06e665f7de"
+        },
+        {
+          "path": "assets/linux/llama-cpu-manifest.json",
+          "field": [
+            "version"
+          ],
+          "equals": "b12020"
+        },
+        {
+          "path": "assets/linux/llama-cpu-manifest.json",
+          "field": [
+            "source_commit"
+          ],
+          "equals": "0ec4027a2a0183de87c007069adddc06e665f7de"
+        },
+        {
+          "path": "assets/windows/llama-cpu-manifest.json",
+          "field": [
+            "version"
+          ],
+          "equals": "b12020"
+        },
+        {
+          "path": "assets/windows/llama-cpu-manifest.json",
+          "field": [
+            "source_commit"
+          ],
+          "equals": "0ec4027a2a0183de87c007069adddc06e665f7de"
+        },
+        {
+          "path": "assets/windows/llama-cuda-manifest.json",
+          "field": [
+            "version"
+          ],
+          "equals": "b12020"
+        },
+        {
+          "path": "assets/windows/llama-cuda-manifest.json",
+          "field": [
+            "source_commit"
+          ],
+          "equals": "0ec4027a2a0183de87c007069adddc06e665f7de"
+        }
+      ],
+      "primary": [
+        "https://api.github.com/repos/ggml-org/llama.cpp/git/ref/tags/b12020",
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b12020"
+      ],
+      "compiled_asset_source": "src/runtime/mod.rs",
+      "source_review": {
+        "path": "assets/security/native-upgrade-review.json",
+        "advisories": [
+          "CVE-2026-107183",
+          "CVE-2026-116096",
+          "CVE-2026-116829",
+          "CVE-2026-116840",
+          "CVE-2026-118375",
+          "CVE-2026-119052",
+          "CVE-2026-116467",
+          "CVE-2026-86317"
+        ]
+      },
+      "compiled_asset_manifests": [
+        "assets/linux/llama-cpu-manifest.json",
+        "assets/windows/llama-cpu-manifest.json",
+        "assets/windows/llama-cuda-manifest.json",
+        "assets/macos/llama-aarch64-manifest.json",
+        "assets/macos/llama-x86_64-manifest.json"
+      ]
+    },
+    {
+      "id": "llama-native-server",
+      "name": "https://github.com/ggml-org/llama.cpp",
+      "version": "8ca4060b7e30e76baaa5670ee1ec1b760b7f8552",
+      "release": "b11946",
+      "lookup": "osv_commit",
+      "roles": [
+        "Julia CPU native HTTP server"
+      ],
+      "manifests": [
+        "assets/native-server/macos-aarch64.json",
+        "assets/native-server/linux-x86_64.json",
+        "assets/native-server/windows-x86_64.json",
+        "assets/security/native-upgrade-review.json"
+      ],
+      "identity_checks": [
+        {
+          "path": "assets/native-server/macos-aarch64.json",
+          "field": [
+            "commit"
+          ],
+          "equals": "8ca4060b7e30e76baaa5670ee1ec1b760b7f8552"
+        },
+        {
+          "path": "assets/native-server/linux-x86_64.json",
+          "field": [
+            "commit"
+          ],
+          "equals": "8ca4060b7e30e76baaa5670ee1ec1b760b7f8552"
+        },
+        {
+          "path": "assets/native-server/windows-x86_64.json",
+          "field": [
+            "commit"
+          ],
+          "equals": "8ca4060b7e30e76baaa5670ee1ec1b760b7f8552"
+        }
+      ],
+      "primary": [
+        "https://github.com/ggml-org/llama.cpp/releases/tag/b11946"
+      ],
+      "source_review": {
+        "path": "assets/security/native-upgrade-review.json",
+        "advisories": [
+          "CVE-2026-116467",
+          "CVE-2026-86317"
+        ]
+      }
+    },
+    {
+      "id": "onnx-runtime",
+      "name": "https://github.com/microsoft/onnxruntime",
+      "version": "fab30a46491a40f5e4c968b80e8a59acbbb91b53",
+      "release": "1.32.0",
+      "lookup": "osv_commit",
+      "roles": [
+        "ONNX CPU execution"
+      ],
+      "manifests": [
+        "assets/onnx/runtime-manifest.json",
+        "assets/security/onnx-runtime-nuget-provenance.json"
+      ],
+      "identity_checks": [
+        {
+          "path": "assets/onnx/runtime-manifest.json",
+          "field": [
+            "version"
+          ],
+          "equals": "1.32.0"
+        },
+        {
+          "path": "assets/onnx/runtime-manifest.json",
+          "field": [
+            "source_revision"
+          ],
+          "equals": "fab30a46491a40f5e4c968b80e8a59acbbb91b53"
+        },
+        {
+          "path": "assets/security/onnx-runtime-nuget-provenance.json",
+          "field": [
+            "parent",
+            "sha256"
+          ],
+          "equals": "a9150bc2992cbbb6722070da9910e1ffa989a8bfc67bdd5bb8e745ca755641db"
+        }
+      ],
+      "primary": [
+        "https://api.nuget.org/v3-flatcontainer/microsoft.ml.onnxruntime/1.32.0/microsoft.ml.onnxruntime.1.32.0.nupkg",
+        "https://www.nuget.org/packages/Microsoft.ML.OnnxRuntime/1.32.0"
+      ]
+    },
+    {
+      "id": "onnx-embedded-cpp-client-telemetry",
+      "name": "https://github.com/microsoft/cpp_client_telemetry",
+      "version": "unknown",
+      "release": "unknown",
+      "lookup": "vendor_mapping_unknown",
+      "roles": [
+        "Embedded telemetry in the pinned macOS and Linux native ORT libraries"
+      ],
+      "reason": "Type and opt-out markers are present in the exact libraries. The source commit of the embedded SDK could not be established. The Windows library remains unqualified for this component.",
+      "manifests": [
+        "assets/onnx/runtime-manifest.json",
+        "assets/security/onnx-runtime-nuget-provenance.json"
+      ],
+      "embedded_in": {
+        "component_id": "onnx-runtime",
+        "manifest": "assets/onnx/runtime-manifest.json",
+        "provenance": "assets/security/onnx-runtime-nuget-provenance.json"
+      },
+      "identity_checks": [
+        {
+          "path": "assets/security/onnx-runtime-nuget-provenance.json",
+          "field": [
+            "component",
+            "source_commit"
+          ],
+          "equals": "unknown"
+        },
+        {
+          "path": "assets/security/onnx-runtime-nuget-provenance.json",
+          "field": [
+            "parent",
+            "source_revision"
+          ],
+          "equals": "fab30a46491a40f5e4c968b80e8a59acbbb91b53"
+        },
+        {
+          "path": "assets/onnx/runtime-manifest.json",
+          "field": [
+            "archive_sha256"
+          ],
+          "equals": "a9150bc2992cbbb6722070da9910e1ffa989a8bfc67bdd5bb8e745ca755641db"
+        },
+        {
+          "path": "assets/onnx/runtime-manifest.json",
+          "field": [
+            "targets",
+            "macos-aarch64",
+            "files",
+            "lib/libonnxruntime.dylib",
+            "sha256"
+          ],
+          "equals": "21ff304871400e846a30c8a1165d15173add56598afb45f98227e2dfc716a497"
+        },
+        {
+          "path": "assets/security/onnx-runtime-nuget-provenance.json",
+          "field": [
+            "binary_evidence",
+            "macos-aarch64",
+            "sha256"
+          ],
+          "equals": "21ff304871400e846a30c8a1165d15173add56598afb45f98227e2dfc716a497"
+        },
+        {
+          "path": "assets/onnx/runtime-manifest.json",
+          "field": [
+            "targets",
+            "linux-x86_64",
+            "files",
+            "lib/libonnxruntime.so.1",
+            "sha256"
+          ],
+          "equals": "4213d6d8c42ac4754865849cb139d31fc39127db6a326babf90bbc81a6eb52fc"
+        },
+        {
+          "path": "assets/security/onnx-runtime-nuget-provenance.json",
+          "field": [
+            "binary_evidence",
+            "linux-x86_64",
+            "sha256"
+          ],
+          "equals": "4213d6d8c42ac4754865849cb139d31fc39127db6a326babf90bbc81a6eb52fc"
+        }
+      ],
+      "primary": [
+        "https://github.com/microsoft/cpp_client_telemetry",
+        "https://api.nuget.org/v3-flatcontainer/microsoft.ml.onnxruntime/1.32.0/microsoft.ml.onnxruntime.1.32.0.nupkg"
+      ]
+    },
+    {
+      "id": "cpython",
+      "name": "https://github.com/python/cpython",
+      "version": "2c2462afc5d978d31f3d073001fc202d269917ff",
+      "release": "3.12.16",
+      "lookup": "osv_commit",
+      "roles": [
+        "fixed Python worker interpreter"
+      ],
+      "manifests": [
+        "assets/python/runtime-manifest.json",
+        "assets/development/interpreter.json"
+      ],
+      "identity_checks": [
+        {
+          "path": "assets/python/runtime-manifest.json",
+          "field": [
+            "version"
+          ],
+          "equals": "3.12.16"
+        },
+        {
+          "path": "assets/development/interpreter.json",
+          "field": [
+            "version"
+          ],
+          "equals": "3.12.16"
+        }
+      ],
+      "primary": [
+        "https://api.github.com/repos/python/cpython/git/ref/tags/v3.12.16",
+        "https://api.github.com/repos/python/cpython/git/tags/0faab99157caf193e238b566bb207aeda2b47afa"
+      ]
+    },
+    {
+      "id": "windows-crt",
+      "name": "Microsoft Visual C++ CRT and OpenMP",
+      "version": "14.44.35211.0",
+      "release": "MSVC 14.44.35211.0 app-local files",
+      "lookup": "msrc_sug",
+      "roles": [
+        "Windows CLI pre-main runtime and managed native dependencies"
+      ],
+      "manifests": [
+        "assets/windows/vcruntime-manifest.json"
+      ],
+      "identity_checks": [
+        {
+          "path": "assets/windows/vcruntime-manifest.json",
+          "field": [
+            "version"
+          ],
+          "equals": "14.44.35211.0"
+        }
+      ],
+      "primary": [
+        "https://learn.microsoft.com/lifecycle/faq/visual-c-faq",
+        "https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist",
+        "https://api.msrc.microsoft.com/cvrf/v3.0/updates",
+        "https://api.msrc.microsoft.com/sug/v2.0/en-US/affectedProduct",
+        "https://api.msrc.microsoft.com/sug/v2.0/en-US/vulnerability"
+      ],
+      "reason": "Current public MSRC product/title queries are performed and bound to the exact CRT manifest. Product/IDE fixed-build numbers and empty affectedBinaries do not establish a complete DLL-to-CVE mapping; coverage remains partial and needs_review. Native signatures/ABI retain their separate recorded evidence; this work does not upgrade the pinned DLL payload."
+    },
+    {
+      "id": "rust-toolchain",
+      "name": "https://github.com/rust-lang/rust",
+      "version": "58cf8f9c35b355199727627d07ae34a4e2846d67",
+      "release": "1.99.1",
+      "lookup": "osv_commit",
+      "roles": [
+        "maintainer rustc compiler; not a user installation requirement",
+        "precompiled Rust standard library linked into the CLI; target and source closure limits remain explicit"
+      ],
+      "manifests": [
+        "assets/security/rust-toolchain.json"
+      ],
+      "identity_checks": [
+        {
+          "path": "rust-toolchain.toml",
+          "format": "toml",
+          "field": [
+            "toolchain",
+            "channel"
+          ],
+          "equals": "1.99.1"
+        },
+        {
+          "path": "rust-toolchain.toml",
+          "format": "toml",
+          "field": [
+            "toolchain",
+            "profile"
+          ],
+          "equals": "minimal"
+        },
+        {
+          "path": "rust-toolchain.toml",
+          "format": "toml",
+          "field": [
+            "toolchain",
+            "components"
+          ],
+          "equals": [
+            "rustfmt"
+          ]
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "version"
+          ],
+          "equals": "1.99.1"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "distribution_manifest",
+            "sha256"
+          ],
+          "equals": "fb152be80975c194aa5fc684b2aec3a6e14e2b855efe2faa4e5f8ae6e590f463"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "source_commit"
+          ],
+          "equals": "58cf8f9c35b355199727627d07ae34a4e2846d67"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "rustc",
+            "release"
+          ],
+          "equals": "1.99.1"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "rustc",
+            "source_commit"
+          ],
+          "equals": "58cf8f9c35b355199727627d07ae34a4e2846d67"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "rustc",
+            "url"
+          ],
+          "equals": "https://static.rust-lang.org/dist/2026-10-15/rustc-1.99.1-aarch64-apple-darwin.tar.xz"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "rustc",
+            "sha256"
+          ],
+          "equals": "23948a0a9c162fd2952defb3fb0462c44e8fcfd1a4ab8a274a1e1bdb2cf810a3"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "rust_std",
+            "release"
+          ],
+          "equals": "1.99.1"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "rust_std",
+            "source_commit"
+          ],
+          "equals": "58cf8f9c35b355199727627d07ae34a4e2846d67"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "rust_std",
+            "url"
+          ],
+          "equals": "https://static.rust-lang.org/dist/2026-10-15/rust-std-1.99.1-aarch64-apple-darwin.tar.xz"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "rust_std",
+            "sha256"
+          ],
+          "equals": "fe79d6ab5a0321de26463999d8c112b8ad3eafbcbcf822d66a2300b45dde1031"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "rustfmt",
+            "release"
+          ],
+          "equals": "1.10.0"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "rustfmt",
+            "source_commit"
+          ],
+          "equals": "58cf8f9c35b355199727627d07ae34a4e2846d67"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "rustfmt",
+            "url"
+          ],
+          "equals": "https://static.rust-lang.org/dist/2026-10-15/rustfmt-1.99.1-aarch64-apple-darwin.tar.xz"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "rustfmt",
+            "sha256"
+          ],
+          "equals": "8b80dda570f140ee9ced8799294e812bba847a025f185bae4cba85a2ba235570"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "rustc",
+            "release"
+          ],
+          "equals": "1.99.1"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "rustc",
+            "source_commit"
+          ],
+          "equals": "58cf8f9c35b355199727627d07ae34a4e2846d67"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "rustc",
+            "url"
+          ],
+          "equals": "https://static.rust-lang.org/dist/2026-10-15/rustc-1.99.1-x86_64-unknown-linux-gnu.tar.xz"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "rustc",
+            "sha256"
+          ],
+          "equals": "2ff05ff9c08a90861e7f6e4065b40a8b87463b4576186fd613871c3e37f2091f"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "rust_std",
+            "release"
+          ],
+          "equals": "1.99.1"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "rust_std",
+            "source_commit"
+          ],
+          "equals": "58cf8f9c35b355199727627d07ae34a4e2846d67"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "rust_std",
+            "url"
+          ],
+          "equals": "https://static.rust-lang.org/dist/2026-10-15/rust-std-1.99.1-x86_64-unknown-linux-gnu.tar.xz"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "rust_std",
+            "sha256"
+          ],
+          "equals": "109b074225bf5b9ea3820890876bfdf4ed161adbfaf94b2b4b5984c85ee5d958"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "rustfmt",
+            "release"
+          ],
+          "equals": "1.10.0"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "rustfmt",
+            "source_commit"
+          ],
+          "equals": "58cf8f9c35b355199727627d07ae34a4e2846d67"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "rustfmt",
+            "url"
+          ],
+          "equals": "https://static.rust-lang.org/dist/2026-10-15/rustfmt-1.99.1-x86_64-unknown-linux-gnu.tar.xz"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "rustfmt",
+            "sha256"
+          ],
+          "equals": "e3b36c4c7ec3486c059d8067ff48787676612007123aad7a4e8ec12c48ee9ba2"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "rustc",
+            "release"
+          ],
+          "equals": "1.99.1"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "rustc",
+            "source_commit"
+          ],
+          "equals": "58cf8f9c35b355199727627d07ae34a4e2846d67"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "rustc",
+            "url"
+          ],
+          "equals": "https://static.rust-lang.org/dist/2026-10-15/rustc-1.99.1-x86_64-pc-windows-msvc.tar.xz"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "rustc",
+            "sha256"
+          ],
+          "equals": "7da83c2af1f209606b0160f25174d2867c7c7b73667c32c9e5fbcef4f5f45348"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "rust_std",
+            "release"
+          ],
+          "equals": "1.99.1"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "rust_std",
+            "source_commit"
+          ],
+          "equals": "58cf8f9c35b355199727627d07ae34a4e2846d67"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "rust_std",
+            "url"
+          ],
+          "equals": "https://static.rust-lang.org/dist/2026-10-15/rust-std-1.99.1-x86_64-pc-windows-msvc.tar.xz"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "rust_std",
+            "sha256"
+          ],
+          "equals": "4fe09430ded40b8b3092b49f0a651178eb1f8154ef4d1f1a73f2a3595b2d956f"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "rustfmt",
+            "release"
+          ],
+          "equals": "1.10.0"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "rustfmt",
+            "source_commit"
+          ],
+          "equals": "58cf8f9c35b355199727627d07ae34a4e2846d67"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "rustfmt",
+            "url"
+          ],
+          "equals": "https://static.rust-lang.org/dist/2026-10-15/rustfmt-1.99.1-x86_64-pc-windows-msvc.tar.xz"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "rustfmt",
+            "sha256"
+          ],
+          "equals": "1a4d309df5ecacbefe5798c092a03f9d00aa9e1cbc65673c4ace1367c7a25989"
+        },
+        {
+          "path": "scripts/bootstrap_linux_development.sh",
+          "pattern": "(?m)^tool_root=\"\\$task_root/toolchains/rust-([^\\\"]+)\"$",
+          "equals": "1.99.1"
+        },
+        {
+          "path": "scripts/bootstrap_linux_development.sh",
+          "pattern": "(?m)^  printf [^\\n]* ([0-9a-f]{64}) \"\\$archive\" \\| sha256sum -c -$",
+          "equals": "231fcae47ee950621374725b5fc3b5441d2fbda2955ac45dd7dc816d8876cfe7"
+        },
+        {
+          "path": "scripts/bootstrap_linux_development.sh",
+          "pattern": "(https://static\\.rust-lang\\.org/dist/2026-10-15/rust-1\\.99\\.1-x86_64-unknown-linux-gnu\\.tar\\.xz)",
+          "equals": "https://static.rust-lang.org/dist/2026-10-15/rust-1.99.1-x86_64-unknown-linux-gnu.tar.xz"
+        }
+      ],
+      "primary": [
+        "https://static.rust-lang.org/dist/channel-rust-1.99.1.toml",
+        "https://github.com/rust-lang/rust/security",
+        "https://rust-lang.org/policies/security/"
+      ],
+      "reason": "OSV source-commit queries are performed, but official Rust/std/Cargo vendor advisory coverage remains partial and recursive toolchain dependency coverage unknown. The fixed-release manual vendor review is not a policy exception, a zero-result safety claim or a malicious-builder/compiler attestation. Distribution metadata pins do not establish native execution or product inference qualification."
+    },
+    {
+      "id": "rust-cargo",
+      "name": "https://github.com/rust-lang/cargo",
+      "version": "5f94df4789f005f9a352888e8355ffc645b7ed0e",
+      "release": "1.99.1",
+      "lookup": "osv_commit",
+      "roles": [
+        "maintainer Cargo bundled in the fixed Rust distribution; not embedded in the product CLI"
+      ],
+      "manifests": [
+        "assets/security/rust-toolchain.json"
+      ],
+      "identity_checks": [
+        {
+          "path": "rust-toolchain.toml",
+          "format": "toml",
+          "field": [
+            "toolchain",
+            "channel"
+          ],
+          "equals": "1.99.1"
+        },
+        {
+          "path": "rust-toolchain.toml",
+          "format": "toml",
+          "field": [
+            "toolchain",
+            "profile"
+          ],
+          "equals": "minimal"
+        },
+        {
+          "path": "rust-toolchain.toml",
+          "format": "toml",
+          "field": [
+            "toolchain",
+            "components"
+          ],
+          "equals": [
+            "rustfmt"
+          ]
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "version"
+          ],
+          "equals": "1.99.1"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "distribution_manifest",
+            "sha256"
+          ],
+          "equals": "fb152be80975c194aa5fc684b2aec3a6e14e2b855efe2faa4e5f8ae6e590f463"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "cargo_source_commit"
+          ],
+          "equals": "5f94df4789f005f9a352888e8355ffc645b7ed0e"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "cargo",
+            "release"
+          ],
+          "equals": "1.99.1"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "cargo",
+            "source_commit"
+          ],
+          "equals": "5f94df4789f005f9a352888e8355ffc645b7ed0e"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "cargo",
+            "url"
+          ],
+          "equals": "https://static.rust-lang.org/dist/2026-10-15/cargo-1.99.1-aarch64-apple-darwin.tar.xz"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "aarch64-apple-darwin",
+            "cargo",
+            "sha256"
+          ],
+          "equals": "685e563d94db1f003ffa5f5831439eec02569b9950b69867953c8213269c1eaf"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "cargo",
+            "release"
+          ],
+          "equals": "1.99.1"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "cargo",
+            "source_commit"
+          ],
+          "equals": "5f94df4789f005f9a352888e8355ffc645b7ed0e"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "cargo",
+            "url"
+          ],
+          "equals": "https://static.rust-lang.org/dist/2026-10-15/cargo-1.99.1-x86_64-unknown-linux-gnu.tar.xz"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-unknown-linux-gnu",
+            "cargo",
+            "sha256"
+          ],
+          "equals": "53f3521949404d595efb06a55c12c5658d4ed1c75566f33d3d514eaebe70bd8a"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "cargo",
+            "release"
+          ],
+          "equals": "1.99.1"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "cargo",
+            "source_commit"
+          ],
+          "equals": "5f94df4789f005f9a352888e8355ffc645b7ed0e"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "cargo",
+            "url"
+          ],
+          "equals": "https://static.rust-lang.org/dist/2026-10-15/cargo-1.99.1-x86_64-pc-windows-msvc.tar.xz"
+        },
+        {
+          "path": "assets/security/rust-toolchain.json",
+          "field": [
+            "targets",
+            "x86_64-pc-windows-msvc",
+            "cargo",
+            "sha256"
+          ],
+          "equals": "4adb46c3707dee790682f7769d86983841148111695f561c843c33daa2af0c9b"
+        }
+      ],
+      "primary": [
+        "https://github.com/rust-lang/cargo/security",
+        "https://api.github.com/repos/rust-lang/rust/contents/src/tools/cargo?ref=1.99.1",
+        "https://blog.rust-lang.org/2026/05/25/cve-2026-5222/",
+        "https://blog.rust-lang.org/2026/05/25/cve-2026-5223/"
+      ],
+      "reason": "OSV source-commit queries are performed, but official Rust/std/Cargo vendor advisory coverage remains partial and recursive toolchain dependency coverage unknown. The fixed-release manual vendor review is not a policy exception, a zero-result safety claim or a malicious-builder/compiler attestation. Distribution metadata pins do not establish native execution or product inference qualification.",
+      "embedded_in": {
+        "component_id": "rust-toolchain",
+        "manifest": "assets/security/rust-toolchain.json",
+        "provenance": "assets/security/rust-toolchain.json"
+      }
+    }
+  ],
+  "recursive_coverage": {
+    "status": "unknown",
+    "reason": "Embedded native dependencies, OS frameworks, device drivers and optional third-party backends do not yet have a complete per-artifact advisory mapping. Direct known input queries are still required and never skipped because this recursive graph is unknown."
+  }
+}

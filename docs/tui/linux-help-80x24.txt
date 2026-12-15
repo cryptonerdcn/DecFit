@@ -1,0 +1,24 @@
+┌ DecFit - local decision models ──────────────────────────────────────────────┐
+│Intel N100 (sample) | RAM 15 GiB | disk 120 GiB | device cpu                  │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│1 Browse  2 Detail  3 Deploy  4 Service  5 Help                               │
+│Balanced decision any | All | Search:                                         │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Help & product contract ─────────────────────────────────────────────────────┐
+│FIRST USE: 1 pick a READY row; 3 then Enter deploys; a tries the API          │
+│1-5 / Tab: pages; j/k/arrows: models                                          │
+│i: import request or labeled suite; v: plan for the highlighted model         │
+│c: compare CPU bindings; choose a result, then Enter for Deployment           │
+│/: search; f: filter; r: profile; t: task; g: language; p: primitives         │
+│d: device preference or REVIEW reason                                         │
+│u: uninstall the selected managed binding on Deployment                       │
+│a: send example; s: stop; b: benchmark; l: logs                               │
+│Esc: cancel / Browse; q: cancel then quit                                     │
+│READY: integrated; CANDIDATE: research; REVIEW: blocked; MOCK: stub           │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Status ──────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                    │
+│1 browse  Tab next page  Esc browse  q quit                                   │
+└──────────────────────────────────────────────────────────────────────────────┘

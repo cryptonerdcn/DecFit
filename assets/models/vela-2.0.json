@@ -1,0 +1,126 @@
+{
+  "id": "vela-2.0-onnx-cpu",
+  "repo": "vllm-sr/Vela-2.0-0.3B",
+  "revision": "d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409",
+  "assets": [
+    {
+      "name": "onnx/model.onnx",
+      "size": 1237057931,
+      "sha256": "5096731c509b3462ade7d4e304a457de4722d12c2d833ca4d4ea52f6c11ec66a",
+      "kind": "onnx",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/onnx/model.onnx?download=true"
+    },
+    {
+      "name": "config.json",
+      "size": 2823,
+      "sha256": "81e08c8f8f2a4a6205f05b67d5682e42fc5249cc11e5231c456929ae0534d675",
+      "kind": "metadata",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/config.json?download=true"
+    },
+    {
+      "name": "calibration.json",
+      "size": 7063,
+      "sha256": "f8557b3922e9bef33e688ece12da20436b5ae868ed7ff1375b346bd26403506a",
+      "kind": "metadata",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/calibration.json?download=true"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 34364665,
+      "sha256": "e4b670c5ab72158f35de150792133e8c92adb4ba677d26b99d22c77f34c63faf",
+      "kind": "tokenizer",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/tokenizer.json?download=true"
+    },
+    {
+      "name": "README.md",
+      "size": 12697,
+      "sha256": "07b61db37712904dd76b74dffbb7d450a444cb9970ca34217a0c96fb471a6d14",
+      "kind": "metadata",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/README.md?download=true"
+    },
+    {
+      "name": "LICENSE",
+      "size": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "kind": "metadata",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/LICENSE?download=true"
+    },
+    {
+      "name": "NOTICE",
+      "size": 4359,
+      "sha256": "e24bef8d93593474468fbd0cdb1d524dc88468ca704db374b5fe75d649fbd1e5",
+      "kind": "metadata",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/NOTICE?download=true"
+    },
+    {
+      "name": "NOTICE_SOURCES.json",
+      "size": 9255,
+      "sha256": "5f34959797fdc6853cacf6ad097e0bd0e66beb7a12bfd7d801bfc27c8d6d6ec7",
+      "kind": "metadata",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/NOTICE_SOURCES.json?download=true"
+    },
+    {
+      "name": "DISTRIBUTION_TERMS.md",
+      "size": 1256,
+      "sha256": "426dc9c6dc08687b872288ff91af690c806b01d105a94e2267a6f28c6768cdd7",
+      "kind": "metadata",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/DISTRIBUTION_TERMS.md?download=true"
+    },
+    {
+      "name": "LICENSING_STATUS.md",
+      "size": 1535,
+      "sha256": "1332503fa069761da6c4a2b2149cb04a998452f9a208746daf73e1c05e477507",
+      "kind": "metadata",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/LICENSING_STATUS.md?download=true"
+    },
+    {
+      "name": "MODIFICATIONS.md",
+      "size": 1454,
+      "sha256": "548784088d3b50d62a43b521b3848b94252605e7a3c111968f347ab49d202d3b",
+      "kind": "metadata",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/MODIFICATIONS.md?download=true"
+    },
+    {
+      "name": "LICENSES/Transformers-Apache-2.0.txt",
+      "size": 11418,
+      "sha256": "77fd4710def9ec3c0f6225800e0235f15a425abd4a8b03559127fcd782612049",
+      "kind": "metadata",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/LICENSES/Transformers-Apache-2.0.txt?download=true"
+    },
+    {
+      "name": "LICENSES/Upstream-MIT.txt",
+      "size": 1191,
+      "sha256": "3ec44d2f046b27986e28e3b4705110a33b139e6392ef3868ff594a0453311038",
+      "kind": "metadata",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/LICENSES/Upstream-MIT.txt?download=true"
+    },
+    {
+      "name": "LICENSES/gemma/GEMMA_PROHIBITED_USE_POLICY.html",
+      "size": 4636,
+      "sha256": "7e50ae0c7a6386ab51d36aa868e1d20a4fb28cbcab38778a5dbdac6a445f5a96",
+      "kind": "metadata",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/LICENSES/gemma/GEMMA_PROHIBITED_USE_POLICY.html?download=true"
+    },
+    {
+      "name": "LICENSES/gemma/GEMMA_TERMS.html",
+      "size": 13510,
+      "sha256": "01ccbe2f6504a6a1364db0e5d6d91ed37309435229c322a29b20ee5daebebc1a",
+      "kind": "metadata",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/LICENSES/gemma/GEMMA_TERMS.html?download=true"
+    },
+    {
+      "name": "LICENSES/gemma/Notice",
+      "size": 1088,
+      "sha256": "a7b8b1b625d4a140b4dd55ee4479db7d64b5cda047f2cbc1be9d21516b470921",
+      "kind": "metadata",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/LICENSES/gemma/Notice?download=true"
+    },
+    {
+      "name": "LICENSES/gemma/TOKENIZER_TERMS.md",
+      "size": 1345,
+      "sha256": "1ca30bf8cc8d1054f78ad3481ada9cf39a137cec9e383f18c3a9f0f56b8d4241",
+      "kind": "metadata",
+      "url": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/resolve/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/LICENSES/gemma/TOKENIZER_TERMS.md?download=true"
+    }
+  ]
+}

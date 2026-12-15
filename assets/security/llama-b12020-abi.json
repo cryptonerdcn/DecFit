@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "runtime": "llama.cpp",
+  "release": "b12020",
+  "source_commit": "0ec4027a2a0183de87c007069adddc06e665f7de",
+  "binary_api_version": "0.8.0-dev",
+  "source_headers": {
+    "include/llama.h": {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/include/llama.h",
+      "sha256": "f07ffbabd3fbe9ef21d97b4d4ce8328d9c2a123ccbf5266f04a3146d70ce4f91"
+    },
+    "ggml/include/ggml-cpp.h": {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/ggml/include/ggml-cpp.h",
+      "sha256": "bc15ba002c68685df23faae42df0d2b3d58032011f88b649021ab92485862c72"
+    },
+    "ggml/include/ggml-backend.h": {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/ggml/include/ggml-backend.h",
+      "sha256": "6926bee0487ed349cce290466bbd4b24e2f9af2758f6fac3cd77adef3a421799"
+    },
+    "ggml/include/ggml-alloc.h": {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/ggml/include/ggml-alloc.h",
+      "sha256": "d114067f9099c4a0e2bbc0625c676d4894d9cf0ea27168ee072c7de0e71bb51d"
+    },
+    "ggml/include/ggml-opt.h": {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/ggml/include/ggml-opt.h",
+      "sha256": "3586de1bc8a934b5c72339e2b6937b0641e8f149b512231e666f67de0736eea2"
+    },
+    "ggml/include/ggml-cpu.h": {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/ggml/include/ggml-cpu.h",
+      "sha256": "316279e004cdeb8e6ef78599acb602bf79a8abdf897fed9fd1914808c1518c6e"
+    },
+    "ggml/include/gguf.h": {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/ggml/include/gguf.h",
+      "sha256": "e56714aab702e5ce62ee587a409643c08f7e93e8fbb77f48ef7cc85075f96fa4"
+    },
+    "ggml/include/ggml.h": {
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/ggml/include/ggml.h",
+      "sha256": "61d3ab0de171dc5c5d2b8d627c1d59224c28fc1b759d5a4a24c7d122f9f11b91"
+    }
+  },
+  "oracle": {
+    "path": "tests/native_llama_b12020_abi.c",
+    "sha256": "b3e473888b91f7bce1a3ec3e81a4a6b6629c90d2d6bf14cbbde5632a3d019358",
+    "language": "C11",
+    "recorded_execution": "macOS arm64 development host; other native platforms not executed",
+    "layout": {
+      "model_size": 80,
+      "model_align": 8,
+      "main_gpu": 32,
+      "tensor_split": 40,
+      "kv_overrides": 64,
+      "vocab_only": 72,
+      "context_size": 168,
+      "moe_cache_size": 112,
+      "abort_callback": 120,
+      "embeddings": 136,
+      "samplers": 144,
+      "ctx_other": 160,
+      "batch_size": 56,
+      "batch_logits_offset": 48
+    }
+  },
+  "scope": "The independent header oracle and exact compiled distributions define this by-value FFI layout. Version text alone does not authenticate arbitrary external libraries. Foreign-platform compilation/inspection is not native inference acceptance."
+}

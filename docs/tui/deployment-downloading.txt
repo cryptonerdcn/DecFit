@@ -1,0 +1,36 @@
+┌ DecFit - local decision models ────────────────────────────────────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk free 120 GiB | Metal available | macos / aarch64                  │
+│Selected device: cpu | hardware fit and DecFit integration are separate                                     │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│[1 Browse] [2 Detail] [3 Deployment] [4 Service] [5 Help]   Balanced decision any | All | Search:           │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Deployment progress ───────────────────────────────────────────────────────────────────────────────────────┐
+│Deploying: julia-1-gguf-q8-cpu                                                                              │
+│Stage: model_download | elapsed 12.5s                                                                       │
+│model.gguf: 256000000/1024000000 bytes (25.0%)                                                              │
+│                                                                                                            │
+│Downloading pinned model weights                                                                            │
+│                                                                                                            │
+│Log: <cache>/logs/operation.log                                                                             │
+│Esc: cancel | q: cancel and quit | l: log                                                                   │
+│Model/device changes and duplicate submissions are disabled.                                                │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Status ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│Deployment in progress. Esc cancels; q cancels and exits.                                                   │
+│Esc cancel  q cancel and quit  l logs                                                                       │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘

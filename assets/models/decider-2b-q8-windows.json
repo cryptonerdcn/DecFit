@@ -1,0 +1,38 @@
+{
+  "id": "decider-2b-v11-gguf-q8-cpu",
+  "repo": "Mapika/decider-2b-GGUF",
+  "revision": "ff2e5e687327eda9ac34e9a3ca84d3f400672c87",
+  "assets": [
+    {
+      "name": "decider-2b-v11-Q8_0.gguf",
+      "size": 2012012672,
+      "sha256": "3657848acb4851da4465ab4abad7c6fe273c7e1f15e83629cd6da972a5282cb3",
+      "kind": "gguf",
+      "url": "https://huggingface.co/Mapika/decider-2b-GGUF/resolve/ff2e5e687327eda9ac34e9a3ca84d3f400672c87/decider-2b-v11-Q8_0.gguf?download=true"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 19989325,
+      "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "kind": "tokenizer"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 1127,
+      "sha256": "171ecbe7ddae98d11840698f7df2b8d5b4722139db0f0620d3bbf429bd656250",
+      "kind": "json"
+    },
+    {
+      "name": "decider_config.json",
+      "size": 1240,
+      "sha256": "6e4891f2754a1c18a10f8dadb0c04e439e7f79fab0333d56641491bd4a05e722",
+      "kind": "json"
+    },
+    {
+      "name": "chat_template.jinja",
+      "size": 7755,
+      "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+      "kind": "jinja"
+    }
+  ]
+}

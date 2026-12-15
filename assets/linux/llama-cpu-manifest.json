@@ -1,0 +1,230 @@
+{
+  "runtime": "llama.cpp",
+  "version": "b12020",
+  "source_commit": "0ec4027a2a0183de87c007069adddc06e665f7de",
+  "platform": "linux",
+  "architecture": "x86_64",
+  "backend": "cpu",
+  "archive": "llama-b12020-bin-ubuntu-x64.tar.gz",
+  "archive_size": 22880149,
+  "archive_sha256": "1b69032f9ab60dc6aa909689fda941fa1b9162f6ab46b863582d5649d96ac6be",
+  "native_acceptance": "pending; this asset is not covered by historical platform inference evidence",
+  "files": {
+    "libggml-cpu-cannonlake.so": {
+      "size": 1583408,
+      "sha256": "762dd25dfbc288faf091e81cc97461e394de76875a63c6822acfa6244e499cca"
+    },
+    "libllama-perplexity-impl.so": {
+      "size": 171912,
+      "sha256": "87ac1151e1e459916de71c8a8f02c7824ed42b67b8be29094ddf83558ae5d6d3"
+    },
+    "llama-gguf-split": {
+      "size": 48224,
+      "sha256": "ccdee1d8de5c04274d3802b27502f518904b93a3579a2dfa8a3d178c63389839"
+    },
+    "llama-minicpmv-cli": {
+      "size": 16952,
+      "sha256": "053ff1b820407b8a1836b0b05d1ffcc91e56b6531f08d9b00b8dfb97a41de294"
+    },
+    "llama-tokenize": {
+      "size": 45168,
+      "sha256": "712076edf65a35a84188df933912d9e735758fa7bdffb9796287adfadf4263a3"
+    },
+    "libllama-fit-params-impl.so": {
+      "size": 39760,
+      "sha256": "60ff3c3a7c6e98eada0a78495a6ee2f06c953e018ac3b3bee22b681ba70511fd"
+    },
+    "libllama-quantize-impl.so": {
+      "size": 81840,
+      "sha256": "79d821e4e88ebc408f52a1b3d7d13f44aeb6f71bba13574e7d395608b671775a"
+    },
+    "llama-bench": {
+      "size": 17864,
+      "sha256": "4460d2f84aa491dd2a1b599f34958df2ae621704c2efd1ffaafff377ea6e877a"
+    },
+    "libggml-cpu-alderlake.so": {
+      "size": 1438128,
+      "sha256": "ccab67ca95af59f7a5f72b7f83b90451957eb62ae4028b4bd2f5f78dd37c4740"
+    },
+    "libllama-cli-impl.so": {
+      "size": 276960,
+      "sha256": "3edb1ebbbfb38c77bb30c2bfeee3af879ff95961fa28a02742156c6927b9cc71"
+    },
+    "llama-connect": {
+      "size": 9729072,
+      "sha256": "0f57652dee1df5a5d69dfb11a8775f864345cfb881b2bd34c6ca6c409ce73d25"
+    },
+    "libggml-cpu-zen4.so": {
+      "size": 1599568,
+      "sha256": "8a34f2f5ab19db4556a785bcd5e6ef64a6f186a48b3f20138c25683b57986b31"
+    },
+    "llama": {
+      "size": 62376,
+      "sha256": "e6b491dda0ea7d85a93a1102c58b4a70b860afcab172a46ff050d5c62ed76aaf"
+    },
+    "libggml-cpu-skylakex.so": {
+      "size": 1583408,
+      "sha256": "4f9a435bf223acc379617fb1619d25195ea3222efde4802b841970a535b0ddb8"
+    },
+    "llama-qwen2vl-cli": {
+      "size": 16952,
+      "sha256": "053ff1b820407b8a1836b0b05d1ffcc91e56b6531f08d9b00b8dfb97a41de294"
+    },
+    "llama-tts": {
+      "size": 49720,
+      "sha256": "106ccf8da2a83deb1de31162e73ea148a2c576014f43497030b8eba9afaab85f"
+    },
+    "llama-gemma3-cli": {
+      "size": 16952,
+      "sha256": "053ff1b820407b8a1836b0b05d1ffcc91e56b6531f08d9b00b8dfb97a41de294"
+    },
+    "llama-imatrix": {
+      "size": 221232,
+      "sha256": "a7b79f50ffb67e44d5785eb7b5989b4d078ccb385f04e96bf41c6ed7a507d2e6"
+    },
+    "ggml-rpc-server": {
+      "size": 195344,
+      "sha256": "1bd0c0aa6d6ee8ccadb3ae706afe0b55e9ed57b2cdcb4f419e7d665d0148bd50"
+    },
+    "libllama.so.0.8.0": {
+      "size": 5361824,
+      "sha256": "da1e126ab98e2a8b52abc2a79589a5f9bde160e43f4c1f40469ef8927736da7b"
+    },
+    "libggml-cpu-icelake.so": {
+      "size": 1599496,
+      "sha256": "15e9facf9c5731c3d744355bff4227a13bc88e9cd2d2ae44cf002afdc406e13d"
+    },
+    "llama-llava-cli": {
+      "size": 16952,
+      "sha256": "053ff1b820407b8a1836b0b05d1ffcc91e56b6531f08d9b00b8dfb97a41de294"
+    },
+    "llama-perplexity": {
+      "size": 15968,
+      "sha256": "1c06240ed8594fd377d655aef2dab0865431e3e779c06638474c96b38e6d74a0"
+    },
+    "libggml-base.so.0.28.0": {
+      "size": 929000,
+      "sha256": "90db216a47d3fcdd972bcf5e771bd6c036028237cb2152329b04ad2f7278efeb"
+    },
+    "llama-cli": {
+      "size": 1510816,
+      "sha256": "094d4c5499543584e8d253cb1c8b9a2e4bc6d15b71b299befd54184210db5bc0"
+    },
+    "llama-results": {
+      "size": 50264,
+      "sha256": "1e9a44fe50533d0b8cbf634dc77a73b1996eaa68b4246d5a52f3e83e0671cade"
+    },
+    "libllama-bench-impl.so": {
+      "size": 490560,
+      "sha256": "f8cc87e84ff172c58389e7786257c87156c160bbc0970b8ac24803a46d708859"
+    },
+    "libggml-cpu-cascadelake.so": {
+      "size": 1599496,
+      "sha256": "2f98b02e9706475689a629d4e41813a2c1bf08b17f9655ab5a007e062a3c2d82"
+    },
+    "libllama-completion-impl.so": {
+      "size": 144864,
+      "sha256": "117ad8cb0be526532f545c7c12623b49c4c38d6365188dbdcdb4989ec3fd9173"
+    },
+    "libggml-cpu-haswell.so": {
+      "size": 1438128,
+      "sha256": "37c755982f13955f7b95c5521f1d1a3fa34f2f27568ba60b97351484007550a5"
+    },
+    "llama-mtmd-cli": {
+      "size": 101376,
+      "sha256": "d838e90c56b3acfc4a14d9615010546eaba61394aca3e8a861cffc0971274502"
+    },
+    "llama-mtmd-debug": {
+      "size": 54376,
+      "sha256": "35408d2c6cafdddfe61d48cb85a4a7f411cb8ceb29119d38e34854513c815c9d"
+    },
+    "libggml-cpu-ivybridge.so": {
+      "size": 1373752,
+      "sha256": "55687beb2005976403bb54f74f458bdc75ebc861a04a282b759f1a55b239ee78"
+    },
+    "llama-fit-params": {
+      "size": 15968,
+      "sha256": "b2ad073a0c093706e5dfdfe2c9864d199ed921e49ea0383a7d0013e2ad8a81c8"
+    },
+    "llama-quantize": {
+      "size": 17864,
+      "sha256": "c07df05ebc2c032667e3fba498024af0d71c89eba964655030c46c56085cebde"
+    },
+    "libggml-cpu-sandybridge.so": {
+      "size": 1372800,
+      "sha256": "3bd522c900b58aa9700d35654a4d8111d8a083cca7eb6ad31115bdbb59a5f48d"
+    },
+    "libggml.so.0.28.0": {
+      "size": 51040,
+      "sha256": "8643a58bb37af6fb153e2ea98b48efa227855725ee51c05f4ca76b9867956463"
+    },
+    "libllama-server-impl.so": {
+      "size": 8281320,
+      "sha256": "b094ea8b105e0bd2f06219ea01504df6e600ea944d84abe25a5a705947d22e4c"
+    },
+    "llama-batched-bench": {
+      "size": 15976,
+      "sha256": "3b70e62c5c5cf43c8c436622a845ad4b80c01837d6ba3a10c90e39b219bbd2ab"
+    },
+    "libllama-common.so.0.8.0": {
+      "size": 6758616,
+      "sha256": "91b98807bad4a476af731d3b56c94c0425e8b3ac69ccda1dcfe3cc15703c4724"
+    },
+    "libggml-cpu-sapphirerapids.so": {
+      "size": 1865872,
+      "sha256": "7922988ba01aa5e18f7a4e95574c494646cdeb4ac444c0f6f74ca36dc95e9905"
+    },
+    "libggml-cpu-piledriver.so": {
+      "size": 1369656,
+      "sha256": "0bd26ddd7e20d727641200aafd6d7cef507812ed9593c3028840fd17da573f80"
+    },
+    "libggml-cpu-x64.so": {
+      "size": 976464,
+      "sha256": "601c9bfe22723f56f9fb14aaef210ffe27caced7d8359db0dc879f5c1a31a0a8"
+    },
+    "libggml-cpu-cooperlake.so": {
+      "size": 1599568,
+      "sha256": "57a02f46141a7e42ddc8e5217f26be6c0579bb65661fd895110116c7e060b27b"
+    },
+    "libmtmd.so.0.8.0": {
+      "size": 2211264,
+      "sha256": "285a3848388e4da4eaedba4fb179aa9e65202ce6754ff49f6bceeda21358a75a"
+    },
+    "llama-completion": {
+      "size": 15968,
+      "sha256": "7119bef261611b26f326f7c4da4dc3fdeb7bb28e2faf1ec392bda7b21215ef52"
+    },
+    "libggml-rpc.so": {
+      "size": 319896,
+      "sha256": "39d3e844f1985afd722007641cd28a2161e86981835474ee406278edf6588620"
+    },
+    "libggml-cpu-sse42.so": {
+      "size": 980440,
+      "sha256": "2aaa8782f772b3d3374eedef14dc02049e8f6cec0dbb72cddfa3802fa6038c2b"
+    },
+    "libllama-batched-bench-impl.so": {
+      "size": 48904,
+      "sha256": "5d46f2b7f9c63e6e23c47ee606dcbffb25a851cef9b785f9d35337a2fcf5cc8b"
+    },
+    "llama-server": {
+      "size": 17864,
+      "sha256": "2e364136408978339b65aaebf0effe5c1433e71aa2a2f2632eaa8deff989a83b"
+    },
+    "LICENSE": {
+      "size": 1078,
+      "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d"
+    }
+  },
+  "links": {
+    "libllama.so.0": "libllama.so.0.8.0",
+    "libmtmd.so": "libmtmd.so.0",
+    "libggml-base.so.0": "libggml-base.so.0.28.0",
+    "libllama-common.so.0": "libllama-common.so.0.8.0",
+    "libggml.so.0": "libggml.so.0.28.0",
+    "libllama.so": "libllama.so.0",
+    "libllama-common.so": "libllama-common.so.0",
+    "libmtmd.so.0": "libmtmd.so.0.8.0",
+    "libggml-base.so": "libggml-base.so.0",
+    "libggml.so": "libggml.so.0"
+  }
+}

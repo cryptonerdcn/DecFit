@@ -1,0 +1,42 @@
+{
+  "id": "modernbert-large-classify-onnx-cpu",
+  "repo": "MoritzLaurer/ModernBERT-large-zeroshot-v2.0",
+  "revision": "a51e07b524299e309dd2b88d48b0cfa2bd9ec598",
+  "assets": [
+    {
+      "name": "onnx/model.onnx",
+      "size": 1583815100,
+      "sha256": "f46163a517e91ce30a1de9a93eaa54b735544d5ad52512a1690e0516a29ac26b",
+      "kind": "onnx",
+      "url": "https://huggingface.co/MoritzLaurer/ModernBERT-large-zeroshot-v2.0/resolve/a51e07b524299e309dd2b88d48b0cfa2bd9ec598/onnx/model.onnx?download=true"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 3583228,
+      "sha256": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+      "kind": "tokenizer",
+      "url": "https://huggingface.co/MoritzLaurer/ModernBERT-large-zeroshot-v2.0/resolve/a51e07b524299e309dd2b88d48b0cfa2bd9ec598/tokenizer.json?download=true"
+    },
+    {
+      "name": "config.json",
+      "size": 1471,
+      "sha256": "ababd87e19a2c783e08495996e5e32e7d6661ea66686ba41fd02f9e7d46d547f",
+      "kind": "metadata",
+      "url": "https://huggingface.co/MoritzLaurer/ModernBERT-large-zeroshot-v2.0/resolve/a51e07b524299e309dd2b88d48b0cfa2bd9ec598/config.json?download=true"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 20839,
+      "sha256": "c5a7dfd44d93c5d7ed9b2ddcd7a6018e935ec7d53f1de45910ea9868e0ff1c17",
+      "kind": "metadata",
+      "url": "https://huggingface.co/MoritzLaurer/ModernBERT-large-zeroshot-v2.0/resolve/a51e07b524299e309dd2b88d48b0cfa2bd9ec598/tokenizer_config.json?download=true"
+    },
+    {
+      "name": "README.md",
+      "size": 3245,
+      "sha256": "f5edbc9131c60af9e108be1e2ea2d4edfe75e606218114994059cee65e5f4d1b",
+      "kind": "metadata",
+      "url": "https://huggingface.co/MoritzLaurer/ModernBERT-large-zeroshot-v2.0/resolve/a51e07b524299e309dd2b88d48b0cfa2bd9ec598/README.md?download=true"
+    }
+  ]
+}

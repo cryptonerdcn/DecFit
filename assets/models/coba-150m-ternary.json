@@ -1,0 +1,77 @@
+{
+  "id": "coba-150m-ternary-onnx-cpu",
+  "repo": "ollaya-dev/coba-150m-ternary",
+  "revision": "b5f7c77b93bc83559b1549c32026ee834a23280f",
+  "assets": [
+    {
+      "name": "onnx/model.onnx",
+      "size": 63030220,
+      "sha256": "97767cc1769199946eb70229cfa9257613dd803112c27b24aadca12904022706",
+      "kind": "onnx",
+      "url": "https://huggingface.co/ollaya-dev/coba-150m-ternary/resolve/b5f7c77b93bc83559b1549c32026ee834a23280f/onnx/model.onnx?download=true"
+    },
+    {
+      "name": "tokenizer/tokenizer.json",
+      "size": 3583228,
+      "sha256": "6c8aaa9a542084f2457eab775d4eeb51f92a70c0fd9de28d5edb0ddec3c08d30",
+      "kind": "tokenizer",
+      "url": "https://huggingface.co/ollaya-dev/coba-150m-ternary/resolve/b5f7c77b93bc83559b1549c32026ee834a23280f/tokenizer/tokenizer.json?download=true"
+    },
+    {
+      "name": "tokenizer/tokenizer_config.json",
+      "size": 337,
+      "sha256": "08d4cf3ac4dca381759441b85b91a6d40e688471dcd33d15d6649eb0a9a854d1",
+      "kind": "metadata",
+      "url": "https://huggingface.co/ollaya-dev/coba-150m-ternary/resolve/b5f7c77b93bc83559b1549c32026ee834a23280f/tokenizer/tokenizer_config.json?download=true"
+    },
+    {
+      "name": "decision.json",
+      "size": 457,
+      "sha256": "b01dafbc1f887d3498e0106911067400a17287d99f968c6446901c8416713169",
+      "kind": "metadata",
+      "url": "https://huggingface.co/ollaya-dev/coba-150m-ternary/resolve/b5f7c77b93bc83559b1549c32026ee834a23280f/decision.json?download=true"
+    },
+    {
+      "name": "calibration.json",
+      "size": 86,
+      "sha256": "47d66a5ec6473f994cd9347adc58d75ff6588a67a5498fc7d39e9fc1c531476b",
+      "kind": "metadata",
+      "url": "https://huggingface.co/ollaya-dev/coba-150m-ternary/resolve/b5f7c77b93bc83559b1549c32026ee834a23280f/calibration.json?download=true"
+    },
+    {
+      "name": "encoder/config.json",
+      "size": 1951,
+      "sha256": "5649ed05233cc6f541c30cebae9d67b80ef6f5687527c94daeca47930059be26",
+      "kind": "metadata",
+      "url": "https://huggingface.co/ollaya-dev/coba-150m-ternary/resolve/b5f7c77b93bc83559b1549c32026ee834a23280f/encoder/config.json?download=true"
+    },
+    {
+      "name": "README.md",
+      "size": 6254,
+      "sha256": "880b22f61bef77ed6772c9f47df18b23e000ba4b5e6fd30ca5e0d3c7d6f4646a",
+      "kind": "metadata",
+      "url": "https://huggingface.co/ollaya-dev/coba-150m-ternary/resolve/b5f7c77b93bc83559b1549c32026ee834a23280f/README.md?download=true"
+    },
+    {
+      "name": "LICENSE",
+      "size": 10173,
+      "sha256": "a6cba85bc92e0cff7a450b1d873c0eaa2e9fc96bf472df0247a26bec77bf3ff9",
+      "kind": "metadata",
+      "url": "https://huggingface.co/ollaya-dev/coba-150m-ternary/resolve/b5f7c77b93bc83559b1549c32026ee834a23280f/LICENSE?download=true"
+    },
+    {
+      "name": "NOTICE",
+      "size": 1300,
+      "sha256": "ecb02baa6b8cbc327f2ba66ec319dddcea5ddb067f9c04b679be77e2b00327aa",
+      "kind": "metadata",
+      "url": "https://huggingface.co/ollaya-dev/coba-150m-ternary/resolve/b5f7c77b93bc83559b1549c32026ee834a23280f/NOTICE?download=true"
+    },
+    {
+      "name": "DATA_SOURCES.tsv",
+      "size": 10783,
+      "sha256": "3a7255cff76310c699264992ad8c271571366a48bd581adc1cfb0c8fb99b5b66",
+      "kind": "metadata",
+      "url": "https://huggingface.co/ollaya-dev/coba-150m-ternary/resolve/b5f7c77b93bc83559b1549c32026ee834a23280f/DATA_SOURCES.tsv?download=true"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+┌ DecFit - local decision models ────────────────────────────────────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk free 120 GiB | Metal available | macos / aarch64                  │
+│Selected device: cpu | hardware fit and DecFit integration are separate                                     │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│[1 Browse] [2 Detail] [3 Deployment] [4 Service] [5 Help]   Balanced rerank zh | All | Search:              │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Model browser (38) ───────────────────────────────────────────────────┐┌ Selected model ───────────────────┐
+│  Model / binding                      Host fit    DecFit       Scope  ││bge-reranker-v2-m3-onnx-cpu        │
+│> bge-reranker-v2-m3-onnx-cpu          READY       ONE-CLICK    MATCH  ││                                   │
+│  minilm-l6-rerank-int8-onnx-cpu       READY       ONE-CLICK    UNKNOWN││Family: BGE                        │
+│  minilm-l6-rerank-onnx-cpu            READY       ONE-CLICK    UNKNOWN││Path: v2-m3 FP32 ONNX / Rust CPU   │
+│  julia-1-gguf-q8-cpu                  READY       ONE-CLICK    OTHER  ││session                            │
+│  decima-base-clean-int8-onnx-cpu      READY       ONE-CLICK    OTHER  ││Fit: READY                         │
+│  vela-2.0-onnx-cpu                    READY       ONE-CLICK    OTHER  ││DecFit: ONE-CLICK                  │
+│  decima-base-clean-fp32-onnx-cpu      READY       ONE-CLICK    OTHER  ││License: Apache-2.0                │
+│  gliner2.5-multi-decide-torch-cpu     CANDIDATE   RESEARCH     OTHER  ││Download: 2182 MiB                 │
+│  cj-medical-torch-cpu                 CANDIDATE   RESEARCH     OTHER  ││                                   │
+│  arc-decide-0.4b-onnx-cpu             CANDIDATE   RESEARCH     OTHER  ││Quality: see detail                │
+│  laya-multilingual                    READY       ONE-CLICK    OTHER  ││Latency: run decfit bench for this │
+│  laya-multilingual-coreml             READY       ONE-CLICK    OTHER  ││machine                            │
+│  laya-multilingual-mlx                CANDIDATE   RESEARCH     OTHER  ││                                   │
+│  laya-multilingual-coreml-ane-fp16    CANDIDATE   RESEARCH     OTHER  ││Multilingual query/document rerank;│
+│  laya-multilingual-coreml-ane-w8      CANDIDATE   RESEARCH     OTHER  ││fixed community FP32 graph with    │
+│  coba-150m-ternary-onnx-cpu           READY       ONE-CLICK    OTHER  ││original tokenizer and independent │
+│  modernbert-large-classify-int8-onnx- CANDIDATE   RESEARCH     OTHER  ││Torch check. 512 tokens per pair,  │
+│  decision-2.0-kai-0.6b-gguf-q8-cpu    CANDIDATE   RESEARCH     OTHER  ││32 pairs, 8192 request tokens; no  │
+│  decider-0.8b-gguf-q8-cpu             READY       ONE-CLICK    OTHER  ││truncation. CPU only; tested on 48 │
+│  laya-typed-decisions                 READY       ONE-CLICK    OTHER  ││GiB M4 Pro only. Memory gate is    │
+│  decider-2b-v11-gguf-q4-cpu           READY       ONE-CLICK    OTHER  ││preliminary.                       │
+│  modernbert-large-classify-onnx-cpu   READY       ONE-CLICK    OTHER  ││                                   │
+└───────────────────────────────────────────────────────────────────────┘└───────────────────────────────────┘
+┌ Status ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│Pick: bge-reranker-v2-m3-onnx-cpu (cpu) | Balanced                                                          │
+│Enter details  3 deploy  i import  v plan  c compare  / search  q quit                                      │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘

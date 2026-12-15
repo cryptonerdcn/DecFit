@@ -1,0 +1,422 @@
+{
+  "schema_version": 1,
+  "scope": "Exact pinned upstream fix ancestry and residual source observations. These records do not replace source/advisory-bound admission policy or prove every packaged optional API is safe.",
+  "reviewed_date": "2026-11-01",
+  "replacement": {
+    "component_id": "llama-cpp-b12020",
+    "release": "b12020",
+    "commit": "0ec4027a2a0183de87c007069adddc06e665f7de",
+    "replaces": [
+      "llama-cpp-b10964",
+      "llama-cpp-vendor-035"
+    ]
+  },
+  "osv_commit_query": {
+    "url": "https://api.osv.dev/v1/query",
+    "commit": "0ec4027a2a0183de87c007069adddc06e665f7de",
+    "response_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "matches": 0
+  },
+  "reviews": [
+    {
+      "advisory": "CVE-2026-107183",
+      "component_ids": [
+        "llama-cpp-b12020"
+      ],
+      "component_commit": "0ec4027a2a0183de87c007069adddc06e665f7de",
+      "disposition": "fixed_commit_is_ancestor",
+      "primary_source": "https://cveawg.mitre.org/api/cve/CVE-2026-107183",
+      "fixed_commits": [
+        "dbe4c3ed42343f0a7ba0fd7e808ffeaca404d29f"
+      ],
+      "comparisons": [
+        {
+          "fixed_commit": "dbe4c3ed42343f0a7ba0fd7e808ffeaca404d29f",
+          "url": "https://api.github.com/repos/ggml-org/llama.cpp/compare/dbe4c3ed42343f0a7ba0fd7e808ffeaca404d29f...0ec4027a2a0183de87c007069adddc06e665f7de",
+          "response_sha256": "2e00d2261b8c23fa3ad83dcf90911d6b71285497e25593058509b775fa7d5ae0",
+          "status": "ahead",
+          "behind_by": 0,
+          "merge_base_commit": "dbe4c3ed42343f0a7ba0fd7e808ffeaca404d29f"
+        }
+      ],
+      "current_source_checks": [
+        {
+          "path": "common/chat-peg-parser.cpp",
+          "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/common/chat-peg-parser.cpp",
+          "source_sha256": "895755d892a759fdf96c9c5b67202f2201228d286ddfe1b7b699d07f063cebec",
+          "method": "Exact literal guard/state assignment presence in the pinned current source, in addition to fixed-commit ancestry; not proof that no related bug exists.",
+          "required_literals": [
+            "pending_tool_call.reset();\n            current_tool = nullptr;"
+          ],
+          "present": true
+        }
+      ]
+    },
+    {
+      "advisory": "CVE-2026-116096",
+      "component_ids": [
+        "llama-cpp-b12020"
+      ],
+      "component_commit": "0ec4027a2a0183de87c007069adddc06e665f7de",
+      "disposition": "fixed_commit_is_ancestor",
+      "primary_source": "https://cveawg.mitre.org/api/cve/CVE-2026-116096",
+      "fixed_commits": [
+        "0a1ef309cdbb9f2024f58a38fb4c42352c5db569"
+      ],
+      "comparisons": [
+        {
+          "fixed_commit": "0a1ef309cdbb9f2024f58a38fb4c42352c5db569",
+          "url": "https://api.github.com/repos/ggml-org/llama.cpp/compare/0a1ef309cdbb9f2024f58a38fb4c42352c5db569...0ec4027a2a0183de87c007069adddc06e665f7de",
+          "response_sha256": "d58722c0ae5809209187ea8d59643cb409c7f9fb49e2ba50116ce1b8ffa42d2d",
+          "status": "ahead",
+          "behind_by": 0,
+          "merge_base_commit": "0a1ef309cdbb9f2024f58a38fb4c42352c5db569"
+        }
+      ],
+      "current_source_checks": [
+        {
+          "path": "tools/mtmd/clip.cpp",
+          "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/tools/mtmd/clip.cpp",
+          "source_sha256": "75b381f070a93a9eb98b235f8f14cba1e46ae2472853e23fa4d6591ec3f14e9b",
+          "method": "Exact literal guard/state assignment presence in the pinned current source, in addition to fixed-commit ancestry; not proof that no related bug exists.",
+          "required_literals": [
+            "GGML_ASSERT(ggml_nbytes(src) == ggml_nbytes(dst));",
+            "clip_gen_state * clip_gen_state_init"
+          ],
+          "present": true
+        }
+      ],
+      "remaining_limit": "The advisory describes conversion of a silent heap write to a release-active size assertion/abort. This is not by-construction acceptance of arbitrary malicious Pocket-TTS mmproj files. Current managed decision bindings do not load Pocket-TTS/audio mmproj or call audio-generation entries."
+    },
+    {
+      "advisory": "CVE-2026-116829",
+      "component_ids": [
+        "llama-cpp-b12020"
+      ],
+      "component_commit": "0ec4027a2a0183de87c007069adddc06e665f7de",
+      "disposition": "fixed_commit_is_ancestor",
+      "primary_source": "https://cveawg.mitre.org/api/cve/CVE-2026-116829",
+      "fixed_commits": [
+        "2149c00f4442dc59302e134a02e4c99d5f7ed9fc",
+        "d81235049384534c167caea52b85a694f6103d14"
+      ],
+      "comparisons": [
+        {
+          "fixed_commit": "2149c00f4442dc59302e134a02e4c99d5f7ed9fc",
+          "url": "https://api.github.com/repos/ggml-org/llama.cpp/compare/2149c00f4442dc59302e134a02e4c99d5f7ed9fc...0ec4027a2a0183de87c007069adddc06e665f7de",
+          "response_sha256": "483172a2a0336aa560e41635eae32e5e08722873791615a119ac7caf69b93157",
+          "status": "ahead",
+          "behind_by": 0,
+          "merge_base_commit": "2149c00f4442dc59302e134a02e4c99d5f7ed9fc"
+        },
+        {
+          "fixed_commit": "d81235049384534c167caea52b85a694f6103d14",
+          "url": "https://api.github.com/repos/ggml-org/llama.cpp/compare/d81235049384534c167caea52b85a694f6103d14...0ec4027a2a0183de87c007069adddc06e665f7de",
+          "response_sha256": "802361a834d223404f51154726de421a5f9bcdee0850d243b028afc4acd1e86d",
+          "status": "ahead",
+          "behind_by": 0,
+          "merge_base_commit": "d81235049384534c167caea52b85a694f6103d14"
+        }
+      ],
+      "current_source_checks": [
+        {
+          "path": "ggml/src/ggml.c",
+          "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/ggml/src/ggml.c",
+          "source_sha256": "f3e6cbbe573473e2df510d2820f98ef56d87e11fe92979ac7b3aa6b8105b7864",
+          "method": "Exact literal guard/state assignment presence in the pinned current source, in addition to fixed-commit ancestry; not proof that no related bug exists.",
+          "required_literals": [
+            "GGML_ASSERT(INT64_MAX / ne[i] > current_nelements);"
+          ],
+          "present": true
+        },
+        {
+          "path": "ggml/src/gguf.cpp",
+          "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/ggml/src/gguf.cpp",
+          "source_sha256": "7505d6a434dc740941a682fd3b476ef9bd9893ab76adf18c9969daa528bd5be5",
+          "method": "Exact literal guard/state assignment presence in the pinned current source, in addition to fixed-commit ancestry; not proof that no related bug exists.",
+          "required_literals": [
+            "if (INT64_MAX / info.t.ne[i] < current_nelements)"
+          ],
+          "present": true
+        }
+      ]
+    },
+    {
+      "advisory": "CVE-2026-116840",
+      "component_ids": [
+        "llama-cpp-b12020"
+      ],
+      "component_commit": "0ec4027a2a0183de87c007069adddc06e665f7de",
+      "disposition": "fixed_commit_is_ancestor",
+      "primary_source": "https://cveawg.mitre.org/api/cve/CVE-2026-116840",
+      "fixed_commits": [
+        "a6ea155d3d38b3f6f43d0c0dc29c2d592413ef44",
+        "d81235049384534c167caea52b85a694f6103d14"
+      ],
+      "comparisons": [
+        {
+          "fixed_commit": "a6ea155d3d38b3f6f43d0c0dc29c2d592413ef44",
+          "url": "https://api.github.com/repos/ggml-org/llama.cpp/compare/a6ea155d3d38b3f6f43d0c0dc29c2d592413ef44...0ec4027a2a0183de87c007069adddc06e665f7de",
+          "response_sha256": "841910b5eb84413a3c23ec5b20fcc6abeb3500f552cb04f4a3e06c4e165d6fa7",
+          "status": "ahead",
+          "behind_by": 0,
+          "merge_base_commit": "a6ea155d3d38b3f6f43d0c0dc29c2d592413ef44"
+        },
+        {
+          "fixed_commit": "d81235049384534c167caea52b85a694f6103d14",
+          "url": "https://api.github.com/repos/ggml-org/llama.cpp/compare/d81235049384534c167caea52b85a694f6103d14...0ec4027a2a0183de87c007069adddc06e665f7de",
+          "response_sha256": "802361a834d223404f51154726de421a5f9bcdee0850d243b028afc4acd1e86d",
+          "status": "ahead",
+          "behind_by": 0,
+          "merge_base_commit": "d81235049384534c167caea52b85a694f6103d14"
+        }
+      ],
+      "current_source_checks": [
+        {
+          "path": "ggml/src/gguf.cpp",
+          "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/ggml/src/gguf.cpp",
+          "source_sha256": "7505d6a434dc740941a682fd3b476ef9bd9893ab76adf18c9969daa528bd5be5",
+          "method": "Exact literal guard/state assignment presence in the pinned current source, in addition to fixed-commit ancestry; not proof that no related bug exists.",
+          "required_literals": [
+            "if (nbytes > SIZE_MAX - (ctx->alignment - 1))"
+          ],
+          "present": true
+        }
+      ]
+    },
+    {
+      "advisory": "CVE-2026-118375",
+      "component_ids": [
+        "llama-cpp-b12020"
+      ],
+      "component_commit": "0ec4027a2a0183de87c007069adddc06e665f7de",
+      "disposition": "fixed_commit_is_ancestor",
+      "primary_source": "https://cveawg.mitre.org/api/cve/CVE-2026-118375",
+      "fixed_commits": [
+        "9a0fde9967fa1a35b6e5dd1f47e1a3648b6fecc1"
+      ],
+      "comparisons": [
+        {
+          "fixed_commit": "9a0fde9967fa1a35b6e5dd1f47e1a3648b6fecc1",
+          "url": "https://api.github.com/repos/ggml-org/llama.cpp/compare/9a0fde9967fa1a35b6e5dd1f47e1a3648b6fecc1...0ec4027a2a0183de87c007069adddc06e665f7de",
+          "response_sha256": "b6d2e606739a59e6fc9b50bda9095099eef1e84aa9cf66d28d4ea360b547ee2c",
+          "status": "ahead",
+          "behind_by": 0,
+          "merge_base_commit": "9a0fde9967fa1a35b6e5dd1f47e1a3648b6fecc1"
+        }
+      ],
+      "current_source_checks": [
+        {
+          "path": "ggml/src/ggml-rpc/transport.cpp",
+          "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/ggml/src/ggml-rpc/transport.cpp",
+          "source_sha256": "cd61f2ec3968d2cfc90eb2ea30f9a2762f5160b14a9bddfcd64b11361fc8da43",
+          "method": "Exact literal guard/state assignment presence in the pinned current source, in addition to fixed-commit ancestry; not proof that no related bug exists.",
+          "required_literals": [
+            "if (got > rem)"
+          ],
+          "present": true
+        }
+      ]
+    },
+    {
+      "advisory": "CVE-2026-119052",
+      "component_ids": [
+        "llama-cpp-b12020"
+      ],
+      "component_commit": "0ec4027a2a0183de87c007069adddc06e665f7de",
+      "disposition": "fixed_commit_is_ancestor",
+      "primary_source": "https://cveawg.mitre.org/api/cve/CVE-2026-119052",
+      "fixed_commits": [
+        "7ecb57f7adbea2928aa468ad2aecf05b10725ad4"
+      ],
+      "comparisons": [
+        {
+          "fixed_commit": "7ecb57f7adbea2928aa468ad2aecf05b10725ad4",
+          "url": "https://api.github.com/repos/ggml-org/llama.cpp/compare/7ecb57f7adbea2928aa468ad2aecf05b10725ad4...0ec4027a2a0183de87c007069adddc06e665f7de",
+          "response_sha256": "63d7f736ced1cadbbb046225d50a119de23dac06663bf3efa22df9a204c74931",
+          "status": "ahead",
+          "behind_by": 0,
+          "merge_base_commit": "7ecb57f7adbea2928aa468ad2aecf05b10725ad4"
+        }
+      ],
+      "current_source_checks": [
+        {
+          "path": "ggml/src/ggml-rpc/ggml-rpc.cpp",
+          "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/ggml/src/ggml-rpc/ggml-rpc.cpp",
+          "source_sha256": "f033986772f2d476080f99bf2436838d452303b45b4820173795c79aaa25cc04",
+          "method": "Exact literal guard/state assignment presence in the pinned current source, in addition to fixed-commit ancestry; not proof that no related bug exists.",
+          "required_literals": [
+            "catch (const std::length_error &)"
+          ],
+          "present": true
+        }
+      ]
+    },
+    {
+      "advisory": "CVE-2026-116467",
+      "component_ids": [
+        "llama-cpp-b12020"
+      ],
+      "component_commit": "0ec4027a2a0183de87c007069adddc06e665f7de",
+      "disposition": "source_residual_requires_managed_entry_conditions",
+      "index_result": "Dated OSV commit query has no match; this is not proof of a code fix.",
+      "primary_source": "https://cveawg.mitre.org/api/cve/CVE-2026-116467",
+      "fixed_commits": [],
+      "source_present": true,
+      "source_evidence": {
+        "commit": "0ec4027a2a0183de87c007069adddc06e665f7de",
+        "path": "src/llama-sampler.cpp",
+        "sha256": "6313214bf0a4146036f3d62846299cba4fa9804757c353140a04de52130cf496",
+        "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/src/llama-sampler.cpp"
+      },
+      "binary_presence": {
+        "platform": "macos-aarch64",
+        "present": true,
+        "library": "libllama.0.8.0.dylib",
+        "library_sha256": "380640b1827c66e2938e972f66cb556c9891f82f13e54327e2191472d393db9b",
+        "symbols": [
+          "00000000001d43f4 T _llama_sampler_init_mirostat",
+          "00000000001d44bc T _llama_sampler_init_mirostat_v2"
+        ],
+        "meaning": "The relevant implementation symbol is present. Symbol presence does not establish exploitability."
+      },
+      "managed_api_precondition": "Current typed decision adapters resolve encode/decode/logit functions and never resolve/call llama_sampler or Mirostat; no sampling settings are accepted by the HTTP decision API.",
+      "evidence": [
+        "src/runtime/llama.rs",
+        "src/process_env.rs",
+        "src/worker_sandbox.rs",
+        "src/worker_sandbox/macos.rs"
+      ],
+      "unverified": "No claim that this source condition is fixed. New sampling, RPC, arbitrary library, or network routes require new review.",
+      "proposed_patch": {
+        "url": "https://api.github.com/repos/ggml-org/llama.cpp/pulls/29992",
+        "response_sha256": "ff7a5ff11edb0246de36f9c8487ea823f4a7f84bace5fedc06a3d40ed0344df9",
+        "merged": false,
+        "state": "closed",
+        "finding": "Current pinned sampler source is identical in b12020 and b11946 and does not contain the proposed finite guard."
+      }
+    },
+    {
+      "advisory": "CVE-2026-116467",
+      "component_ids": [
+        "llama-native-server"
+      ],
+      "component_commit": "8ca4060b7e30e76baaa5670ee1ec1b760b7f8552",
+      "disposition": "separate_server_source_residual_needs_review",
+      "index_result": "Dated OSV commit query has no match; not proof of a code fix.",
+      "source_present": true,
+      "source_evidence": {
+        "commit": "8ca4060b7e30e76baaa5670ee1ec1b760b7f8552",
+        "path": "src/llama-sampler.cpp",
+        "sha256": "6313214bf0a4146036f3d62846299cba4fa9804757c353140a04de52130cf496",
+        "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/8ca4060b7e30e76baaa5670ee1ec1b760b7f8552/src/llama-sampler.cpp"
+      },
+      "binary_presence": {
+        "present": "unknown",
+        "reason": "This task retains the special precompiled Julia server and does not infer optional binary functions from its source."
+      },
+      "managed_api_precondition": "The Julia worker sends fixed typed systemone requests; its managed body does not expose Mirostat/generation controls. A separate entry review is needed if server routes or request forwarding change.",
+      "evidence": [
+        "src/models/native_server.rs",
+        "src/runtime/native_server.rs",
+        "src/worker_sandbox.rs"
+      ],
+      "unverified": "Retained separate server chain is not upgraded by this change. Source residual is visible independently of a zero index result."
+    },
+    {
+      "advisory": "CVE-2026-86317",
+      "component_ids": [
+        "llama-cpp-b12020"
+      ],
+      "component_commit": "0ec4027a2a0183de87c007069adddc06e665f7de",
+      "disposition": "source_residual_requires_managed_entry_conditions",
+      "index_result": "Dated OSV commit query has no match; this is not proof of a code fix.",
+      "primary_source": "https://cveawg.mitre.org/api/cve/CVE-2026-86317",
+      "fixed_commits": [],
+      "source_present": true,
+      "source_evidence": {
+        "commit": "0ec4027a2a0183de87c007069adddc06e665f7de",
+        "path": "ggml/src/ggml-rpc/ggml-rpc.cpp",
+        "sha256": "f033986772f2d476080f99bf2436838d452303b45b4820173795c79aaa25cc04",
+        "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/0ec4027a2a0183de87c007069adddc06e665f7de/ggml/src/ggml-rpc/ggml-rpc.cpp"
+      },
+      "binary_presence": {
+        "platform": "macos-aarch64",
+        "present": true,
+        "library": "libggml-rpc.0.28.0.dylib",
+        "library_sha256": "a9e9fcd3b4086e007aa826aa1c3a96885545a02b535445fbd49c1a0e0749a2ad",
+        "symbols": [
+          "0000000000006314 T __ZN10rpc_server18deserialize_tensorEP12ggml_contextPK10rpc_tensor"
+        ],
+        "meaning": "The relevant implementation symbol is present. Symbol presence does not establish exploitability."
+      },
+      "managed_api_precondition": "No managed library adapter starts an RPC server, resolves an RPC server entry, or accepts an RPC endpoint; ambient GGML/RPC configuration is removed. The mandatory library workers have no network permission.",
+      "evidence": [
+        "src/runtime/llama.rs",
+        "src/process_env.rs",
+        "src/worker_sandbox.rs",
+        "src/worker_sandbox/macos.rs"
+      ],
+      "unverified": "No claim that this source condition is fixed. New sampling, RPC, arbitrary library, or network routes require new review."
+    },
+    {
+      "advisory": "CVE-2026-86317",
+      "component_ids": [
+        "llama-native-server"
+      ],
+      "component_commit": "8ca4060b7e30e76baaa5670ee1ec1b760b7f8552",
+      "disposition": "separate_server_source_residual_needs_review",
+      "index_result": "Dated OSV commit query has no match; not proof of a code fix.",
+      "source_present": true,
+      "source_evidence": {
+        "commit": "8ca4060b7e30e76baaa5670ee1ec1b760b7f8552",
+        "path": "ggml/src/ggml-rpc/ggml-rpc.cpp",
+        "sha256": "0ad4d40a92086460e9896d8849e067b806e8e90fd9dd93d416dfed680edae19e",
+        "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/8ca4060b7e30e76baaa5670ee1ec1b760b7f8552/ggml/src/ggml-rpc/ggml-rpc.cpp"
+      },
+      "binary_presence": {
+        "present": "unknown",
+        "reason": "This task retains the special precompiled Julia server and does not infer optional binary functions from its source."
+      },
+      "managed_api_precondition": "The Julia runtime starts its selected systemone server, not rpc-server; no managed RPC endpoint is provided. Sandbox network permission is limited to its required loopback listen port.",
+      "evidence": [
+        "src/models/native_server.rs",
+        "src/runtime/native_server.rs",
+        "src/worker_sandbox.rs"
+      ],
+      "unverified": "Retained separate server chain is not upgraded by this change. Source residual is visible independently of a zero index result."
+    }
+  ],
+  "dependency_review": {
+    "oracle_sha256": "95a3db257908afbbcce39ac6c839b554a3d896fe563510f3f67ac82d84ffcb44",
+    "macos_aarch64": {
+      "libllama.0.8.0.dylib": [
+        "@rpath/libggml-rpc.0.dylib"
+      ],
+      "libggml.0.28.0.dylib": [
+        "@rpath/libggml-rpc.0.dylib"
+      ],
+      "kind": "strong LC_LOAD_DYLIB, not weak",
+      "decision": "Keep the complete fixed official distribution; deleting RPC breaks a direct library dependency. Do not rewrite signed/native bytes to hide this residual."
+    },
+    "linux_windows": {
+      "result": "No direct DT_NEEDED/normal PE import of RPC from inspected libllama/ggml; optional dynamic plugin and PE delay-import behavior was not established by this static check. No foreign inference or pruning acceptance is claimed."
+    },
+    "runtime_archive_changed": false
+  },
+  "recursive_native_coverage": {
+    "complete": false,
+    "windows_openmp": {
+      "file": "libomp.dll",
+      "size": 768000,
+      "sha256": "a12116ba72d1d6820407cf30be23da04ce79d6bb8a71a5ee71759c5a1faa6f1c",
+      "license_file": "LICENSE-LLVM-OpenMP",
+      "license_sha256": "fdad1758a9e1f9d5a81e18879b3406772115edc92c24bfa36b70c654f325e8e4",
+      "resource_product_version": "5.0",
+      "resource_file_version": "20140926",
+      "source_build_version": "unknown",
+      "coverage": "The resource strings do not establish a modern LLVM source commit or complete CVE mapping. This shared official archive member is not claimed safe from an empty llama.cpp commit query."
+    },
+    "cuda_support": "The separate fixed CUDA support archive retains its prior bytes. This work does not establish a full recursive CUDA, compiler-runtime or system-driver SBOM."
+  }
+}

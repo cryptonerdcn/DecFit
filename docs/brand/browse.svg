@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 248" width="780" height="248" role="img" aria-labelledby="title desc">
+  <title id="title">DecFit model browser</title>
+  <desc id="desc">Excerpt of the Apple M4 Pro sample screen. Coba is selected. Press 3 to open deployment.</desc>
+  <rect width="780" height="248" rx="14" fill="#111b2b"/>
+  <path fill="#1c293c" d="M14 0h752q14 0 14 14v30H0V14Q0 0 14 0"/>
+  <circle cx="25" cy="22" r="5" fill="#ff785d"/>
+  <circle cx="43" cy="22" r="5" fill="#f9c571"/>
+  <circle cx="61" cy="22" r="5" fill="#63d6ad"/>
+  <g font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#dce5f2">
+    <text x="390" y="27" text-anchor="middle" font-size="14">decfit  ·  Apple M4 Pro (sample)  ·  48 GiB  ·  cpu</text>
+    <rect x="14" y="112" width="752" height="30" rx="5" fill="#ff7956"/>
+    <g fill="#91a8c4" font-size="14">
+      <text x="46" y="70">Model / binding</text><text x="417" y="70">Host fit</text><text x="546" y="70">DecFit</text><text x="678" y="70">Scope</text>
+    </g>
+    <text x="46" y="101">julia-1-gguf-q8-cpu</text>
+    <g fill="#101a29" font-weight="bold">
+      <text x="24" y="132">&gt;</text><text x="46" y="132">coba-150m-ternary-onnx-cpu</text>
+      <text x="417" y="132">READY</text><text x="546" y="132">ONE-CLICK</text><text x="678" y="132">MATCH</text>
+    </g>
+    <text x="46" y="163">decima-base-clean-int8-onnx-cpu</text>
+    <text x="46" y="194">vela-2.0-onnx-cpu</text>
+    <g fill="#69dec0">
+      <text x="417" y="101">READY</text><text x="417" y="163">READY</text><text x="417" y="194">READY</text>
+    </g>
+    <text x="546" y="101">ONE-CLICK</text><text x="546" y="163">ONE-CLICK</text><text x="546" y="194">ONE-CLICK</text>
+    <text x="678" y="101">MATCH</text><text x="678" y="163">MATCH</text><text x="678" y="194">MATCH</text>
+    <path stroke="#2f4057" d="M24 209H756"/>
+    <g font-size="14" fill="#b5c5d9">
+      <text x="25" y="233"><tspan fill="#ff957d">Enter</tspan> details</text>
+      <text x="185" y="233"><tspan fill="#ff957d">3</tspan> deploy</text>
+      <text x="298" y="233"><tspan fill="#ff957d">i</tspan> import</text>
+      <text x="415" y="233"><tspan fill="#ff957d">v</tspan> plan</text>
+      <text x="519" y="233"><tspan fill="#ff957d">c</tspan> compare</text>
+      <text x="657" y="233"><tspan fill="#ff957d">/</tspan> search</text>
+    </g>
+  </g>
+</svg>

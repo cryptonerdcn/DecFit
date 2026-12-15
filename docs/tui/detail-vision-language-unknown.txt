@@ -1,0 +1,36 @@
+┌ DecFit - local decision models ────────────────────────────────────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk free 120 GiB | Metal available | macos / aarch64                  │
+│Selected device: metal | hardware fit and DecFit integration are separate                                   │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│[1 Browse] [2 Detail] [3 Deployment] [4 Service] [5 Help]   Balanced vision en | All | Search:              │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Model detail - evidence before ranking ────────────────────────────────────────────────────────────────────┐
+│MODEL: decider-2b-vision-mps | FAMILY: Decider                                                              │
+│BINDING: v5 Vision FP16 / MPS                                                                               │
+│PRIMITIVES: vision_choice | INPUT: image and text                                                           │
+│ENDPOINT: /v1/vision/choice                                                                                 │
+│DEVICE: metal | PRECISION: FP16                                                                             │
+│HOST FIT: READY | RAM guide: 20 GiB | disk guide: 14 GiB                                                    │
+│DECFIT: ONE-CLICK | DOWNLOAD: 4240 MiB                                                                      │
+│LIMITS: context 512 / input 1536 tokens; options 2..10; image 2097152 bytes/262144 pixels                   │
+│LANGUAGE SCOPE: unknown                                                                                     │
+│LANGUAGE SOURCE: https://huggingface.co/Mapika/decider-2b-vision                                            │
+│LANGUAGE EVIDENCE: unknown                                                                                  │
+│QUALITY EVIDENCE: 3 synthetic color cases only; general visual quality unknown                              │
+│SELECTION: language evidence is unknown; retained for review                                                │
+│SOURCE: https://huggingface.co/Mapika/decider-2b-vision                                                     │
+│LICENSE: Apache-2.0 | REVISION: 863e290863655f1d6b69324d77d09ac972d21609                                    │
+│BINDING LIMITS: Single PNG/JPEG and text choice. MPS model and logits, CPU processor. 512 context tokens,   │
+│1536 input tokens; 2 MiB/262144 pixels; 2..10 options. v5 text weights; no truncation or CPU operator       │
+│fallback.                                                                                                   │
+│Enter opens deployment. READY runs the real flow; research stays blocked.                                   │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Status ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│Balanced: no binding meets the requested task, language and preliminary host gates                          │
+│Enter deployment  v plan  i import  j/k move  Esc browse  q quit                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘

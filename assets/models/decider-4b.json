@@ -1,0 +1,49 @@
+{
+  "id": "decider-4b-v2.1-gguf-q4-cpu",
+  "repo": "Mapika/decider-4b-GGUF",
+  "revision": "b79f09d9ba7837f1b744295ea267b55d08e958ec",
+  "assets": [
+    {
+      "name": "decider-4b-v2.1-Q4_K_M.gguf",
+      "size": 2708804640,
+      "sha256": "c7083fcfc93f650cd66caeade4a3840ef9eeeeb1e80920907c554f70619d7c56",
+      "kind": "gguf",
+      "url": "https://huggingface.co/Mapika/decider-4b-GGUF/resolve/b79f09d9ba7837f1b744295ea267b55d08e958ec/decider-4b-v2.1-Q4_K_M.gguf?download=true"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 19989325,
+      "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "kind": "json",
+      "url": "https://huggingface.co/Mapika/decider-4b-GGUF/resolve/b79f09d9ba7837f1b744295ea267b55d08e958ec/tokenizer.json?download=true"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 1127,
+      "sha256": "171ecbe7ddae98d11840698f7df2b8d5b4722139db0f0620d3bbf429bd656250",
+      "kind": "json",
+      "url": "https://huggingface.co/Mapika/decider-4b-GGUF/resolve/b79f09d9ba7837f1b744295ea267b55d08e958ec/tokenizer_config.json?download=true"
+    },
+    {
+      "name": "decider_config.json",
+      "size": 1378,
+      "sha256": "fc83293b6f707172e20176d603ea88dd1a3be2abd3596fdb1ccbec9404626baf",
+      "kind": "json",
+      "url": "https://huggingface.co/Mapika/decider-4b-GGUF/resolve/b79f09d9ba7837f1b744295ea267b55d08e958ec/decider_config.json?download=true"
+    },
+    {
+      "name": "chat_template.jinja",
+      "size": 7756,
+      "sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+      "kind": "text",
+      "url": "https://huggingface.co/Mapika/decider-4b-GGUF/resolve/b79f09d9ba7837f1b744295ea267b55d08e958ec/chat_template.jinja?download=true"
+    },
+    {
+      "name": "README.md",
+      "size": 5917,
+      "sha256": "7fa5815c0b78d6fee9febdd8d734dbe95bd41138f7421ea28db0622d12cac7c2",
+      "kind": "text",
+      "url": "https://huggingface.co/Mapika/decider-4b-GGUF/resolve/b79f09d9ba7837f1b744295ea267b55d08e958ec/README.md?download=true"
+    }
+  ]
+}

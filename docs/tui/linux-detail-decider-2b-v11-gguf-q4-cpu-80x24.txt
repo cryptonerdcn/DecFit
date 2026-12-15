@@ -1,0 +1,24 @@
+┌ DecFit - local decision models ──────────────────────────────────────────────┐
+│Intel N100 (sample) | RAM 15 GiB | disk 120 GiB | device cpu                  │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│1 Browse  2 Detail  3 Deploy  4 Service  5 Help                               │
+│Balanced decision any | All | Search:                                         │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Model detail - evidence before ranking ──────────────────────────────────────┐
+│MODEL: decider-2b-v11-gguf-q4-cpu                                             │
+│PRIMITIVES: choice,noul,score | INPUT: text                                   │
+│DECFIT: RESEARCH | FIT: CANDIDATE                                             │
+│DEVICE: cpu | PRECISION: Q4_K_M                                               │
+│AUTO: Linux CPU inference and lifecycle passed; Mac CPU comparison exceeds the│
+│fixed 1e-3 numeric gate. Research only; backend interchangeability is         │
+│unverified                                                                    │
+│LIMITS: context 3072 / row 4096 tokens; head unknown / question unknown /     │
+│option unknown tokens; questions unknown; options unknown; rejects overflow   │
+│LANGUAGE: en                                                                  │
+│TASK SUITE: unmeasured; general quality unknown                               │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Status ──────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                    │
+│Enter deployment  v plan  i import  j/k move  Esc browse  q quit              │
+└──────────────────────────────────────────────────────────────────────────────┘

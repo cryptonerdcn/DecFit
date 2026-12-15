@@ -1,0 +1,36 @@
+┌ DecFit - local decision models ────────────────────────────────────────────────────────────────────────────┐
+│Intel N100 (sample) | RAM 15 GiB | disk free 120 GiB | CPU; GPU routes under research | linux / x86_64      │
+│Selected device: cpu | hardware fit and DecFit integration are separate                                     │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│[1 Browse] [2 Detail] [3 Deployment] [4 Service] [5 Help]   Balanced decision any | All | Search:           │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Model detail - evidence before ranking ────────────────────────────────────────────────────────────────────┐
+│MODEL: minilm-l6-rerank-onnx-cpu | FAMILY: MiniLM                                                           │
+│BINDING: L6 FP32 ONNX / Rust CPU session                                                                    │
+│PRIMITIVES: rerank | INPUT: text                                                                            │
+│ENDPOINT: /v1/rerank                                                                                        │
+│DEVICE: cpu | PRECISION: FP32                                                                               │
+│HOST FIT: READY | RAM guide: 8 GiB | disk guide: 5 GiB                                                      │
+│DECFIT: ONE-CLICK | DOWNLOAD: 87 MiB                                                                        │
+│LIMITS: pairs/labels 32; pair 512 / request 8192 tokens; overflow rejected                                  │
+│LANGUAGE SCOPE: en                                                                                          │
+│LANGUAGE SOURCE: https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2                                 │
+│LANGUAGE EVIDENCE: English checkpoint; other languages unvalidated                                          │
+│QUALITY EVIDENCE: Linux task quality and calibration unknown; Mac results are separate evidence             │
+│SELECTION: task API does not match                                                                          │
+│SOURCE: https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2                                          │
+│LICENSE: Apache-2.0 | REVISION: 233902d25c440f23af6f7d6e94d2946bac0bee0a                                    │
+│BINDING LIMITS: English query/document rerank; raw relevance logits. 512 tokens per pair, 32 pairs, 8192    │
+│request tokens; no truncation. CPU only.                                                                    │
+│Enter opens deployment. READY runs the real flow; research stays blocked.                                   │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Status ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                                                  │
+│Enter deployment  v plan  i import  j/k move  Esc browse  q quit                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘

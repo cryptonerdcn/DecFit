@@ -1,0 +1,36 @@
+┌ DecFit - local decision models ────────────────────────────────────────────────────────────────────────────┐
+│Intel i9-13900K (sample) | RAM 64 GiB | disk free 120 GiB | NVIDIA detected; verify execution at deploy |   │
+│windows / x86_64                                                                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│[1 Browse] [2 Detail] [3 Deployment] [4 Service] [5 Help]   Balanced decision any | All | Search:           │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Model detail - evidence before ranking ────────────────────────────────────────────────────────────────────┐
+│MODEL: gutsy-0.8b-v04-gguf-q8-cpu | FAMILY: Gutsy                                                           │
+│BINDING: 0.8B v0.4 GGUF Q8_0 / CPU                                                                          │
+│PRIMITIVES: choice,noul,score | INPUT: text                                                                 │
+│ENDPOINT: /v1/systemone                                                                                     │
+│DEVICE: cpu | PRECISION: Q8_0                                                                               │
+│HOST FIT: READY | RAM guide: 10 GiB | disk guide: 6 GiB                                                     │
+│DECFIT: ONE-CLICK | DOWNLOAD: 774 MiB                                                                       │
+│LIMITS: context 8192 / row 8192 tokens; head unknown / question unknown / option unknown tokens; questions  │
+│64; options 16; rejects overflow; no truncation; upstream shortlist is not integrated                       │
+│LANGUAGE SCOPE: en                                                                                          │
+│LANGUAGE SOURCE: https://github.com/kouhxp/gutsy/tree/db5c2ec62fc81703938adbd714915b53a9fb0de1              │
+│LANGUAGE EVIDENCE: English checkpoint/examples; general language quality unknown                            │
+│QUALITY EVIDENCE: Windows task quality and calibration unknown; Mac results are separate evidence           │
+│SELECTION: task, language scope and preliminary host gates match; quality is unknown                        │
+│SOURCE: https://huggingface.co/kouhxp/gutsy/tree/f9995fe26a337f1a4ea3f1a5ed38c9799e5a8f63                   │
+│LICENSE: Apache-2.0 | REVISION: f9995fe26a337f1a4ea3f1a5ed38c9799e5a8f63                                    │
+│BINDING LIMITS: Windows x86_64 CPU only; fixed shared native runtime; new runtime and OS isolation need     │
+│their own acceptance; no user Python. English-only, 8192 row tokens, 64 questions, 16 options; no shortlist │
+│or prefix reuse. Author reject/calibration semantics preserved. Quality and calibration quality unknown.    │
+│Enter opens deployment. READY runs the real flow; research stays blocked.                                   │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Status ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                                                  │
+│Enter deployment  v plan  i import  j/k move  Esc browse  q quit                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘

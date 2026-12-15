@@ -1,0 +1,24 @@
+┌ DecFit - local decision models ──────────────────────────────────────────────┐
+│Intel i9-13900K (sample) | RAM 64 GiB | disk 120 GiB | device cpu             │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│1 Browse  2 Detail  3 Deploy  4 Service  5 Help                               │
+│Balanced decision any | All | Search:                                         │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Model browser (54) ──────────────────────────────────────────────────────────┐
+│  Model / binding                          Host fit    DecFit       Scope     │
+│> julia-1-gguf-q8-cpu                      READY       ONE-CLICK    MATCH     │
+│  coba-150m-ternary-onnx-cpu               READY       ONE-CLICK    MATCH     │
+│  decima-base-clean-int8-onnx-cpu          READY       ONE-CLICK    MATCH     │
+│  vela-2.0-onnx-cpu                        READY       ONE-CLICK    MATCH     │
+│  decima-base-clean-fp32-onnx-cpu          READY       ONE-CLICK    MATCH     │
+│  decider-0.8b-gguf-q4-cpu                 READY       ONE-CLICK    MATCH     │
+│  gutsy-0.8b-v04-gguf-q8-cpu               READY       ONE-CLICK    MATCH     │
+│  decider-0.8b-gguf-q8-cpu                 READY       ONE-CLICK    MATCH     │
+│  laya-multilingual                        READY       ONE-CLICK    MATCH     │
+│  laya-typed-decisions                     READY       ONE-CLICK    MATCH     │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Status ──────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                    │
+│Enter details  3 deploy  i import  v plan  c compare  / search  q quit        │
+└──────────────────────────────────────────────────────────────────────────────┘

@@ -1,0 +1,36 @@
+┌ DecFit - local decision models ────────────────────────────────────────────────────────────────────────────┐
+│Intel N100 (sample) | RAM 15 GiB | disk free 120 GiB | CPU; GPU routes under research | linux / x86_64      │
+│Selected device: cpu | hardware fit and DecFit integration are separate                                     │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│[1 Browse] [2 Detail] [3 Deployment] [4 Service] [5 Help]   Balanced decision any | All | Search:           │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Deployment plan ───────────────────────────────────────────────────────────────────────────────────────────┐
+│Selected: minilm-l6-rerank-onnx-cpu                                                                         │
+│Binding: L6 FP32 ONNX / Rust CPU session                                                                    │
+│Device: cpu                                                                                                 │
+│Download: 87 MiB                                                                                            │
+│License: Apache-2.0                                                                                         │
+│Source: https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2                                          │
+│Limit: English query/document rerank; raw relevance logits. 512 tokens per pair, 32 pairs, 8192 request     │
+│tokens; no truncation. CPU only.                                                                            │
+│                                                                                                            │
+│ONE-CLICK STAGES                                                                                            │
+│1  Detect hardware and runtime support                                                                      │
+│2  Check license, size, quality and limits                                                                  │
+│3  Download pinned weights and runtime with resume                                                          │
+│4  Verify SHA-256 and model/runtime identity                                                                │
+│5  Start loopback service and confirm actual device                                                         │
+│6  Verify selected model task and response                                                                  │
+│7  Show endpoint, SDK/curl example, status and stop                                                         │
+│                                                                                                            │
+│READY: Enter downloads, verifies and runs the selected binding.                                             │
+│                                                                                                            │
+│u: uninstall this managed binding.                                                                          │
+│                                                                                                            │
+│                                                                                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Status ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                                                  │
+│Enter deploy/retry  u uninstall  Esc browse  q quit  h help                                                 │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘

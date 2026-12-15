@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "scope": "Static observations of embedded telemetry in the pinned Microsoft NuGet CPU build. This is not a recursive SBOM.",
+  "component": {
+    "id": "onnx-embedded-cpp-client-telemetry",
+    "repository": "https://github.com/microsoft/cpp_client_telemetry",
+    "source_commit": "unknown",
+    "license": "Apache-2.0"
+  },
+  "parent": {
+    "manifest": "assets/onnx/runtime-manifest.json",
+    "package_id": "Microsoft.ML.OnnxRuntime",
+    "version": "1.32.0",
+    "source_revision": "fab30a46491a40f5e4c968b80e8a59acbbb91b53",
+    "source": "https://api.nuget.org/v3-flatcontainer/microsoft.ml.onnxruntime/1.32.0/microsoft.ml.onnxruntime.1.32.0.nupkg",
+    "size": 184391411,
+    "sha256": "a9150bc2992cbbb6722070da9910e1ffa989a8bfc67bdd5bb8e745ca755641db"
+  },
+  "binary_evidence": {
+    "macos-aarch64": {
+      "library": "lib/libonnxruntime.dylib",
+      "sha256": "21ff304871400e846a30c8a1165d15173add56598afb45f98227e2dfc716a497",
+      "type_marker": "N9Microsoft12Applications6Events19PlatformAbstraction21SystemInformationImplE",
+      "opt_out_marker": "ORT_DISABLE_TELEMETRY"
+    },
+    "linux-x86_64": {
+      "library": "lib/libonnxruntime.so.1",
+      "sha256": "4213d6d8c42ac4754865849cb139d31fc39127db6a326babf90bbc81a6eb52fc",
+      "type_marker": "N9Microsoft12Applications6Events19PlatformAbstraction21SystemInformationImplE",
+      "opt_out_marker": "ORT_DISABLE_TELEMETRY"
+    }
+  },
+  "retained_notice": {
+    "path": "ThirdPartyNotices.txt",
+    "sha256": "bf8073fd6a112ac2a656bb60799652127e881689e51d37ad20df446cd5188b2d",
+    "heading": "microsoft/cpp_client_telemetry"
+  },
+  "coverage": {
+    "recursive_native_coverage_complete": false,
+    "source_to_published_binary_reproducible": false,
+    "windows_embedding": "The notice is present. The static inspection did not establish SDK inclusion in the Windows library.",
+    "source_limit": "The pinned ORT NuGet package declares the parent source commit. The recorded binary markers do not establish the SDK source revision. The parent dependency-file and telemetry source URLs returned 404 at verification."
+  }
+}

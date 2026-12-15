@@ -1,0 +1,24 @@
+┌ DecFit - local decision models ──────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk 120 GiB | device cpu                │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│1 Browse  2 Detail  3 Deploy  4 Service  5 Help                               │
+│Balanced extract any | All | Search:                                          │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Local service & connection ──────────────────────────────────────────────────┐
+│RUNNING: vela-2.0-onnx-cpu                                                    │
+│Actual device: cpu / managed                                                  │
+│Endpoint: https://127.0.0.1:11436/v1/extract                                  │
+│Tasks: choice, noul, score, extract                                           │
+│                                                                              │
+│Try the API: press a                                                          │
+│JSON: decfit --cache-dir '<sample cache>' --model vela-2.0-onnx-cpu --port    │
+│11436 request --task extract                                                  │
+│For your input, add --file request.json                                       │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Status ──────────────────────────────────────────────────────────────────────┐
+│Sample running service; no process was started.                               │
+│a try API  s stop  b benchmark  l logs  q quit  h help                        │
+└──────────────────────────────────────────────────────────────────────────────┘

@@ -1,0 +1,13 @@
+{
+  "julia_repository": "https://huggingface.co/SupersonicLabs/Julia-1/tree/a85b127321d580d65176c89ced8273f305745d85",
+  "julia_card_declaration": "retains the mmBERT-small encoder and tokenizer; contributions Apache-2.0",
+  "mmbert_repository": "https://huggingface.co/jhu-clsp/mmBERT-small/tree/abc32620dd4f6ab06f5fbe905dc25f310618e09f",
+  "mmbert_card_declaration": "MIT; Tokenizer: Gemma 2",
+  "mmbert_source_configuration": "https://github.com/jhu-clsp/mmBERT/blob/108ffb376ad65c2512801bb88931933dcd286baf/configs/mmBERT-small.yaml",
+  "mmbert_source_sha256": "81b200a60421f9c9a8013b6a55a9c0877284dec33a86114250e41e927aa2781d",
+  "tokenizer_source_parameter": "tokenizer_name: google/gemma-2-9b",
+  "google_terms_source": "https://ai.google.dev/gemma/terms",
+  "terms_last_modified": "2026-04-01",
+  "retained_legal_text_snapshot": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/tree/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/LICENSES/gemma",
+  "scope": "source declarations establish inherited-tokenizer provenance; no byte identity with original Google tokenizer or blanket Gemma weight license claim"
+}

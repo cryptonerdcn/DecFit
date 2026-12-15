@@ -1,0 +1,25 @@
+{
+  "id": "gutsy-0.8b-v04-gguf-q8-cpu",
+  "repo": "kouhxp/gutsy",
+  "revision": "f9995fe26a337f1a4ea3f1a5ed38c9799e5a8f63",
+  "assets": [
+    {
+      "name": "gutsy-0.8b-v04-q8_0.gguf",
+      "size": 811843008,
+      "sha256": "d71d7a3da4bb05fd7e26802c294fa08c937fb57c0d0fc75ea91ccc7231e708ee",
+      "kind": "gguf"
+    },
+    {
+      "name": "gutsy-0.8b-v04.calibration.json",
+      "size": 322,
+      "sha256": "c48b05118fb1ebf8c651bd39ee76a5323f18514cde3dea2ae2ab2db7e68a7a62",
+      "kind": "calibration"
+    },
+    {
+      "name": "LICENSE",
+      "size": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "kind": "license"
+    }
+  ]
+}

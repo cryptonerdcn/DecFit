@@ -1,0 +1,22 @@
+name: 运行或安装问题
+description: 报告可重现的问题。请先删除个人路径、地址、令牌与私有输入。
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: 版本和实际环境
+      description: 提供 CLI 版本、包 SHA、OS、CPU、RAM、模型及设备。不要贴完整个人 doctor 路径。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 重现步骤
+      description: 写出失败阶段、脱敏命令、期望结果和实际结果。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 已脱敏的错误与重试结果
+      description: 区分构建、下载、校验、启动与真实推理。不要提供令牌或完整原始日志。

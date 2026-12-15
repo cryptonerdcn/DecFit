@@ -1,0 +1,71 @@
+[package]
+name = "decfit"
+version = "0.1.0"
+edition = "2024"
+description = "Find, compare and run decision models on your hardware with a local HTTPS API"
+repository = "https://github.com/cryptonerdcn/DecFit"
+license = "MIT AND Apache-2.0"
+rust-version = "1.88"
+keywords = ["decision-model", "system-one", "local-inference"]
+categories = ["command-line-utilities", "science", "web-programming"]
+default-run = "decfit"
+
+[features]
+research-coreml = ["ort/coreml"]
+research-container = []
+research-linux-blas = ["research-container"]
+
+[[example]]
+name = "container_comparison_server"
+required-features = ["research-container"]
+
+[dependencies]
+ort = { version = "=2.0.0-rc.13", default-features = false, features = ["std", "load-dynamic", "ndarray", "api-28"] }
+anyhow = "1"
+axum = "0.8"
+clap = { version = "4.5", features = ["derive", "env"] }
+crossterm = "0.29"
+directories = "6"
+flate2 = "1"
+futures-util = "0.3"
+getrandom = "=0.3.4"
+half = "2"
+hex = "0.4"
+hmac = "0.12"
+hyper = { version = "1", features = ["client", "server", "http1"] }
+hyper-util = { version = "0.1", features = ["http1", "server", "service", "tokio"] }
+indexmap = { version = "2", features = ["serde"] }
+libc = "0.2"
+libloading = "0.8"
+libm = "0.2"
+parking_lot = "0.12"
+ratatui = { version = "=0.30.2", default-features = false, features = ["crossterm_0_29", "layout-cache", "underline-color"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream", "json"] }
+rcgen = { version = "=0.14.10", default-features = false, features = ["crypto", "ring", "pem"] }
+regex = "1"
+ring = { version = "=0.17.14", default-features = false }
+safetensors = "0.5"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
+tar = "0.4"
+tokenizers = { version = "0.21", default-features = false, features = ["onig"] }
+tokio = { version = "1", features = ["full"] }
+tokio-rustls = { version = "=0.26.6", default-features = false, features = ["ring", "tls12"] }
+toml = "0.8"
+tower-http = { version = "0.6", features = ["limit", "timeout", "trace"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+zip = { version = "=9.0.5", default-features = false, features = ["deflate"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "=0.61.2", features = ["Wdk_System_Threading", "Wdk_System_SystemServices", "Win32_Foundation", "Win32_NetworkManagement_IpHelper", "Win32_Networking_WinSock", "Win32_Security", "Win32_Security_Isolation", "Win32_Security_Authorization", "Win32_Security_Cryptography", "Win32_Storage_FileSystem", "Win32_System_IO", "Win32_System_Pipes", "Win32_System_Console", "Win32_System_Threading", "Win32_System_SystemServices", "Win32_System_ProcessStatus", "Win32_System_LibraryLoader", "Win32_System_Diagnostics_ToolHelp", "Win32_System_SystemInformation", "Win32_System_Registry", "Win32_System_JobObjects", "Win32_UI_Shell"] }
+
+[build-dependencies]
+serde_json = "1"
+sha2 = "0.10"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true

@@ -1,0 +1,49 @@
+{
+  "id": "decider-0.8b-gguf-q8-cpu",
+  "repo": "Mapika/decider-0.8b",
+  "revision": "a0a01d6f8135298f400a8c856b355793012ae971",
+  "assets": [
+    {
+      "name": "decider-0.8b.Q8_0.gguf",
+      "size": 811844032,
+      "sha256": "2665d08c1052b4e01dabcb08771d25579f6776f7066355e4a0ccc5f74e32d4a2",
+      "kind": "gguf",
+      "url": "https://huggingface.co/mradermacher/decider-0.8b-GGUF/resolve/001df41ddc126176cab96c8aec9ada45008fbe62/decider-0.8b.Q8_0.gguf?download=true"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 19989325,
+      "sha256": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523",
+      "kind": "json",
+      "url": "https://huggingface.co/Mapika/decider-0.8b/resolve/a0a01d6f8135298f400a8c856b355793012ae971/tokenizer.json?download=true"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 1128,
+      "sha256": "8671bed7c852ce9e661be94f179a7b4ffd091c2a65aea0363e5501c20318ee45",
+      "kind": "json",
+      "url": "https://huggingface.co/Mapika/decider-0.8b/resolve/a0a01d6f8135298f400a8c856b355793012ae971/tokenizer_config.json?download=true"
+    },
+    {
+      "name": "decider_config.json",
+      "size": 341,
+      "sha256": "a817fa20524b2c062753f59fd5fae02207f1eff4808b729db6e0aa8d1bc3cce2",
+      "kind": "json",
+      "url": "https://huggingface.co/Mapika/decider-0.8b/resolve/a0a01d6f8135298f400a8c856b355793012ae971/decider_config.json?download=true"
+    },
+    {
+      "name": "config.json",
+      "size": 1790,
+      "sha256": "3f56b6210db3c52e0bafb50da005eb52b6d340ab4ad980091879b397743675fc",
+      "kind": "json",
+      "url": "https://huggingface.co/Mapika/decider-0.8b/resolve/a0a01d6f8135298f400a8c856b355793012ae971/config.json?download=true"
+    },
+    {
+      "name": "chat_template.jinja",
+      "size": 7755,
+      "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+      "kind": "text",
+      "url": "https://huggingface.co/Mapika/decider-0.8b/resolve/a0a01d6f8135298f400a8c856b355793012ae971/chat_template.jinja?download=true"
+    }
+  ]
+}

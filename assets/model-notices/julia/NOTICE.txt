@@ -1,0 +1,9 @@
+Julia 1 managed model distribution
+
+Julia contributions: SupersonicLabs/Julia-1 revision a85b127321d580d65176c89ced8273f305745d85. The author model card declares Apache-2.0 and states that the encoder and tokenizer are retained from JHU CLSP mmBERT-small. The original model card remains README.md in the model cache. The Julia repository has no separate LICENSE or NOTICE at this revision.
+
+mmBERT-small: JHU CLSP, Marc Marone, Orion Weller, William Fleshman, Eugene Yang, Dawn Lawrie and Benjamin Van Durme. Model card revision abc32620dd4f6ab06f5fbe905dc25f310618e09f declares MIT and names Gemma 2 as its tokenizer. Training source revision 108ffb376ad65c2512801bb88931933dcd286baf, configs/mmBERT-small.yaml, names google/gemma-2-9b. SOURCE_PROVENANCE.json records the fixed configuration source and its tokenizer parameter. These are publisher source statements; DecFit does not infer the license from vocabulary size or file format. The retained MIT text is standard license text with attribution; no separate mmBERT LICENSE/NOTICE file was present in the checked model/source repositories.
+
+Inherited tokenizer material: applicable Gemma Terms of Use and use restrictions are retained, including the required Gemma-Notice.txt. The Google terms and policy HTML are unchanged legal-text snapshots from vllm-sr/Vela-2.0-0.3B revision d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409, LICENSES/gemma/; the terms say last modified April 1, 2026, checked against the official Google page on October 28, 2026. Vela weights and its separate distribution agreement are not part of Julia. DecFit does not assert that Julia encoder weights are Gemma weights or that Julia tokenizer bytes equal the original Google bytes.
+
+DecFit downloads the Julia GGUF and tokenizer unchanged. Rust input planning and lifecycle code are DecFit code. The notices added here identify their sources and do not replace the contribution licenses.

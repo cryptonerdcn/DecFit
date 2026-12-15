@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "id": "example-support-triage",
+  "description": "Six synthetic English cases for learning the comparison flow. Results apply to these examples only.",
+  "cases": [
+    {
+      "id": "refund-active-high",
+      "language": "en",
+      "rationale": "Labels follow the stated issue, account status and priority.",
+      "request": {
+        "state": "The customer was charged twice and wants a refund. The account is active. The priority is high.",
+        "questions": {
+          "route": {
+            "type": "choice",
+            "instructions": "Choose the support team for the stated problem.",
+            "criteria": {
+              "refund": "A payment reversal or money back",
+              "shipping": "Delivery status, tracking, or a missing package",
+              "login": "Signing in, a password reset, or a sign-in code"
+            }
+          },
+          "active": {
+            "type": "noul",
+            "instructions": "The account is active."
+          },
+          "priority": {
+            "type": "score",
+            "instructions": "Return the priority explicitly stated in the ticket.",
+            "criteria": [
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        }
+      },
+      "expected": {
+        "route": {
+          "type": "choice",
+          "label": "refund"
+        },
+        "active": {
+          "type": "noul",
+          "value": true
+        },
+        "priority": {
+          "type": "score",
+          "level": 2
+        }
+      }
+    },
+    {
+      "id": "shipping-active-low",
+      "language": "en",
+      "rationale": "Labels follow the stated issue, account status and priority.",
+      "request": {
+        "state": "The customer wants to track a parcel. The account is active. The priority is low.",
+        "questions": {
+          "route": {
+            "type": "choice",
+            "instructions": "Choose the support team for the stated problem.",
+            "criteria": {
+              "refund": "A payment reversal or money back",
+              "shipping": "Delivery status, tracking, or a missing package",
+              "login": "Signing in, a password reset, or a sign-in code"
+            }
+          },
+          "active": {
+            "type": "noul",
+            "instructions": "The account is active."
+          },
+          "priority": {
+            "type": "score",
+            "instructions": "Return the priority explicitly stated in the ticket.",
+            "criteria": [
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        }
+      },
+      "expected": {
+        "route": {
+          "type": "choice",
+          "label": "shipping"
+        },
+        "active": {
+          "type": "noul",
+          "value": true
+        },
+        "priority": {
+          "type": "score",
+          "level": 0
+        }
+      }
+    },
+    {
+      "id": "login-inactive-medium",
+      "language": "en",
+      "rationale": "Labels follow the stated issue, account status and priority.",
+      "request": {
+        "state": "The customer cannot sign in and requests help resetting the password. The account is inactive. The priority is medium.",
+        "questions": {
+          "route": {
+            "type": "choice",
+            "instructions": "Choose the support team for the stated problem.",
+            "criteria": {
+              "refund": "A payment reversal or money back",
+              "shipping": "Delivery status, tracking, or a missing package",
+              "login": "Signing in, a password reset, or a sign-in code"
+            }
+          },
+          "active": {
+            "type": "noul",
+            "instructions": "The account is active."
+          },
+          "priority": {
+            "type": "score",
+            "instructions": "Return the priority explicitly stated in the ticket.",
+            "criteria": [
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        }
+      },
+      "expected": {
+        "route": {
+          "type": "choice",
+          "label": "login"
+        },
+        "active": {
+          "type": "noul",
+          "value": false
+        },
+        "priority": {
+          "type": "score",
+          "level": 1
+        }
+      }
+    },
+    {
+      "id": "refund-inactive-low",
+      "language": "en",
+      "rationale": "Labels follow the stated issue, account status and priority.",
+      "request": {
+        "state": "The customer requests money back after a canceled order. The account is inactive. The priority is low.",
+        "questions": {
+          "route": {
+            "type": "choice",
+            "instructions": "Choose the support team for the stated problem.",
+            "criteria": {
+              "refund": "A payment reversal or money back",
+              "shipping": "Delivery status, tracking, or a missing package",
+              "login": "Signing in, a password reset, or a sign-in code"
+            }
+          },
+          "active": {
+            "type": "noul",
+            "instructions": "The account is active."
+          },
+          "priority": {
+            "type": "score",
+            "instructions": "Return the priority explicitly stated in the ticket.",
+            "criteria": [
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        }
+      },
+      "expected": {
+        "route": {
+          "type": "choice",
+          "label": "refund"
+        },
+        "active": {
+          "type": "noul",
+          "value": false
+        },
+        "priority": {
+          "type": "score",
+          "level": 0
+        }
+      }
+    },
+    {
+      "id": "shipping-inactive-high",
+      "language": "en",
+      "rationale": "Labels follow the stated issue, account status and priority.",
+      "request": {
+        "state": "The customer needs the delivery status of a missing package. The account is inactive. The priority is high.",
+        "questions": {
+          "route": {
+            "type": "choice",
+            "instructions": "Choose the support team for the stated problem.",
+            "criteria": {
+              "refund": "A payment reversal or money back",
+              "shipping": "Delivery status, tracking, or a missing package",
+              "login": "Signing in, a password reset, or a sign-in code"
+            }
+          },
+          "active": {
+            "type": "noul",
+            "instructions": "The account is active."
+          },
+          "priority": {
+            "type": "score",
+            "instructions": "Return the priority explicitly stated in the ticket.",
+            "criteria": [
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        }
+      },
+      "expected": {
+        "route": {
+          "type": "choice",
+          "label": "shipping"
+        },
+        "active": {
+          "type": "noul",
+          "value": false
+        },
+        "priority": {
+          "type": "score",
+          "level": 2
+        }
+      }
+    },
+    {
+      "id": "login-active-medium",
+      "language": "en",
+      "rationale": "Labels follow the stated issue, account status and priority.",
+      "request": {
+        "state": "The customer needs help with an expiring sign-in code. The account is active. The priority is medium.",
+        "questions": {
+          "route": {
+            "type": "choice",
+            "instructions": "Choose the support team for the stated problem.",
+            "criteria": {
+              "refund": "A payment reversal or money back",
+              "shipping": "Delivery status, tracking, or a missing package",
+              "login": "Signing in, a password reset, or a sign-in code"
+            }
+          },
+          "active": {
+            "type": "noul",
+            "instructions": "The account is active."
+          },
+          "priority": {
+            "type": "score",
+            "instructions": "Return the priority explicitly stated in the ticket.",
+            "criteria": [
+              "low",
+              "medium",
+              "high"
+            ]
+          }
+        }
+      },
+      "expected": {
+        "route": {
+          "type": "choice",
+          "label": "login"
+        },
+        "active": {
+          "type": "noul",
+          "value": true
+        },
+        "priority": {
+          "type": "score",
+          "level": 1
+        }
+      }
+    }
+  ],
+  "rejections": []
+}

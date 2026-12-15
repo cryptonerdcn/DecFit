@@ -1,0 +1,24 @@
+┌ DecFit - local decision models ──────────────────────────────────────────────┐
+│Intel N100 (sample) | RAM 15 GiB | disk 120 GiB | device cpu                  │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│1 Browse  2 Detail  3 Deploy  4 Service  5 Help                               │
+│Balanced decision any | All | Search:                                         │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Model browser (42) ──────────────────────────────────────────────────────────┐
+│  Model / binding                          Host fit    DecFit       Scope     │
+│  clef-text-0.6b-coreml                    CANDIDATE   RESEARCH     REVIEW    │
+│  intern-decision-0.8b-coreml              CANDIDATE   RESEARCH     REVIEW    │
+│  h2o-lightning-4b-gguf-q4-cpu             CANDIDATE   RESEARCH     REVIEW    │
+│  decider-4b-v2.1-gguf-q4-cpu              CANDIDATE   RESEARCH     REVIEW    │
+│  decider-2b-mps                           CANDIDATE   RESEARCH     REVIEW    │
+│  kev-4b-torch-fp32-cpu                    CANDIDATE   RESEARCH     REVIEW    │
+│  kev-4b-mlx                               CANDIDATE   RESEARCH     REVIEW    │
+│  kev-4b-qwen3-mps                         CANDIDATE   RESEARCH     REVIEW    │
+│  minilm-l6-rerank-int8-onnx-cpu           READY       ONE-CLICK    OTHER     │
+│> minilm-l6-rerank-onnx-cpu                READY       ONE-CLICK    OTHER     │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Status ──────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                    │
+│Enter details  3 deploy  i import  v plan  c compare  / search  q quit        │
+└──────────────────────────────────────────────────────────────────────────────┘

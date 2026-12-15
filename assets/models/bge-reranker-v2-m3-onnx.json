@@ -1,0 +1,63 @@
+{
+  "id": "bge-reranker-v2-m3-onnx-cpu",
+  "repo": "BAAI/bge-reranker-v2-m3",
+  "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "assets": [
+    {
+      "name": "onnx/model.onnx",
+      "size": 656891,
+      "sha256": "faae32b124a9d54afb7e89b5e9896e03c18a9552d56d1d6b273a709a83012486",
+      "url": "https://huggingface.co/onnx-community/bge-reranker-v2-m3-ONNX/resolve/6f5ff65298512715a1e669753bc754d2bc8f367b/onnx/model.onnx?download=true",
+      "kind": "onnx"
+    },
+    {
+      "name": "onnx/model.onnx_data",
+      "size": 2271088656,
+      "sha256": "f009aa6c6cf21986fd7e0021fa66b20ccce27abc6900a57c7109c8496811bcbe",
+      "url": "https://huggingface.co/onnx-community/bge-reranker-v2-m3-ONNX/resolve/6f5ff65298512715a1e669753bc754d2bc8f367b/onnx/model.onnx_data?download=true",
+      "kind": "onnx_data"
+    },
+    {
+      "name": "config.json",
+      "size": 795,
+      "sha256": "13dcd6c31d9fec9d1d8e158702072f62d7fa7d312a64b9fe057bec9a08cfe41a",
+      "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/config.json?download=true",
+      "kind": "metadata"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 17098273,
+      "sha256": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+      "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/tokenizer.json?download=true",
+      "kind": "tokenizer"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 1173,
+      "sha256": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4",
+      "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/tokenizer_config.json?download=true",
+      "kind": "metadata"
+    },
+    {
+      "name": "special_tokens_map.json",
+      "size": 964,
+      "sha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+      "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/special_tokens_map.json?download=true",
+      "kind": "metadata"
+    },
+    {
+      "name": "README.md",
+      "size": 17229,
+      "sha256": "c887aa6dd2598f908bf0582ca7068cc816585c7a1b6a07df305b631ede0cb174",
+      "url": "https://huggingface.co/BAAI/bge-reranker-v2-m3/resolve/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e/README.md?download=true",
+      "kind": "metadata"
+    },
+    {
+      "name": "onnx-source-README.md",
+      "size": 885,
+      "sha256": "8540f1da639aec1141c936552f63b6860ba8a30fb99f27878ef80d46ed07e81e",
+      "url": "https://huggingface.co/onnx-community/bge-reranker-v2-m3-ONNX/resolve/6f5ff65298512715a1e669753bc754d2bc8f367b/README.md?download=true",
+      "kind": "metadata"
+    }
+  ]
+}

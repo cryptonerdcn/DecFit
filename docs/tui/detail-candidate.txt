@@ -1,0 +1,36 @@
+┌ DecFit - local decision models ────────────────────────────────────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk free 120 GiB | Metal available | macos / aarch64                  │
+│Selected device: metal | hardware fit and DecFit integration are separate                                   │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│[1 Browse] [2 Detail] [3 Deployment] [4 Service] [5 Help]   Balanced decision any | All | Search:           │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Model detail - evidence before ranking ────────────────────────────────────────────────────────────────────┐
+│MODEL: decider-2b-mps | FAMILY: Decider                                                                     │
+│BINDING: v11 PyTorch / MPS                                                                                  │
+│PRIMITIVES: choice,noul,score | INPUT: text                                                                 │
+│ENDPOINT: /v1/systemone                                                                                     │
+│DEVICE: metal | PRECISION: unknown                                                                          │
+│HOST FIT: CANDIDATE | RAM guide: 20 GiB | disk guide: 2 GiB                                                 │
+│DECFIT: RESEARCH | DOWNLOAD: unknown                                                                        │
+│LIMITS: context unknown / row unknown tokens; head unknown / question unknown / option unknown tokens;      │
+│questions unknown; options unknown; unknown                                                                 │
+│LANGUAGE SCOPE: en                                                                                          │
+│LANGUAGE SOURCE: https://huggingface.co/Mapika/decider-2b                                                   │
+│LANGUAGE EVIDENCE: English checkpoint/examples; general language quality unknown                            │
+│QUALITY EVIDENCE: upstream held-out results; not measured by DecFit                                         │
+│SELECTION: host or integration gate is not met; retained for review                                         │
+│SOURCE: https://huggingface.co/Mapika/decider-2b                                                            │
+│LICENSE: Apache-2.0 | REVISION: 533964dae8be954c5b5e19fa4948e48408094c1e                                    │
+│BINDING LIMITS: Qwen3.5 2B; MPS eager path upstream. Model and protocol integration untested by DecFit.     │
+│Enter opens deployment. READY runs the real flow; research stays blocked.                                   │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Status ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                                                  │
+│Enter deployment  v plan  i import  j/k move  Esc browse  q quit                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘

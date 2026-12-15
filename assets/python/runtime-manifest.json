@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "version": "3.12.16",
+  "build": "20261026",
+  "upstream": "https://github.com/astral-sh/python-build-standalone/releases/tag/20261026",
+  "downloads_sha256": "30bcf2144843e1f82dcdcdeabfa1b1c99615fb274f1fd8106a178bd76bf536a7",
+  "targets": {
+    "macos-aarch64": {
+      "download_key": "cpython-3.12.16-darwin-aarch64-none",
+      "install_key": "cpython-3.12.16-macos-aarch64-none",
+      "archive": "cpython-3.12.16+20261026-aarch64-apple-darwin-install_only_stripped.tar.gz",
+      "size": 25035343,
+      "sha256": "353d5f1b4fd2715e7053f12f068435d5bbad16b91e057006b5d01e0925709a7e",
+      "binary_sha256": "7a427de7a538c033f821bae69d18dba1fcf01e1947f8fdfece0d9654f680a787",
+      "compatibility": {
+        "minimum_macos": "11.0",
+        "architecture": "arm64",
+        "DecFit_minimum_macos": "14.0"
+      }
+    },
+    "linux-x86_64": {
+      "download_key": "cpython-3.12.16-linux-x86_64-gnu",
+      "install_key": "cpython-3.12.16-linux-x86_64-gnu",
+      "archive": "cpython-3.12.16+20261026-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+      "size": 34505639,
+      "sha256": "ce4f6d0a6cfdb3bed6e44c2f9affd85943c76a42e25ad3a259002f31d6fb8a20",
+      "binary_sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+      "compatibility": {
+        "libc": "glibc",
+        "architecture": "x86_64",
+        "interpreter_and_libpython_max_glibc_symbol": "2.17",
+        "DecFit_verified_glibc": "2.39",
+        "other_systems": "unknown"
+      }
+    }
+  }
+}

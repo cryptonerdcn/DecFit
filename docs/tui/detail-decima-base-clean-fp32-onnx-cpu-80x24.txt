@@ -1,0 +1,24 @@
+┌ DecFit - local decision models ──────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk 120 GiB | device cpu                │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│1 Browse  2 Detail  3 Deploy  4 Service  5 Help                               │
+│Balanced decision any | All | Search:                                         │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Model detail - evidence before ranking ──────────────────────────────────────┐
+│MODEL: decima-base-clean-fp32-onnx-cpu                                        │
+│PRIMITIVES: choice,noul,score | INPUT: text                                   │
+│DECFIT: ONE-CLICK | FIT: READY                                                │
+│DEVICE: cpu | PRECISION: FP32 graphs; native ordinal head                     │
+│AUTO: eligible; quality unknown                                               │
+│LIMITS: context 512 / row 512 tokens; head unknown / question unknown / option│
+│64 tokens; questions 32; options 255; state/option/request overflow rejected; │
+│only duplicate question text can be fitted in choices                         │
+│LANGUAGE: en,zh,ja,multi                                                      │
+│TASK SUITE: unmeasured; general quality unknown                               │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Status ──────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                    │
+│Enter deployment  v plan  i import  j/k move  Esc browse  q quit              │
+└──────────────────────────────────────────────────────────────────────────────┘

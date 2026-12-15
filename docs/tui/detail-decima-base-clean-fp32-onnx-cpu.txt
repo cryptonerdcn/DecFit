@@ -1,0 +1,36 @@
+┌ DecFit - local decision models ────────────────────────────────────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk free 120 GiB | Metal available | macos / aarch64                  │
+│Selected device: cpu | hardware fit and DecFit integration are separate                                     │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│[1 Browse] [2 Detail] [3 Deployment] [4 Service] [5 Help]   Balanced decision any | All | Search:           │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Model detail - evidence before ranking ────────────────────────────────────────────────────────────────────┐
+│MODEL: decima-base-clean-fp32-onnx-cpu | FAMILY: Decima                                                     │
+│BINDING: base-clean FP32 ONNX encoder + scorer / Rust CPU                                                   │
+│PRIMITIVES: choice,noul,score | INPUT: text                                                                 │
+│ENDPOINT: /v1/systemone                                                                                     │
+│DEVICE: cpu | PRECISION: FP32 graphs; native ordinal head                                                   │
+│HOST FIT: READY | RAM guide: 8 GiB | disk guide: 7 GiB                                                      │
+│DECFIT: ONE-CLICK | DOWNLOAD: 1258 MiB                                                                      │
+│LIMITS: context 512 / row 512 tokens; head unknown / question unknown / option 64 tokens; questions 32;     │
+│options 255; state/option/request overflow rejected; only duplicate question text can be fitted in choices  │
+│LANGUAGE SCOPE: en,zh,ja,multi                                                                              │
+│LANGUAGE SOURCE: https://huggingface.co/amyrmahdy/decima-base-clean                                         │
+│LANGUAGE EVIDENCE: upstream multilingual checkpoint; general per-language quality unknown                   │
+│QUALITY EVIDENCE: independent precision binding; quality/calibration and INT8 equivalence need separate     │
+│evidence                                                                                                    │
+│SELECTION: task, language scope and preliminary host gates match; quality is unknown                        │
+│SOURCE: https://huggingface.co/amyrmahdy/decima-base-clean                                                  │
+│LICENSE: Apache-2.0 contributions; mmBERT MIT; inherited Gemma tokenizer terms | REVISION:                  │
+│a37e006fd4015c3c96176c341f3d6620f8a101f3                                                                    │
+│BINDING LIMITS: Same source clean checkpoint as INT8, independent precision route. Native encoder/scorer and│
+│ordinal head; fixed complete option cache. 512 question+state tokens; overflow rejected.                    │
+│Enter opens deployment. READY runs the real flow; research stays blocked.                                   │
+│                                                                                                            │
+│                                                                                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Status ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                                                  │
+│Enter deployment  v plan  i import  j/k move  Esc browse  q quit                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘

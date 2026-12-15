@@ -1,0 +1,9 @@
+# Security floors for current maintainer environments. Historical measurements
+# retain the lock hashes recorded with the source that produced them.
+certifi>=2026.10.19
+filelock>=4.2.1
+setuptools>=84.1.0
+opentelemetry-api>=1.45.1
+torch>=2.14.1
+pillow>=13.0.0
+onnx>=1.22.0

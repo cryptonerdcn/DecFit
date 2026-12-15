@@ -1,0 +1,43 @@
+{
+  "id": "von-1.2-cpu-research",
+  "repo": "wfzyx/von",
+  "revision": "43bbca0fb17f424539416ee8eb3de33cfc3dacf3",
+  "assets": [
+    {
+      "name": "model.safetensors",
+      "size": 1579143688,
+      "sha256": "af57d5d2ab15715a753a1eb4add4271d1aecce7e76f3365f629c082df329297a",
+      "kind": "safetensors"
+    },
+    {
+      "name": "option_marker.pt",
+      "size": 1581316459,
+      "sha256": "3faf27f88d30aaf9aa37860d4cdef99f1d05450cf40364f6236ac892d4d139ed",
+      "kind": "torch-weights"
+    },
+    {
+      "name": "marker_calibration.json",
+      "size": 1456,
+      "sha256": "9b32949dcd0cfd122db509c9bd5be67f0cfe35696153aa93d667caf0aae147c9",
+      "kind": "json"
+    },
+    {
+      "name": "config.json",
+      "size": 6329,
+      "sha256": "091b9a53c47e1cbc0b10b521a2d2f21dedf863851c07122cfa3d3e497e5e82ec",
+      "kind": "json"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 3583486,
+      "sha256": "bb637767e8dfb8044597df6c58243bff2e592ae9e3b310c0bbdb8591f6ac543d",
+      "kind": "tokenizer"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 571,
+      "sha256": "4d2a485d5fd1ee514db180744fc00807c11da34012ac3666744c0377f6c23731",
+      "kind": "json"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "decima-base-clean-int8-onnx-cpu",
+  "repo": "amyrmahdy/decima-base-clean",
+  "revision": "a37e006fd4015c3c96176c341f3d6620f8a101f3",
+  "assets": [
+    {
+      "name": "onnx/int8/encoder.onnx",
+      "size": 322447126,
+      "sha256": "69d699ea1387346cb248dca90ed5f7f1e3818a49d1dcc13a58fcdabdb0a4e498",
+      "kind": "onnx",
+      "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/onnx/int8/encoder.onnx?download=true"
+    },
+    {
+      "name": "onnx/int8/scorer.onnx",
+      "size": 14436752,
+      "sha256": "e2bdf1e8104ff15e329e622b8ef91e3a1a91340e67fda1c4ccce88d21404cf99",
+      "kind": "onnx",
+      "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/onnx/int8/scorer.onnx?download=true"
+    },
+    {
+      "name": "onnx/int8/tokenizer/tokenizer.json",
+      "size": 34363440,
+      "sha256": "d941237f7b665542273cd22102ae14fdacf54d3aaf0bd45da55022c46b4cc006",
+      "kind": "tokenizer",
+      "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/onnx/int8/tokenizer/tokenizer.json?download=true"
+    },
+    {
+      "name": "onnx/int8/decima.json",
+      "size": 40198,
+      "sha256": "f0c0210d6f9fb4d93ef1b428e2792d891b5a6720caaa0c765912dcdd437724b2",
+      "kind": "metadata",
+      "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/onnx/int8/decima.json?download=true"
+    },
+    {
+      "name": "onnx/int8/tokenizer/tokenizer_config.json",
+      "size": 735,
+      "sha256": "1701c4a91d2c2001df059773bbe4294218be0bba7ac8be04359a440ba0975df8",
+      "kind": "metadata",
+      "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/onnx/int8/tokenizer/tokenizer_config.json?download=true"
+    },
+    {
+      "name": "LICENSE",
+      "size": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "kind": "metadata",
+      "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/LICENSE?download=true"
+    },
+    {
+      "name": "README.md",
+      "size": 3617,
+      "sha256": "4d76f7a13cbdafdc535d56aafa213235677989810706ba3e48ec9f5cb5811a7c",
+      "kind": "metadata",
+      "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/README.md?download=true"
+    },
+    {
+      "name": "notices/DISTRIBUTION_TERMS.md",
+      "size": 954,
+      "sha256": "b48be062ef77bf4446014f3bc645970f38b5f4449d3b87a07607f2ffdff79822",
+      "kind": "metadata"
+    },
+    {
+      "name": "notices/GEMMA_PROHIBITED_USE_POLICY.html",
+      "size": 4636,
+      "sha256": "7e50ae0c7a6386ab51d36aa868e1d20a4fb28cbcab38778a5dbdac6a445f5a96",
+      "kind": "metadata"
+    },
+    {
+      "name": "notices/GEMMA_TERMS.html",
+      "size": 13510,
+      "sha256": "01ccbe2f6504a6a1364db0e5d6d91ed37309435229c322a29b20ee5daebebc1a",
+      "kind": "metadata"
+    },
+    {
+      "name": "notices/Gemma-Notice.txt",
+      "size": 97,
+      "sha256": "66f856d7da72797f528fca46b7c80634ab481f917bfe020960e123d84b19f75f",
+      "kind": "metadata"
+    },
+    {
+      "name": "notices/NOTICE.txt",
+      "size": 2085,
+      "sha256": "385294fb6694e0ab6b15d9854e20be2e8ff8bfce60de323d7b1552d0359e0dab",
+      "kind": "metadata"
+    },
+    {
+      "name": "notices/SOURCE_PROVENANCE.json",
+      "size": 1796,
+      "sha256": "0a7995626d5bd919c3980a132d787da0b272b60518087bcd6289e56765ce4376",
+      "kind": "metadata"
+    },
+    {
+      "name": "notices/mmBERT-MIT.txt",
+      "size": 1185,
+      "sha256": "994e343578372503d3b097c96ca32be40620ea334d48020daa1dde85d350e4ba",
+      "kind": "metadata"
+    },
+    {
+      "name": "notices/mmBERT-base-README.md",
+      "size": 29650,
+      "sha256": "35724415037ee3159aa733c16050620cc19a76219112a6ceeb3949572e0b37e9",
+      "kind": "metadata"
+    }
+  ]
+}

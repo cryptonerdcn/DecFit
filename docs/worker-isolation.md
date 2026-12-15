@@ -1,0 +1,78 @@
+# Managed inference process isolation
+
+[Chinese](worker-isolation_cn.md)
+
+## Current protection modes
+
+`--isolation managed` is the default. It keeps fixed asset identities, revocation and ABI checks, private state, a filtered child environment, owned service/worker cleanup, and authenticated loopback HTTPS. It does not apply an OS confinement profile. Workers use the current user's normal runtime permissions. A previously unknown malicious official runtime can pass integrity checks; this mode does not promise strong OS isolation from it.
+
+`--isolation require` explicitly selects enhanced OS isolation. The choice is saved for this cache and port when deployment is selected. Enhanced mode refuses an unsupported mechanism or model/device combination and never retries with fewer restrictions or another device. Use `--isolation managed` to make an explicit change back to compatibility. Doctor, service records and API facts show the selected mode.
+
+Execution topology is separate. Managed ONNX, Decima, Vela and Laya use their original adapters directly in the owned API service. Python/community/Core ML retain their workers, and Julia retains its native server. The TUI does not load model engines. Enhanced mode retains a separate restricted worker for the direct adapters.
+
+The remaining resource-policy and qualification descriptions below apply to **enhanced isolation**. The Mac qualification is limited to `aarch64`, macOS `27.0`, build `26A428`. Its exact host scope and recorded MLX/MPS/Core ML/Metal incompatibilities do not block managed mode. Removing that policy restriction is not model inference acceptance. Each current runtime/model/device route still needs its own real acceptance.
+
+New Unix service records retain an instance-bound controller. Mac uses its kernel process incarnation, audit-token signaling and an exit monitor. Linux new records use a private authenticated Unix control channel to obtain the service's live pidfd; they no longer require a persistent 64-bit PIDFS inode. Existing PIDFS records remain readable. The current Linux controller needs native host acceptance; Mac compilation does not establish it.
+
+Stop controls the selected API instance and lets its worker guards do cleanup. DecFit removes instance state after confirmed exit. An unverified instance requires a different cache or port.
+
+## Access boundary
+
+| Resource | Inference worker access |
+|---|---|
+| Selected model and fixed runtime generation | Read only. Other model directories and the whole DecFit cache are not granted. |
+| Unrelated user file contents | Not granted by the resource policy. The native Julia server can read only its own temporary native session key. |
+| Process arguments and environment | The Mac policy explicitly denies `process-info*`, including self access. Execution requires the exact qualified host scope and current kernel checks. |
+| Working files, HOME and temporary/cache paths | A new private scratch directory for this worker. The parent removes it after the worker stops. |
+| Network | Denied by default. The Julia native server can bind and receive only on its selected loopback port; the service uses IPv4. Arbitrary outbound connections remain denied. |
+| Executables and child processes | Only the trusted launcher and selected executable can execute. The macOS policy denies process creation from the inference executable. |
+| OS services | Fixed OS libraries, file metadata and required named services. GPU and Core ML access is separate from CPU access. |
+| Protocol and diagnostics | Request frames are at most 32 MiB, response frames at most 8 MiB, and the response queue holds one frame. Diagnostic forwarding has a separate finite limit. |
+
+These are policy limits, not memory or latency measurements. The operating system and permitted drivers/services remain trusted. File metadata can be visible outside the file-content allowlist. An allowed model directory can contain files that its owner added; do not use it to store unrelated secrets. Only standard input, output and error are intentional protocol/log channels. The early Mac launcher closes all other inherited file and socket descriptors before policy setup. It also closes descriptors that policy setup can open before it executes third-party code. A pathname policy does not revoke access through an already open descriptor.
+
+Runtime preparation is a separate boundary. Downloads and fixed `uv` preparation run in the parent with environment and integrity controls. ABI and Python import probes follow the selected protection mode. Enhanced probes receive only the candidate generation, required OS paths and private scratch; managed probes retain fixed identities without an OS confinement profile. Failed checks keep the old active generation. The installer does not load the native library itself.
+
+Managed child commands set the fixed upstream `ORT_DISABLE_TELEMETRY=1` value after environment filtering and before native loading. An inherited value cannot replace it. The shared ONNX initializer checks that exact setting before it loads the selected library, retains the C API telemetry disable call, and creates the native `Environment`. The ABI probe therefore checks native environment startup rather than only saving lazy configuration. The code does not change a running multi-threaded process's environment. See the [fixed upstream initialization guard](https://github.com/microsoft/onnxruntime/blob/f2c39fe2f838cf35ce7da92824f5a5e3ee6e88a7/onnxruntime/core/platform/posix/telemetry.cc#L437).
+
+This setting controls ONNX Runtime application telemetry. It does not change OS or sandbox security logging or add network permission. In the local MiniLM comparison, the unchanged candidate failed during native environment creation without the setting and confirmed readiness twice with the setting; library, default logger and worker permissions were unchanged. This comparison does not identify a particular denied syscall or prove that no earlier telemetry upload occurred. Current inference acceptance remains separate.
+
+The trusted Mac access mode also fixes `GGML_METAL_DEVICES` before execution: CPU access sets `0`; admitted Metal access sets `1`. The launcher applies this after it copies the command environment, so inherited or forwarded values cannot change the selected mode. This avoids unused Metal device creation before CPU model parameters take effect. It does not unload all Metal code or replace the OS restrictions. A Metal model request retains its device initialization and cannot silently use this CPU setting. See the [fixed upstream device loop](https://github.com/ggml-org/llama.cpp/blob/0ec4027a2a0183de87c007069adddc06e665f7de/ggml/src/ggml-metal/ggml-metal.cpp#L1086).
+
+The native llama probe runs the same backend discovery and initialization helper as model loading, then frees it before success output. Its recorded scope is CPU backend startup only. It loads no model and does not qualify Metal execution or model inference. The parent checks that scope, the requested-device echo, CPU backend and exact runtime identity; it retains CPU evidence instead of relabeling it as Metal. Native probe diagnostic text is limited to 64 KiB after UTF-8 replacement and control filtering. Line breaks and tabs become spaces; truncation stays within that limit.
+
+Confined import and ONNX ABI checks receive null input and output/error pipes. They do not receive a terminal or the operation log file. The parent retains and forwards at most 64 KiB of diagnostics per stream, adds a label to each line, and discards further output while it drains the pipe. This keeps diagnostic JSON separate from operation events. Cancellation and timeout stop and reap the owned process and finish pipe cleanup before its scratch scope is removed. Trusted `uv` preparation keeps its separate logging path.
+
+## Platform qualification
+
+The `macos-seatbelt-v2` implementation starts a new synchronous Rust launcher before Tokio, Python or model code. It resolves the fixed system `sandbox_init` interface, completes the lifetime handshake, and enumerates and closes inherited descriptors while process inspection is still available. It then sets this child's soft and hard open-file limits to the lower of the inherited soft limit and 1,048,576. The full descriptor enumeration also closes inherited descriptors above that new limit.
+
+The launcher applies a custom Seatbelt policy directly through `sandbox_init`. The policy uses SBPL syntax version 1, deny-default rules, explicit `process-info*` denial and 54 exact OS and hardware `sysctl` names. There is no self-process exception or broad numeric-syscall ban. After policy setup, the launcher verifies its descriptor limit and closes every descriptor from 3 to that limit. Standard input, output and error are the only retained channels. One recorded local close pass took about 95 ms; this is one host sample, not a worst-case bound or a comparison.
+
+Before the selected executable starts, the trusted entry checks the active kernel policy and concrete file, network and fork restrictions. Eight pure authorization queries must deny process-information operations. They request no process content. A control with the old self-process grant is rejected by these checks. The original virtual-environment executable path is kept so Python uses the selected environment. Missing interfaces, policy errors, weak-policy checks and managed-worker reentry fail before third-party execution. The trusted control roles require an unsandboxed caller. A compiler-denial outer sandbox cannot be assumed to nest; the installed SDK documents an error for an already-sandboxed `sandbox_init` caller. One reviewed implementation flag and an exact architecture/product-version/build predicate control production admission. Parent preparation checks this before it creates scratch or a guardian. Formal launcher and internal worker entries use the same host predicate. A failed public OS version/build read blocks admission; no environment or user setting can expand this scope.
+
+Each enhanced Mac worker also has a trusted lifetime guard in a separate process group. Before third-party execution, the launcher waits for registration by this guard and an acknowledgement from the API parent. Private scratch channels carry this initial exchange; they add no network permission. The worker remains the direct child held by the API process. Closing its scope or killing the API process causes the guard to stop that exact worker, even if the worker changes its session or process group. The parent also monitors the guard and stops the worker if the guard fails. After the worker exits, the guard and monitor remain until the parent releases the scope. This permits cleanup if the API process dies before its scope cleanup. A failed guard causes the monitor to remove only owned scratch after it confirms worker exit.
+
+The enhanced guard and parent monitor now wait for kernel process events and private control-channel activity. Normal idle supervision has no fixed 10 ms polling loop. Bounded failure/exit cleanup can still retry. This implementation change is not an idle CPU or latency measurement.
+
+Signals use the kernel's process-generation check. The guard retains the process's unique identity and refreshes its audit-token version only for that same process after an `exec`. It never falls back to a signal to an unchecked numeric PID. A kernel exit event or changed kernel process identity must confirm cleanup. If exit remains uncertain, trusted monitoring continues and private scratch is retained; no worst-case termination time is promised.
+
+The guard and parent monitor remain trusted components. Their private `libproc` interfaces are resolved at runtime. Missing interfaces block worker startup and show `REVIEW`; they do not prevent basic CLI inspection. The local evidence is from the recorded Mac on macOS 27.0 build 26A428. The macOS 14 build target and all other OS builds are outside the qualified scope. An OS update needs new enhanced-mode qualification; it does not by itself block managed mode.
+
+Apple has deprecated the custom Seatbelt interface. This implementation is not an App Sandbox entitlement, a virtual machine or a promise that a later macOS version will keep the interface. Failure stays closed. Minimum-system, other-device, complete-model and published-package acceptance require their own evidence.
+
+Linux and Windows mechanisms and their host qualification are separate. See [Platform mechanisms and qualification](worker-isolation-platforms.md). An implementation or compile result does not qualify a native host. Enhanced mode shows `REVIEW` / `BLOCKED` where its policy is unqualified; it never retries without restrictions. Default managed mode checks the fixed assets, actual ABI, system and device independently. Older host passes do not replace current model inference. See `decfit doctor --json` and the platform support records for the actual boundary.
+
+A selected model's uninstall remains available when deployment is blocked. It removes only selected managed assets and retains shared runtimes needed by other models. It does not change system tools, certificates, users or drivers.
+
+## Validation meaning
+
+Use separate evidence for policy enforcement, protocol failures and model inference. File/network/process checks use owned temporary sentinels and loopback controls. Real inference must report the actual runtime, model and execution device. Mock responses and compiling the CLI do not establish inference. Earlier host measurements do not become results for a new runtime or policy.
+
+The trusted launch specification comes from the parent. A worker cannot expand its access by editing an integrity receipt. Parent-held cleanup state, fixed source identities and ordinary service-ownership checks still apply. A sandbox does not replace asset hashes, publisher authentication or current vulnerability queries.
+
+References: [Apple App Sandbox](https://developer.apple.com/documentation/security/protecting-user-data-with-app-sandbox), [Apple helper inheritance](https://developer.apple.com/documentation/xcode/embedding-a-helper-tool-in-a-sandboxed-app), the installed `sandbox-exec(1)` / `sandbox_init(3)` manuals, and [WebKit's system SPI declarations](https://github.com/WebKit/WebKit/blob/main/Source/WTF/wtf/spi/darwin/SandboxSPI.h). The OS interfaces are declared independently; no WebKit implementation is included.
+
+Process identity interface references: Apple's [libproc declarations](https://github.com/apple-oss-distributions/xnu/blob/main/libsyscall/wrappers/libproc/libproc.h) and [kernel process-info implementation](https://github.com/apple-oss-distributions/xnu/blob/main/bsd/kern/proc_info.c). The guard declares the ABI independently; it does not copy an XNU implementation.
+
+The finite `sysctl` list contains only exact OS metadata, CPU, memory, page-size and named ARM feature queries. The OS metadata names include the fixed `uname` prerequisites; hostname values are not logged by the checks. The list has no namespace prefixes or general process-data grant. Current authorization checks request no process content. Preserved owned-fixture evidence supports explicit process-information denial on the recorded host; it does not qualify other systems. A successful size query, `EFAULT` or `EINVAL` is not evidence of read denial. Apple kernel references: [numeric and named sysctl dispatch](https://github.com/apple-oss-distributions/xnu/blob/main/bsd/kern/kern_newsysctl.c) and [process-argument handling](https://github.com/apple-oss-distributions/xnu/blob/main/bsd/kern/kern_sysctl.c).

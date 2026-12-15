@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "revision": "2026-10-31",
+  "revoked": [
+    {
+      "sha256": "848fdeb602ff1a1baacd4f6c8b7bdc6cf1ad026a6d9cf59475fda17c179743ca",
+      "component": "uv 0.12.20 macOS arm64 archive",
+      "reason": "GHSA-hq85-5cpj-mr62: compromised CA trust store; use a current complete DecFit build"
+    },
+    {
+      "sha256": "2dd23b7aaf10b3d709beb3fcfe6d9cc456136f0dbd0f4b0ebd4f44d4a6a299ee",
+      "component": "uv 0.12.20 macOS arm64 executable",
+      "reason": "GHSA-hq85-5cpj-mr62: compromised CA trust store; use a current complete DecFit build"
+    },
+    {
+      "sha256": "6590717592ace991ff83a63fef799e3ad9d33ecc8f96c5d6bdd732496e79337f",
+      "component": "uv 0.12.20 Linux x86_64 archive",
+      "reason": "GHSA-hq85-5cpj-mr62: compromised CA trust store; use a current complete DecFit build"
+    },
+    {
+      "sha256": "b8299463da6fa7da3b94464444d252d0afca8ac6c96cb229f1baf4012f365246",
+      "component": "uv 0.12.20 Linux x86_64 executable",
+      "reason": "GHSA-hq85-5cpj-mr62: compromised CA trust store; use a current complete DecFit build"
+    }
+  ]
+}

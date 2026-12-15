@@ -1,0 +1,24 @@
+┌ DecFit - local decision models ──────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk 120 GiB | device metal              │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│1 Browse  2 Detail  3 Deploy  4 Service  5 Help                               │
+│Balanced vision en | All | Search:                                            │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Model detail - evidence before ranking ──────────────────────────────────────┐
+│MODEL: decider-2b-vision-mps                                                  │
+│PRIMITIVES: vision_choice | INPUT: image and text                             │
+│DECFIT: ONE-CLICK | FIT: READY                                                │
+│DEVICE: metal | PRECISION: FP16                                               │
+│AUTO: requested language unknown                                              │
+│LIMITS: context 512 / input 1536 tokens; options 2..10; image 2097152         │
+│bytes/262144 pixels                                                           │
+│LANGUAGE: unknown                                                             │
+│TASK SUITE: unmeasured; general quality unknown                               │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Status ──────────────────────────────────────────────────────────────────────┐
+│Balanced: no binding meets the requested task, language and preliminary host g│
+│Enter deployment  v plan  i import  j/k move  Esc browse  q quit              │
+└──────────────────────────────────────────────────────────────────────────────┘

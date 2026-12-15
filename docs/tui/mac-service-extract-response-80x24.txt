@@ -1,0 +1,24 @@
+┌ DecFit - local decision models ──────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk 120 GiB | device cpu                │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│1 Browse  2 Detail  3 Deploy  4 Service  5 Help                               │
+│Balanced extract any | All | Search:                                          │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Local service & connection ──────────────────────────────────────────────────┐
+│EXAMPLE RESPONSE                                                              │
+│Model: vela-2.0-onnx-cpu | device: cpu                                        │
+│API: https://127.0.0.1:11436/v1/extract                                       │
+│                                                                              │
+│pii: 2 span(s) (first: PERSON)                                                │
+│issues: 2 label(s) selected. billing, shipping                                │
+│                                                                              │
+│For full JSON, run the request command on the connection view.                │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Status ──────────────────────────────────────────────────────────────────────┐
+│Sample API response. No request was sent.                                     │
+│Enter/Esc connection  a run again  s stop  q quit  h help                     │
+└──────────────────────────────────────────────────────────────────────────────┘

@@ -1,0 +1,24 @@
+┌ DecFit - local decision models ──────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk 120 GiB | device cpu                │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│1 Browse  2 Detail  3 Deploy  4 Service  5 Help                               │
+│Balanced decision any | All | Search:                                         │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Deployment plan ─────────────────────────────────────────────────────────────┐
+│Model: minilm-l6-rerank-int8-onnx-cpu                                         │
+│Device: cpu | download: 22 MiB | license: Apache-2.0                          │
+│1 Detect hardware                                                             │
+│2 Show model, license, size and limits                                        │
+│3 Download pinned assets with resume                                          │
+│4 Verify hashes and identity                                                  │
+│5 Start local service; verify actual device                                   │
+│6 Verify selected model task                                                  │
+│7 Show endpoint, logs, status and stop                                        │
+│READY: Enter deploys this binding.                                            │
+│u: uninstall this managed binding                                             │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Status ──────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                    │
+│Enter deploy/retry  u uninstall  Esc browse  q quit  h help                   │
+└──────────────────────────────────────────────────────────────────────────────┘

@@ -1,0 +1,11 @@
+Decima base-clean managed model distribution
+
+Decima contributions: A. M. Madani, amyrmahdy/decima-base-clean revision a37e006fd4015c3c96176c341f3d6620f8a101f3, declared Apache-2.0. The original model card and LICENSE remain in the model cache. Its clean-training declaration concerns training data and does not remove component tokenizer conditions.
+
+Inherited backbone/tokenizer: the fixed clean card, config.json and exported decima.json identify jhu-clsp/mmBERT-base. Its model card revision c5955035435e2bf121cde7f3c8863ef52ff35d82 declares MIT and names Gemma 2 as tokenizer. Training code revision 108ffb376ad65c2512801bb88931933dcd286baf, configs/mmBERT-base.yaml, names google/gemma-2-9b. The fixed clean tokenizer and fixed mmBERT-base tokenizer have identical 256000 vocabulary entries, 580604 merges after serialization normalization, and 249 added-token IDs/texts. There are serialization and mask-token flag differences; this is not a complete tokenizer-equivalence claim.
+
+mmBERT authors: Marc Marone, Orion Weller, William Fleshman, Eugene Yang, Dawn Lawrie and Benjamin Van Durme, JHU CLSP. The retained MIT text is standard license text with attribution to the publisher declaration; no separate LICENSE/NOTICE was found in the checked mmBERT model/source repositories.
+
+Applicable inherited tokenizer terms: GEMMA_TERMS.html, GEMMA_PROHIBITED_USE_POLICY.html and Gemma-Notice.txt preserve the Google agreement, restrictions and required notice. Their unchanged legal-text snapshots come from vllm-sr/Vela-2.0-0.3B revision d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409, LICENSES/gemma/, last modified April 1, 2026 and checked against the official Google page on October 28, 2026. Neither Vela weights nor Julia-specific notices are adopted here.
+
+DecFit does not change model or tokenizer bytes. Rust normalization, strict input checks and head implementation are DecFit adaptations. The exact checked sources and their scope are in SOURCE_PROVENANCE.json. These notices do not classify all Decima weights as Gemma weights or replace the separate contribution licenses.

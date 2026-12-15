@@ -1,0 +1,7 @@
+-c security-constraints.in
+# Maintainer-only fixed wheel build. Product installs never build native code.
+scikit-build-core==1.1.0
+packaging==26.3
+pathspec==1.1.1
+cmake==4.2.0
+ninja==1.13.0

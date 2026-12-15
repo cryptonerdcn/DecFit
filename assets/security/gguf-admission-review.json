@@ -1,0 +1,322 @@
+{
+  "checked_arithmetic_bits": 64,
+  "models": [
+    {
+      "files": [
+        {
+          "alignment": 32,
+          "checked_int64_product": true,
+          "checked_offsets_and_file_bounds": true,
+          "checked_size_t_padding": true,
+          "data_start": 10962112,
+          "header_bytes": 10962089,
+          "max_tensor_bytes": 208588800,
+          "max_tensor_elements": 254279680,
+          "name": "decider-0.8b.Q4_K_M.gguf",
+          "padded_tensor_bytes": 518335744,
+          "sha256": "ce48f94d8f176e6433dc09ee34fd4a39ac16b29043beaeb7b81d98373b27cd67",
+          "size": 529297856,
+          "tensor_types": {
+            "f32": 133,
+            "q4_K": 162,
+            "q6_K": 25
+          },
+          "tensors": 320
+        }
+      ],
+      "model": "decider-0.8b-gguf-q4-cpu",
+      "revision": "a0a01d6f8135298f400a8c856b355793012ae971",
+      "source_definition": "assets/models/decider-0.8b-q4-windows.json",
+      "verified_file_platform": "windows-x86_64"
+    },
+    {
+      "files": [
+        {
+          "alignment": 32,
+          "checked_int64_product": true,
+          "checked_offsets_and_file_bounds": true,
+          "checked_size_t_padding": true,
+          "data_start": 10962112,
+          "header_bytes": 10962089,
+          "max_tensor_bytes": 270172160,
+          "max_tensor_elements": 254279680,
+          "name": "decider-0.8b.Q8_0.gguf",
+          "padded_tensor_bytes": 800881920,
+          "sha256": "2665d08c1052b4e01dabcb08771d25579f6776f7066355e4a0ccc5f74e32d4a2",
+          "size": 811844032,
+          "tensor_types": {
+            "f32": 133,
+            "q8_0": 187
+          },
+          "tensors": 320
+        }
+      ],
+      "model": "decider-0.8b-gguf-q8-cpu",
+      "revision": "a0a01d6f8135298f400a8c856b355793012ae971",
+      "source_definition": "assets/models/decider-0.8b.json",
+      "verified_file_platform": "macos-aarch64"
+    },
+    {
+      "files": [
+        {
+          "alignment": 32,
+          "checked_int64_product": true,
+          "checked_offsets_and_file_bounds": true,
+          "checked_size_t_padding": true,
+          "data_start": 10961792,
+          "header_bytes": 10961768,
+          "max_tensor_bytes": 417177600,
+          "max_tensor_elements": 508559360,
+          "name": "decider-2b-v11-Q4_K_M.gguf",
+          "padded_tensor_bytes": 1263435008,
+          "sha256": "b7c132a67934d51c81abc96bb7724800f965ff5a288aed3e1ca7d8bc349c1386",
+          "size": 1274396800,
+          "tensor_types": {
+            "f32": 133,
+            "q4_K": 162,
+            "q6_K": 25
+          },
+          "tensors": 320
+        }
+      ],
+      "model": "decider-2b-v11-gguf-q4-cpu",
+      "revision": "ff2e5e687327eda9ac34e9a3ca84d3f400672c87",
+      "source_definition": "src/cache.rs",
+      "verified_file_platform": "macos-aarch64"
+    },
+    {
+      "files": [
+        {
+          "alignment": 32,
+          "checked_int64_product": true,
+          "checked_offsets_and_file_bounds": true,
+          "checked_size_t_padding": true,
+          "data_start": 10961792,
+          "header_bytes": 10961768,
+          "max_tensor_bytes": 540344320,
+          "max_tensor_elements": 508559360,
+          "name": "decider-2b-v11-Q8_0.gguf",
+          "padded_tensor_bytes": 2001050880,
+          "sha256": "3657848acb4851da4465ab4abad7c6fe273c7e1f15e83629cd6da972a5282cb3",
+          "size": 2012012672,
+          "tensor_types": {
+            "f32": 133,
+            "q8_0": 187
+          },
+          "tensors": 320
+        }
+      ],
+      "model": "decider-2b-v11-gguf-q8-cpu",
+      "revision": "ff2e5e687327eda9ac34e9a3ca84d3f400672c87",
+      "source_definition": "assets/models/decider-2b-q8-windows.json",
+      "verified_file_platform": "windows-x86_64"
+    },
+    {
+      "files": [
+        {
+          "alignment": 32,
+          "checked_int64_product": true,
+          "checked_offsets_and_file_bounds": true,
+          "checked_size_t_padding": true,
+          "data_start": 10968096,
+          "header_bytes": 10968067,
+          "max_tensor_bytes": 521472000,
+          "max_tensor_elements": 635699200,
+          "name": "decider-4b-v2.1-Q4_K_M.gguf",
+          "padded_tensor_bytes": 2697836544,
+          "sha256": "c7083fcfc93f650cd66caeade4a3840ef9eeeeb1e80920907c554f70619d7c56",
+          "size": 2708804640,
+          "tensor_types": {
+            "f32": 177,
+            "q4_K": 216,
+            "q6_K": 33
+          },
+          "tensors": 426
+        }
+      ],
+      "model": "decider-4b-v2.1-gguf-q4-cpu",
+      "revision": "b79f09d9ba7837f1b744295ea267b55d08e958ec",
+      "source_definition": "assets/models/decider-4b.json",
+      "verified_file_platform": "macos-aarch64"
+    },
+    {
+      "files": [
+        {
+          "alignment": 32,
+          "checked_int64_product": true,
+          "checked_offsets_and_file_bounds": true,
+          "checked_size_t_padding": true,
+          "data_start": 10968096,
+          "header_bytes": 10968067,
+          "max_tensor_bytes": 675430400,
+          "max_tensor_elements": 635699200,
+          "name": "decider-4b-v2.1-Q8_0.gguf",
+          "padded_tensor_bytes": 4471435264,
+          "sha256": "74614659ab849bc0ec4f0431e1f84ae8bc11fe30b42c3a235a8b0049d36cbc3d",
+          "size": 4482403360,
+          "tensor_types": {
+            "f32": 177,
+            "q8_0": 249
+          },
+          "tensors": 426
+        }
+      ],
+      "model": "decider-4b-v2.1-gguf-q8-cpu",
+      "revision": "b79f09d9ba7837f1b744295ea267b55d08e958ec",
+      "source_definition": "assets/models/decider-4b-q8-windows.json",
+      "verified_file_platform": "windows-x86_64"
+    },
+    {
+      "files": [
+        {
+          "alignment": 32,
+          "checked_int64_product": true,
+          "checked_offsets_and_file_bounds": true,
+          "checked_size_t_padding": true,
+          "data_start": 14874432,
+          "header_bytes": 14874402,
+          "max_tensor_bytes": 104448000,
+          "max_tensor_elements": 98304000,
+          "name": "Julia-1-Q8_0.gguf",
+          "padded_tensor_bytes": 153292064,
+          "sha256": "1ea6a7e87156eeeda88cb7a36a61265b37ba7b993897b7289b99aea5b5e47069",
+          "size": 168166496,
+          "tensor_types": {
+            "bf16": 1,
+            "f32": 66,
+            "q8_0": 98
+          },
+          "tensors": 165
+        }
+      ],
+      "model": "julia-1-gguf-q8-cpu",
+      "revision": "1e6b48a6983d7467f8eedc2cb0d21267b5fc052d",
+      "source_definition": "assets/models/julia-1.json",
+      "verified_file_platform": "macos-aarch64"
+    },
+    {
+      "files": [
+        {
+          "alignment": 32,
+          "checked_int64_product": true,
+          "checked_offsets_and_file_bounds": true,
+          "checked_size_t_padding": true,
+          "data_start": 14870720,
+          "header_bytes": 14870704,
+          "max_tensor_bytes": 208896000,
+          "max_tensor_elements": 196608000,
+          "name": "laya-multilingual-Q8_0.gguf",
+          "padded_tensor_bytes": 326224896,
+          "sha256": "f97fd6808375801535c42d792fe1db14967ad067eea9cac7d6901d405d5de43e",
+          "size": 341095616,
+          "tensor_types": {
+            "f32": 45,
+            "q8_0": 89
+          },
+          "tensors": 134
+        }
+      ],
+      "model": "laya-multilingual",
+      "revision": "6235959603bf3d316379404b9130a10b8a406446",
+      "source_definition": "src/cache.rs",
+      "verified_file_platform": "macos-aarch64"
+    },
+    {
+      "files": [
+        {
+          "alignment": 32,
+          "checked_int64_product": true,
+          "checked_offsets_and_file_bounds": true,
+          "checked_size_t_padding": true,
+          "data_start": 1780960,
+          "header_bytes": 1780940,
+          "max_tensor_bytes": 54800384,
+          "max_tensor_elements": 51576832,
+          "name": "laya-typed-decisions-Q8_0.gguf",
+          "padded_tensor_bytes": 419627008,
+          "sha256": "84f16d7b0b0a07343e7a6f8d8bd7ae9633aa0372d55621e2242d0ed9a0aca28c",
+          "size": 421407968,
+          "tensor_types": {
+            "f32": 57,
+            "q8_0": 113
+          },
+          "tensors": 170
+        }
+      ],
+      "model": "laya-typed-decisions",
+      "revision": "54ec2dbb58aad9e3c74782cb2feb5801f72b13d0",
+      "source_definition": "src/cache.rs",
+      "verified_file_platform": "macos-aarch64"
+    }
+  ],
+  "primary_sources": [
+    {
+      "sha256": "5cb9dc93d3290dfe505523e98182d61d08257ad3a7aed42d3c3dc8975e77277a",
+      "size": 3284,
+      "url": "https://github.com/ggml-org/llama.cpp/commit/2149c00f4442dc59302e134a02e4c99d5f7ed9fc.patch"
+    },
+    {
+      "sha256": "f442bf14d782b7f94818e04df098d895d9dd4ac2067eeebecc18e5ccb38a90cf",
+      "size": 4446,
+      "url": "https://github.com/ggml-org/llama.cpp/commit/a6ea155d3d38b3f6f43d0c0dc29c2d592413ef44.patch"
+    },
+    {
+      "sha256": "9d0d2ccf43f7f920594e5d48053efc398f644d75783bc09ebfcf46d8ccc91f67",
+      "size": 259806,
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b29c606e28a01b1bc8c1351026a0fa6e616bf6c4/ggml/src/ggml.c"
+    },
+    {
+      "sha256": "b1108d047acf0f81b7bc8863a51541f841946cfeadebd38904376fbf2dd5b654",
+      "size": 58070,
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b29c606e28a01b1bc8c1351026a0fa6e616bf6c4/ggml/src/gguf.cpp"
+    },
+    {
+      "sha256": "9ac7ee3d3a957e5f7b21b104d3e3dc50b1b106f808f9d6735ead950450bfeec6",
+      "size": 115658,
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b29c606e28a01b1bc8c1351026a0fa6e616bf6c4/ggml/include/ggml.h"
+    },
+    {
+      "sha256": "0061131b615c5721fc88a78feeb22c1f8c450f1c2646a317d80796a653bf595c",
+      "size": 135161,
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/b29c606e28a01b1bc8c1351026a0fa6e616bf6c4/ggml/src/ggml-common.h"
+    },
+    {
+      "sha256": "725ca1d9670770f7ee7e1f736983ce332c4f9f27999a5472b61002ff1fa78ea5",
+      "size": 112215,
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/4df29be4f4c3673f428170fda944a5b19f743bb8/ggml/include/ggml.h"
+    },
+    {
+      "sha256": "af255601767325f087313fa84b9435cb77aeec37df6b61b98d9ecc65f29fb4a0",
+      "size": 135128,
+      "url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/4df29be4f4c3673f428170fda944a5b19f743bb8/ggml/src/ggml-common.h"
+    }
+  ],
+  "schema_version": 1,
+  "scope": "Independent arithmetic check of the fixed GGUF file identities defined by current model inputs. Not a general parser audit, runtime preload guard, upstream code fix or proof of model safety.",
+  "script_sha256": "8441d5ad13c1460085bcc8d75b7b548bf79e2d8343cebccc68083a3e292157f4",
+  "source_inputs": {
+    "assets/models/decider-0.8b-q4-windows.json": "407217670a9e4ad2a1b3f4922a609da7d15205efde4954b9ab8993c2b82d887f",
+    "assets/models/decider-0.8b.json": "e0ad5ba9acbb6d91283c1ffa7f924127681613320a330b9fe84493a2fc98ebcc",
+    "assets/models/decider-2b-q8-windows.json": "1132e5b7c2d6dc5b0e2a48d139807b8000edb901918a081826ef3edc059d92cb",
+    "assets/models/decider-4b-q8-windows.json": "81b7c27b1c26cd497973a9d4e5223d0ec5ae9595037c516994beb42df35500c8",
+    "assets/models/decider-4b.json": "6f1923fcca19ac4945f85e93c5fd410dffabf0077633a860b1c14155c4e87005",
+    "assets/models/julia-1.json": "0799c12d2e01157009a153e3d0f01408d3b9a0cf144f152e0236c4a0e7a69799",
+    "src/cache.rs": "bcb97838c5fba7a2a57e5b96fbd53ada3dff0c411dc7c8be9250af83a7dd63bc"
+  },
+  "type_layout_commits": [
+    "b29c606e28a01b1bc8c1351026a0fa6e616bf6c4",
+    "4df29be4f4c3673f428170fda944a5b19f743bb8"
+  ],
+  "upstream_fixes": [
+    {
+      "advisory": "CVE-2026-116829",
+      "commit": "2149c00f4442dc59302e134a02e4c99d5f7ed9fc",
+      "url": "https://github.com/ggml-org/llama.cpp/commit/2149c00f4442dc59302e134a02e4c99d5f7ed9fc"
+    },
+    {
+      "advisory": "CVE-2026-116840",
+      "commit": "a6ea155d3d38b3f6f43d0c0dc29c2d592413ef44",
+      "url": "https://github.com/ggml-org/llama.cpp/commit/a6ea155d3d38b3f6f43d0c0dc29c2d592413ef44"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+┌ DecFit - local decision models ──────────────────────────────────────────────┐
+│Intel N100 (sample) | RAM 15 GiB | disk 120 GiB | device cpu                  │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│1 Browse  2 Detail  3 Deploy  4 Service  5 Help                               │
+│Balanced extract any | All | Search:                                          │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Model detail - evidence before ranking ──────────────────────────────────────┐
+│MODEL: vela-2.0-onnx-cpu                                                      │
+│PRIMITIVES: choice,noul,score,extract | INPUT: text                           │
+│DECFIT: ONE-CLICK | FIT: READY                                                │
+│DEVICE: cpu | PRECISION: FP32                                                 │
+│AUTO: eligible; quality unknown                                               │
+│API: /v1/extract                                                              │
+│LIMITS: row 8192 / request 32768 tokens; questions 32; labels 64; Unicode     │
+│codepoint offsets; overflow rejected                                          │
+│LANGUAGE: en,zh,ja,multi                                                      │
+│TASK SUITE: unmeasured; general quality unknown                               │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Status ──────────────────────────────────────────────────────────────────────┐
+│Pick: vela-2.0-onnx-cpu (cpu) | Balanced                                      │
+│Enter deployment  v plan  i import  j/k move  Esc browse  q quit              │
+└──────────────────────────────────────────────────────────────────────────────┘

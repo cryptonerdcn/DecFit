@@ -1,0 +1,5567 @@
+{
+  "schema_version": 2,
+  "date": "2026-10-23",
+  "scope": "Three recorded native CPU hosts; independent numeric builds, full package regression and text-only final follow-up have separate identities.",
+  "model_revision": "a37e006fd4015c3c96176c341f3d6620f8a101f3",
+  "upstream_code_commit": "9705517ea8b0ca6612571187b40bab154e6d2583",
+  "model_manifests": {
+    "int8": {
+      "id": "decima-base-clean-int8-onnx-cpu",
+      "repo": "amyrmahdy/decima-base-clean",
+      "revision": "a37e006fd4015c3c96176c341f3d6620f8a101f3",
+      "assets": [
+        {
+          "name": "onnx/int8/encoder.onnx",
+          "size": 322447126,
+          "sha256": "69d699ea1387346cb248dca90ed5f7f1e3818a49d1dcc13a58fcdabdb0a4e498",
+          "kind": "onnx",
+          "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/onnx/int8/encoder.onnx?download=true"
+        },
+        {
+          "name": "onnx/int8/scorer.onnx",
+          "size": 14436752,
+          "sha256": "e2bdf1e8104ff15e329e622b8ef91e3a1a91340e67fda1c4ccce88d21404cf99",
+          "kind": "onnx",
+          "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/onnx/int8/scorer.onnx?download=true"
+        },
+        {
+          "name": "onnx/int8/tokenizer/tokenizer.json",
+          "size": 34363440,
+          "sha256": "d941237f7b665542273cd22102ae14fdacf54d3aaf0bd45da55022c46b4cc006",
+          "kind": "tokenizer",
+          "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/onnx/int8/tokenizer/tokenizer.json?download=true"
+        },
+        {
+          "name": "onnx/int8/decima.json",
+          "size": 40198,
+          "sha256": "f0c0210d6f9fb4d93ef1b428e2792d891b5a6720caaa0c765912dcdd437724b2",
+          "kind": "metadata",
+          "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/onnx/int8/decima.json?download=true"
+        },
+        {
+          "name": "onnx/int8/tokenizer/tokenizer_config.json",
+          "size": 735,
+          "sha256": "1701c4a91d2c2001df059773bbe4294218be0bba7ac8be04359a440ba0975df8",
+          "kind": "metadata",
+          "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/onnx/int8/tokenizer/tokenizer_config.json?download=true"
+        },
+        {
+          "name": "LICENSE",
+          "size": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "kind": "metadata",
+          "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/LICENSE?download=true"
+        },
+        {
+          "name": "README.md",
+          "size": 3617,
+          "sha256": "4d76f7a13cbdafdc535d56aafa213235677989810706ba3e48ec9f5cb5811a7c",
+          "kind": "metadata",
+          "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/README.md?download=true"
+        }
+      ]
+    },
+    "fp32": {
+      "id": "decima-base-clean-fp32-onnx-cpu",
+      "repo": "amyrmahdy/decima-base-clean",
+      "revision": "a37e006fd4015c3c96176c341f3d6620f8a101f3",
+      "assets": [
+        {
+          "name": "onnx/fp32/encoder.onnx",
+          "size": 1228335478,
+          "sha256": "bb8751c4614fd60c2fa7d43edad4ff81b75316620060ec984e86be34978b378f",
+          "kind": "onnx",
+          "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/onnx/fp32/encoder.onnx?download=true"
+        },
+        {
+          "name": "onnx/fp32/scorer.onnx",
+          "size": 56781623,
+          "sha256": "e9fe11b64d01bf9c2f19ded9c1a6fc9ecb4f1f10e443c68134ab5f9ba8c1046e",
+          "kind": "onnx",
+          "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/onnx/fp32/scorer.onnx?download=true"
+        },
+        {
+          "name": "onnx/fp32/tokenizer/tokenizer.json",
+          "size": 34363440,
+          "sha256": "d941237f7b665542273cd22102ae14fdacf54d3aaf0bd45da55022c46b4cc006",
+          "kind": "tokenizer",
+          "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/onnx/fp32/tokenizer/tokenizer.json?download=true"
+        },
+        {
+          "name": "onnx/fp32/decima.json",
+          "size": 40198,
+          "sha256": "f0c0210d6f9fb4d93ef1b428e2792d891b5a6720caaa0c765912dcdd437724b2",
+          "kind": "metadata",
+          "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/onnx/fp32/decima.json?download=true"
+        },
+        {
+          "name": "onnx/fp32/tokenizer/tokenizer_config.json",
+          "size": 735,
+          "sha256": "1701c4a91d2c2001df059773bbe4294218be0bba7ac8be04359a440ba0975df8",
+          "kind": "metadata",
+          "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/onnx/fp32/tokenizer/tokenizer_config.json?download=true"
+        },
+        {
+          "name": "LICENSE",
+          "size": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "kind": "metadata",
+          "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/LICENSE?download=true"
+        },
+        {
+          "name": "README.md",
+          "size": 3617,
+          "sha256": "4d76f7a13cbdafdc535d56aafa213235677989810706ba3e48ec9f5cb5811a7c",
+          "kind": "metadata",
+          "url": "https://huggingface.co/amyrmahdy/decima-base-clean/resolve/a37e006fd4015c3c96176c341f3d6620f8a101f3/README.md?download=true"
+        }
+      ]
+    }
+  },
+  "source_snapshots": {
+    "02": {
+      "archive_sha256": "2e8d9f5f0a8d5468bacbbfe01c7b2f0ad40305c1ad72eebbed45694b382046cc",
+      "base_commit_is_complete_source": false,
+      "scope": "exact dirty working-tree source snapshot; no commit identity is inferred"
+    },
+    "04": {
+      "archive_sha256": "054a25fc0212c24fdf83b4be93c3a444a6ff1b32db5aa5e39bbf61cb35115732",
+      "base_commit_is_complete_source": false,
+      "scope": "exact dirty working-tree source snapshot; no commit identity is inferred"
+    },
+    "05": {
+      "archive_sha256": "5f544d4d7d8db448b5eb19cbc1657cb1f0e75938d8fda70a15ecedd8500d4597",
+      "base_commit_is_complete_source": false,
+      "scope": "exact dirty working-tree source snapshot; no commit identity is inferred"
+    },
+    "06": {
+      "archive_sha256": "bf5083b348756502d0941f16a942fed6ca75fa35e41e6248ebc864302bfabfb2",
+      "base_commit_is_complete_source": false,
+      "scope": "exact dirty working-tree source snapshot; no commit identity is inferred"
+    }
+  },
+  "source_changes": {
+    "04_to_05": [
+      "scripts/package_linux.py",
+      "src/catalog.rs",
+      "src/task_evidence.rs"
+    ],
+    "05_to_06": [
+      "README.md",
+      "README_cn.md",
+      "src/tui.rs"
+    ],
+    "04_to_05_scope": "task cache CPU-environment validation, unknown research-device metadata, Linux package README; adapter/math/runtime unchanged",
+    "05_to_06_scope": "TUI/help and README text only; inference, selection logic, model/runtime manifests and assets unchanged"
+  },
+  "hosts": {
+    "windows": {
+      "numeric_reference": {
+        "int8": {
+          "binary_sha256": "fdb678cf251b721fce5ce7c5c6016116ace72f56aa28081e28aac52849e144c9",
+          "mode": "independent",
+          "versions": {
+            "onnxruntime": "1.30.0",
+            "numpy": "2.2.6",
+            "transformers": "5.9.0",
+            "tokenizers": "0.22.2"
+          },
+          "reference_threads": 1,
+          "product_threads": 4,
+          "provider": "CPUExecutionProvider",
+          "packets": 35,
+          "questions": 66,
+          "failures": 0,
+          "max_public_difference": 0,
+          "cases": [
+            {
+              "id": "refund-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "cancel-medium",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "bug-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "refund-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-medium",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "cancel-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "bug-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "refund-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-en",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-ja",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-4",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-7",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-10",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-10",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-20",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-64",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-255",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "unicode-json",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "empty-instruction",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "long-question",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "whitespace",
+              "questions": 2,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-0",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-1",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-3",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-4",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-5",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-0",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-1",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-2",
+              "questions": 1,
+              "max_public_difference": 0
+            }
+          ]
+        },
+        "fp32": {
+          "binary_sha256": "fdb678cf251b721fce5ce7c5c6016116ace72f56aa28081e28aac52849e144c9",
+          "mode": "batched",
+          "versions": {
+            "onnxruntime": "1.30.0",
+            "numpy": "2.2.6",
+            "transformers": "5.9.0",
+            "tokenizers": "0.22.2"
+          },
+          "reference_threads": 1,
+          "product_threads": 4,
+          "provider": "CPUExecutionProvider",
+          "packets": 35,
+          "questions": 66,
+          "failures": 0,
+          "max_public_difference": 0,
+          "cases": [
+            {
+              "id": "refund-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "cancel-medium",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "bug-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "refund-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-medium",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "cancel-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "bug-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "refund-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-en",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-ja",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-4",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-7",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-10",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-10",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-20",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-64",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-255",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "unicode-json",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "empty-instruction",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "long-question",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "whitespace",
+              "questions": 2,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-0",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-1",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-3",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-4",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-5",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-0",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-1",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-2",
+              "questions": 1,
+              "max_public_difference": 0
+            }
+          ]
+        }
+      },
+      "numeric_build_source_manifest_sha256": "bdf1570f6f36202c5c8f67a9233c629be3dcf1998d4fdafe2dd0663a82232874",
+      "source05_full_package_acceptance": {
+        "host": {
+          "os": "windows",
+          "arch": "x86_64",
+          "os_version": "10.0.26200",
+          "chip": "13th Gen Intel(R) Core(TM) i9-13900K",
+          "memory_gib": 63
+        },
+        "binary_sha256": "57edc00b466703a4ea4e9701b5c9754ad953424e2d950ccf141a37f6364f8836",
+        "package": {
+          "schema_version": 1,
+          "version": "0.1.0-preview.1",
+          "platform": "windows",
+          "architecture": "x86_64",
+          "source_commit": "b4b046a16f697b50e73861881bec38288a7c99bd",
+          "source_dirty": true,
+          "release_status": "unsigned local release candidate",
+          "archive": "decfit-0.1.0-preview.1-windows-x86_64.zip",
+          "bundle": "decfit-0.1.0-preview.1-windows-x86_64",
+          "size": 6603080,
+          "sha256": "5feab0787a53c7a07622ad0e01171da46ee6e25143acaba6d9c0061cb815dbf1",
+          "binary_sha256": "57edc00b466703a4ea4e9701b5c9754ad953424e2d950ccf141a37f6364f8836",
+          "build_identity_sha256": "47c7f2312f56bbbbb9e66c93fa7a0efed910027833e05233c7a91c6b81f133a8",
+          "checksums_sha256": "fa78f7a6adad7d8747b00898ac9488c75a2095eef6d761646a4cbe2447557f1e",
+          "source_snapshot_sha256": "6fec9d172b950e85ecd0e1484de871e62999cee9cde51d2cd13d6ec825e9f71d",
+          "source_identity_scope": "verified exported working-tree snapshot; source_commit identifies its base only"
+        },
+        "asset_preparation": "seeded fixed assets; CLI reverifies; no empty-download-cache claim",
+        "source_still_verified": true,
+        "steps": [
+          {
+            "name": "int8-up",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 7.312999999994645
+          },
+          {
+            "name": "int8-eval",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 17.937999999994645
+          },
+          {
+            "name": "int8-formal-bench",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 3.2810000000172295
+          },
+          {
+            "name": "int8-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.031000000017229468
+          },
+          {
+            "name": "int8-offline-restart",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 6.703000000008615
+          },
+          {
+            "name": "int8-offline-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.030999999988125637
+          },
+          {
+            "name": "fp32-up",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 10.344000000011874
+          },
+          {
+            "name": "fp32-eval",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 19.53200000000652
+          },
+          {
+            "name": "fp32-formal-bench",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 4.467999999993481
+          },
+          {
+            "name": "fp32-stop",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.09400000001187436
+          },
+          {
+            "name": "fp32-offline-restart",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 8.96899999998277
+          },
+          {
+            "name": "fp32-offline-stop",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.07800000000861473
+          },
+          {
+            "name": "quality-current",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.0779999999795109
+          },
+          {
+            "name": "quality-changed-cpu-environment",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.07800000000861473
+          },
+          {
+            "name": "quality-restored-environment",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.07800000000861473
+          },
+          {
+            "name": "regression-gutsy-0.8b-v04-gguf-q8-cpu-up",
+            "model": "gutsy-0.8b-v04-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 11.969000000011874
+          },
+          {
+            "name": "finally-owned-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.030999999988125637
+          },
+          {
+            "name": "regression-gutsy-0.8b-v04-gguf-q8-cpu-up",
+            "model": "gutsy-0.8b-v04-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 7.046999999991385
+          },
+          {
+            "name": "regression-gutsy-0.8b-v04-gguf-q8-cpu-eval",
+            "model": "gutsy-0.8b-v04-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 11.71899999998277
+          },
+          {
+            "name": "regression-gutsy-0.8b-v04-gguf-q8-cpu-bench",
+            "model": "gutsy-0.8b-v04-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 5.14100000000326
+          },
+          {
+            "name": "regression-gutsy-0.8b-v04-gguf-q8-cpu-stop",
+            "model": "gutsy-0.8b-v04-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 0.030999999988125637
+          },
+          {
+            "name": "regression-gutsy-0.8b-v04-gguf-q8-cpu-offline",
+            "model": "gutsy-0.8b-v04-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 7.0310000000172295
+          },
+          {
+            "name": "regression-gutsy-0.8b-v04-gguf-q8-cpu-offline-stop",
+            "model": "gutsy-0.8b-v04-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 0.014999999984866008
+          },
+          {
+            "name": "regression-laya-multilingual-up",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 12.35899999999674
+          },
+          {
+            "name": "regression-laya-multilingual-eval",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 10.40700000000652
+          },
+          {
+            "name": "regression-laya-multilingual-bench",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 3.9219999999913853
+          },
+          {
+            "name": "regression-laya-multilingual-stop",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 0.046999999991385266
+          },
+          {
+            "name": "regression-laya-multilingual-offline",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 8.562999999994645
+          },
+          {
+            "name": "regression-laya-multilingual-offline-stop",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 0.046999999991385266
+          },
+          {
+            "name": "regression-decider-0.8b-gguf-q8-cpu-up",
+            "model": "decider-0.8b-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 10.187999999994645
+          },
+          {
+            "name": "finally-owned-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.015000000013969839
+          },
+          {
+            "name": "regression-gutsy-0.8b-v04-gguf-q8-cpu-up",
+            "model": "gutsy-0.8b-v04-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 7.01500000001397
+          },
+          {
+            "name": "regression-gutsy-0.8b-v04-gguf-q8-cpu-eval",
+            "model": "gutsy-0.8b-v04-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 12.39100000000326
+          },
+          {
+            "name": "regression-gutsy-0.8b-v04-gguf-q8-cpu-bench",
+            "model": "gutsy-0.8b-v04-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 5.687000000005355
+          },
+          {
+            "name": "regression-gutsy-0.8b-v04-gguf-q8-cpu-stop",
+            "model": "gutsy-0.8b-v04-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 0.01600000000325963
+          },
+          {
+            "name": "regression-gutsy-0.8b-v04-gguf-q8-cpu-offline",
+            "model": "gutsy-0.8b-v04-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 7.014999999984866
+          },
+          {
+            "name": "regression-gutsy-0.8b-v04-gguf-q8-cpu-offline-stop",
+            "model": "gutsy-0.8b-v04-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 0.03200000000651926
+          },
+          {
+            "name": "regression-laya-multilingual-up",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 8.546000000002095
+          },
+          {
+            "name": "regression-laya-multilingual-eval",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 10.437999999994645
+          },
+          {
+            "name": "regression-laya-multilingual-bench",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 3.9679999999934807
+          },
+          {
+            "name": "regression-laya-multilingual-stop",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 0.0629999999946449
+          },
+          {
+            "name": "regression-laya-multilingual-offline",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 8.594000000011874
+          },
+          {
+            "name": "regression-laya-multilingual-offline-stop",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 0.062000000005355105
+          },
+          {
+            "name": "regression-decider-0.8b-gguf-q8-cpu-up",
+            "model": "decider-0.8b-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 8.515999999974156
+          },
+          {
+            "name": "regression-decider-0.8b-gguf-q8-cpu-eval",
+            "model": "decider-0.8b-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 10.187999999994645
+          },
+          {
+            "name": "regression-decider-0.8b-gguf-q8-cpu-bench",
+            "model": "decider-0.8b-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 3.687000000005355
+          },
+          {
+            "name": "regression-decider-0.8b-gguf-q8-cpu-stop",
+            "model": "decider-0.8b-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 0.07800000000861473
+          },
+          {
+            "name": "regression-decider-0.8b-gguf-q8-cpu-offline",
+            "model": "decider-0.8b-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 8.39100000000326
+          },
+          {
+            "name": "regression-decider-0.8b-gguf-q8-cpu-offline-stop",
+            "model": "decider-0.8b-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 0.014999999984866008
+          },
+          {
+            "name": "regression-minilm-l6-rerank-onnx-cpu-up",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 4.907000000006519
+          },
+          {
+            "name": "regression-minilm-l6-rerank-onnx-cpu-bench",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.1720000000204891
+          },
+          {
+            "name": "regression-minilm-l6-rerank-onnx-cpu-stop",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.01600000000325963
+          },
+          {
+            "name": "regression-minilm-l6-rerank-onnx-cpu-offline",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 4.828000000008615
+          },
+          {
+            "name": "regression-minilm-l6-rerank-onnx-cpu-offline-stop",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.030999999988125637
+          },
+          {
+            "name": "regression-specialist-uninstall",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.01600000000325963
+          },
+          {
+            "name": "closeout-fp32-up",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 10.10899999999674
+          },
+          {
+            "name": "closeout-remove-running-fp32",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.09400000001187436
+          },
+          {
+            "name": "closeout-int8-offline",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 6.828000000008615
+          },
+          {
+            "name": "closeout-remove-last-decima",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.046999999991385266
+          },
+          {
+            "name": "closeout-repeat-decima-base-clean-int8-onnx-cpu",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.0
+          },
+          {
+            "name": "closeout-repeat-decima-base-clean-fp32-onnx-cpu",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.01600000000325963
+          }
+        ],
+        "task_suite": {
+          "id": "decision-regression-v2-frozen",
+          "sha256": "b83c8799dde522657ed53890f970e939a42ebfb265021475db99e72414993d17",
+          "summaries": {
+            "fp32": {
+              "metrics": {
+                "choice": {
+                  "count": 60,
+                  "correct": 59,
+                  "accuracy": 0.9833333333333333,
+                  "multiclass_brier": 0.04763295050000001
+                },
+                "noul": {
+                  "count": 60,
+                  "correct_at_0_5": 58,
+                  "accuracy_at_0_5": 0.9666666666666667,
+                  "binary_brier": 0.021598263333333333
+                },
+                "score": {
+                  "count": 60,
+                  "normalized_mae": 0.17295500000000005
+                }
+              },
+              "metrics_by_language": {
+                "en": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 20,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 0.031761350499999993
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 19,
+                    "accuracy_at_0_5": 0.95,
+                    "binary_brier": 0.04071286700000001
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.1317525
+                  }
+                },
+                "zh": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 19,
+                    "accuracy": 0.95,
+                    "multiclass_brier": 0.0496339015
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 20,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.0015433994999999997
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.1813125
+                  }
+                },
+                "ja": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 20,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 0.061503599500000006
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 19,
+                    "accuracy_at_0_5": 0.95,
+                    "binary_brier": 0.022538523499999998
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.20579999999999993
+                  }
+                }
+              },
+              "cases": 60,
+              "rejections": 12,
+              "contract_failures": 0
+            },
+            "int8": {
+              "metrics": {
+                "choice": {
+                  "count": 60,
+                  "correct": 58,
+                  "accuracy": 0.9666666666666667,
+                  "multiclass_brier": 0.04944671700000001
+                },
+                "noul": {
+                  "count": 60,
+                  "correct_at_0_5": 58,
+                  "accuracy_at_0_5": 0.9666666666666667,
+                  "binary_brier": 0.021710202999999997
+                },
+                "score": {
+                  "count": 60,
+                  "normalized_mae": 0.17213249999999997
+                }
+              },
+              "metrics_by_language": {
+                "en": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 20,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 0.030825133499999997
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 19,
+                    "accuracy_at_0_5": 0.95,
+                    "binary_brier": 0.04094024
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.1303125
+                  }
+                },
+                "zh": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 19,
+                    "accuracy": 0.95,
+                    "multiclass_brier": 0.05333874850000001
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 20,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.0015022609999999995
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.18128999999999998
+                  }
+                },
+                "ja": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 19,
+                    "accuracy": 0.95,
+                    "multiclass_brier": 0.064176269
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 19,
+                    "accuracy_at_0_5": 0.95,
+                    "binary_brier": 0.022688108000000002
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.204795
+                  }
+                }
+              },
+              "cases": 60,
+              "rejections": 12,
+              "contract_failures": 0
+            }
+          },
+          "comparison_scope": {
+            "kind": "exact_local_labeled_suite",
+            "suite": {
+              "id": "decision-regression-v2-frozen",
+              "sha256": "b83c8799dde522657ed53890f970e939a42ebfb265021475db99e72414993d17",
+              "cases": 60,
+              "rejections": 12,
+              "counts": {
+                "choice": 60,
+                "noul": 60,
+                "score": 60
+              },
+              "languages": {
+                "en": {
+                  "choice": 20,
+                  "noul": 20,
+                  "score": 20
+                },
+                "zh": {
+                  "choice": 20,
+                  "noul": 20,
+                  "score": 20
+                },
+                "ja": {
+                  "choice": 20,
+                  "noul": 20,
+                  "score": 20
+                }
+              }
+            },
+            "language": "any",
+            "models": [
+              "decima-base-clean-int8-onnx-cpu",
+              "decima-base-clean-fp32-onnx-cpu"
+            ],
+            "shortlist": [
+              "decima-base-clean-int8-onnx-cpu",
+              "decima-base-clean-fp32-onnx-cpu"
+            ],
+            "method": "Pareto comparison: choice/noul error and Brier, score normalized MAE; no weighted aggregate",
+            "evidence_scope": "descriptive results for this supplied suite and host only; not general quality, held-out validation or calibration"
+          },
+          "cpu_environment_invalidation": true
+        },
+        "benchmarks": [
+          {
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "binary_sha256": "57edc00b466703a4ea4e9701b5c9754ad953424e2d950ccf141a37f6364f8836",
+            "device": "cpu",
+            "workload_id": "short-v2",
+            "request_sha256": "70f99120ed59d2868c05e86919699dd2ae993baa428e7d2ad30a72c71959707e",
+            "endpoint": "/v1/systemone",
+            "boundary": "warm localhost HTTP; sequential; request serialization through response validation; excludes install/load/warmup",
+            "warmup_count": 2,
+            "samples": 30,
+            "requested_samples": 30,
+            "raw_samples_ms": [
+              68.07549999999999,
+              77.889,
+              100.3244,
+              71.99210000000001,
+              68.7816,
+              79.1202,
+              71.8428,
+              60.746,
+              84.5854,
+              66.3041,
+              80.9772,
+              65.513,
+              58.954600000000006,
+              90.208,
+              74.6594,
+              109.658,
+              60.949999999999996,
+              80.9427,
+              60.8541,
+              73.0742,
+              89.8502,
+              91.8378,
+              94.2937,
+              79.52080000000001,
+              72.32610000000001,
+              67.3087,
+              57.465799999999994,
+              59.98909999999999,
+              59.5256,
+              56.2006
+            ],
+            "p50_ms": 72.32610000000001,
+            "p95_ms": 100.3244,
+            "failures": [],
+            "identity_error": null,
+            "input_integrity": {
+              "status": "verified_no_truncation",
+              "source": "installed Decima tokenizer and shared strict request plan before HTTP requests",
+              "state_tokens": [
+                19,
+                20,
+                19
+              ],
+              "option_tokens": [
+                [
+                  12,
+                  11
+                ],
+                [
+                  9,
+                  9
+                ],
+                [
+                  8,
+                  8,
+                  8
+                ]
+              ]
+            },
+            "execution_identity_sha256": "aedad9e7a43926c90202e32a949816143bab6560648822a23d1270e14c65319b"
+          },
+          {
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "binary_sha256": "57edc00b466703a4ea4e9701b5c9754ad953424e2d950ccf141a37f6364f8836",
+            "device": "cpu",
+            "workload_id": "short-v2",
+            "request_sha256": "70f99120ed59d2868c05e86919699dd2ae993baa428e7d2ad30a72c71959707e",
+            "endpoint": "/v1/systemone",
+            "boundary": "warm localhost HTTP; sequential; request serialization through response validation; excludes install/load/warmup",
+            "warmup_count": 2,
+            "samples": 30,
+            "requested_samples": 30,
+            "raw_samples_ms": [
+              81.3612,
+              77.3475,
+              92.24300000000001,
+              81.86789999999999,
+              82.1348,
+              105.7223,
+              93.9366,
+              95.8836,
+              75.1097,
+              95.4478,
+              101.62830000000001,
+              95.51700000000001,
+              73.01570000000001,
+              78.906,
+              104.6592,
+              107.9055,
+              99.8631,
+              109.2876,
+              105.01820000000001,
+              87.1604,
+              112.1076,
+              96.8033,
+              86.3034,
+              105.55539999999999,
+              112.8741,
+              94.917,
+              107.1597,
+              113.3627,
+              114.87169999999999,
+              107.4493
+            ],
+            "p50_ms": 96.8033,
+            "p95_ms": 113.3627,
+            "failures": [],
+            "identity_error": null,
+            "input_integrity": {
+              "status": "verified_no_truncation",
+              "source": "installed Decima tokenizer and shared strict request plan before HTTP requests",
+              "state_tokens": [
+                19,
+                20,
+                19
+              ],
+              "option_tokens": [
+                [
+                  12,
+                  11
+                ],
+                [
+                  9,
+                  9
+                ],
+                [
+                  8,
+                  8,
+                  8
+                ]
+              ]
+            },
+            "execution_identity_sha256": "d4fe40244479e46d997b4d7972e48512c51c8bc4a9de5c597169332717c5bc58"
+          }
+        ],
+        "terminal": {
+          "actual_terminal": false,
+          "scope": "native CLI plus shared renderer snapshots; no final ConPTY claim"
+        },
+        "regression_routes": [
+          "decider-0.8b-gguf-q8-cpu",
+          "gutsy-0.8b-v04-gguf-q8-cpu",
+          "laya-multilingual",
+          "minilm-l6-rerank-onnx-cpu"
+        ],
+        "shared_removal_and_idempotence": true,
+        "forbidden_tool_attempts": 0,
+        "owned_service_stopped": true,
+        "rust_test_targets": [
+          {
+            "passed": 142,
+            "failed": 0,
+            "ignored": 2
+          },
+          {
+            "passed": 18,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 21,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 18,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 0,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 4,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 17,
+            "failed": 0,
+            "ignored": 0
+          }
+        ],
+        "harness_correction": "Model-specific null contract: Gutsy needs nonempty instructions; Decider noul needs instructions or true/false descriptions. Bare null correctly returns422. Initial controllers wrongly expected200. Product source unchanged; completed Decima evaluations, environment checks and terminal evidence retained."
+      },
+      "source06_text_followup": {
+        "host": {
+          "os": "windows",
+          "arch": "x86_64",
+          "os_version": "10.0.26200",
+          "chip": "13th Gen Intel(R) Core(TM) i9-13900K",
+          "memory_gib": 63
+        },
+        "binary_sha256": "23e7e481502e2f026b2775d396a40d41b9fc8797f9852399960d341b98880a7d",
+        "package": {
+          "schema_version": 1,
+          "version": "0.1.0-preview.1",
+          "platform": "windows",
+          "architecture": "x86_64",
+          "source_commit": "b4b046a16f697b50e73861881bec38288a7c99bd",
+          "source_dirty": true,
+          "release_status": "unsigned local release candidate",
+          "archive": "decfit-0.1.0-preview.1-windows-x86_64.zip",
+          "bundle": "decfit-0.1.0-preview.1-windows-x86_64",
+          "size": 6603084,
+          "sha256": "fa518fb99d295ce01e60dee57d145ff717835e62d1460243ceb344561bdf02c3",
+          "binary_sha256": "23e7e481502e2f026b2775d396a40d41b9fc8797f9852399960d341b98880a7d",
+          "build_identity_sha256": "5d44cf50a99307f2f94480cd967843fb1e5b51cf0a28f9eb08fb2955001e3aa1",
+          "checksums_sha256": "b6ba4daf1152d52e057970a3bcb9b0b60f696281731a28c8b237a8fbeb48d1c1",
+          "source_snapshot_sha256": "47d01368be3d4bb6eb24cb56d7fa751e61da80e68d9f0afc3cf5e147fdc6c3ca",
+          "source_identity_scope": "verified exported working-tree snapshot; source_commit identifies its base only"
+        },
+        "asset_preparation": "seeded fixed assets; CLI reverifies; no empty-download-cache claim",
+        "source_still_verified": true,
+        "steps": [
+          {
+            "name": "int8-up",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 7.26500000001397
+          },
+          {
+            "name": "int8-eval",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 1.125
+          },
+          {
+            "name": "int8-formal-bench",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 3.3910000000032596
+          },
+          {
+            "name": "int8-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.046999999991385266
+          },
+          {
+            "name": "int8-offline-restart",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 6.719000000011874
+          },
+          {
+            "name": "int8-offline-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.030999999988125637
+          },
+          {
+            "name": "fp32-up",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 9.671999999991385
+          },
+          {
+            "name": "fp32-eval",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 3.562999999994645
+          },
+          {
+            "name": "fp32-formal-bench",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 4.202999999979511
+          },
+          {
+            "name": "fp32-stop",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.09400000001187436
+          },
+          {
+            "name": "fp32-offline-restart",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 8.921999999991385
+          },
+          {
+            "name": "fp32-offline-stop",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.07800000000861473
+          },
+          {
+            "name": "quality-current",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.0779999999795109
+          },
+          {
+            "name": "quality-changed-cpu-environment",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.062000000005355105
+          },
+          {
+            "name": "quality-restored-environment",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.07899999999790452
+          },
+          {
+            "name": "regression-specialist-uninstall",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.030999999988125637
+          },
+          {
+            "name": "closeout-fp32-up",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 9.359000000025844
+          },
+          {
+            "name": "closeout-remove-running-fp32",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.07800000000861473
+          },
+          {
+            "name": "closeout-int8-offline",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 6.860000000015134
+          },
+          {
+            "name": "closeout-remove-last-decima",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.046999999991385266
+          },
+          {
+            "name": "closeout-repeat-decima-base-clean-int8-onnx-cpu",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.0
+          },
+          {
+            "name": "closeout-repeat-decima-base-clean-fp32-onnx-cpu",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.0
+          }
+        ],
+        "task_suite": {
+          "id": "decision-regression-v1",
+          "sha256": "f23c8d677e7f1fdb4af519970e3c78a60ff9e47cb6b039d765506c08d733301e",
+          "summaries": {
+            "fp32": {
+              "metrics": {
+                "choice": {
+                  "count": 10,
+                  "correct": 10,
+                  "accuracy": 1.0,
+                  "multiclass_brier": 0.008077099999999999
+                },
+                "noul": {
+                  "count": 10,
+                  "correct_at_0_5": 10,
+                  "accuracy_at_0_5": 1.0,
+                  "binary_brier": 0.0012158440000000013
+                },
+                "score": {
+                  "count": 10,
+                  "normalized_mae": 0.169255
+                }
+              },
+              "metrics_by_language": {
+                "en": {
+                  "choice": {
+                    "count": 8,
+                    "correct": 8,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 0.010088226249999997
+                  },
+                  "noul": {
+                    "count": 8,
+                    "correct_at_0_5": 8,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.0014632000000000015
+                  },
+                  "score": {
+                    "count": 8,
+                    "normalized_mae": 0.17875624999999998
+                  }
+                },
+                "zh": {
+                  "choice": {
+                    "count": 2,
+                    "correct": 2,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 3.259499999999997e-05
+                  },
+                  "noul": {
+                    "count": 2,
+                    "correct_at_0_5": 2,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.00022642000000000026
+                  },
+                  "score": {
+                    "count": 2,
+                    "normalized_mae": 0.13124999999999998
+                  }
+                }
+              },
+              "cases": 10,
+              "rejections": 11,
+              "contract_failures": 0
+            },
+            "int8": {
+              "metrics": {
+                "choice": {
+                  "count": 10,
+                  "correct": 10,
+                  "accuracy": 1.0,
+                  "multiclass_brier": 0.008175908
+                },
+                "noul": {
+                  "count": 10,
+                  "correct_at_0_5": 10,
+                  "accuracy_at_0_5": 1.0,
+                  "binary_brier": 0.0012391789999999995
+                },
+                "score": {
+                  "count": 10,
+                  "normalized_mae": 0.16923500000000002
+                }
+              },
+              "metrics_by_language": {
+                "en": {
+                  "choice": {
+                    "count": 8,
+                    "correct": 8,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 0.010211221250000001
+                  },
+                  "noul": {
+                    "count": 8,
+                    "correct_at_0_5": 8,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.0014877012499999991
+                  },
+                  "score": {
+                    "count": 8,
+                    "normalized_mae": 0.17745625
+                  }
+                },
+                "zh": {
+                  "choice": {
+                    "count": 2,
+                    "correct": 2,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 3.465499999999982e-05
+                  },
+                  "noul": {
+                    "count": 2,
+                    "correct_at_0_5": 2,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.00024509000000000087
+                  },
+                  "score": {
+                    "count": 2,
+                    "normalized_mae": 0.13635
+                  }
+                }
+              },
+              "cases": 10,
+              "rejections": 11,
+              "contract_failures": 0
+            }
+          },
+          "comparison_scope": {
+            "kind": "exact_local_labeled_suite",
+            "suite": {
+              "id": "decision-regression-v1",
+              "sha256": "f23c8d677e7f1fdb4af519970e3c78a60ff9e47cb6b039d765506c08d733301e",
+              "cases": 10,
+              "rejections": 11,
+              "counts": {
+                "choice": 10,
+                "noul": 10,
+                "score": 10
+              },
+              "languages": {
+                "en": {
+                  "choice": 8,
+                  "noul": 8,
+                  "score": 8
+                },
+                "zh": {
+                  "choice": 2,
+                  "noul": 2,
+                  "score": 2
+                }
+              }
+            },
+            "language": "any",
+            "models": [
+              "decima-base-clean-int8-onnx-cpu",
+              "decima-base-clean-fp32-onnx-cpu"
+            ],
+            "shortlist": [
+              "decima-base-clean-int8-onnx-cpu",
+              "decima-base-clean-fp32-onnx-cpu"
+            ],
+            "method": "Pareto comparison: choice/noul error and Brier, score normalized MAE; no weighted aggregate",
+            "evidence_scope": "descriptive results for this supplied suite and host only; not general quality, held-out validation or calibration"
+          },
+          "cpu_environment_invalidation": true
+        },
+        "benchmarks": [
+          {
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "binary_sha256": "23e7e481502e2f026b2775d396a40d41b9fc8797f9852399960d341b98880a7d",
+            "device": "cpu",
+            "workload_id": "short-v2",
+            "request_sha256": "70f99120ed59d2868c05e86919699dd2ae993baa428e7d2ad30a72c71959707e",
+            "endpoint": "/v1/systemone",
+            "boundary": "warm localhost HTTP; sequential; request serialization through response validation; excludes install/load/warmup",
+            "warmup_count": 2,
+            "samples": 30,
+            "requested_samples": 30,
+            "raw_samples_ms": [
+              113.37079999999999,
+              116.16980000000001,
+              94.2317,
+              116.0684,
+              92.2622,
+              76.6333,
+              79.5233,
+              86.8496,
+              75.9606,
+              96.5502,
+              81.1938,
+              94.48049999999999,
+              86.1447,
+              66.6703,
+              60.4183,
+              63.9496,
+              68.03099999999999,
+              57.4365,
+              71.5739,
+              54.8759,
+              64.2015,
+              65.5316,
+              70.783,
+              73.09949999999999,
+              64.055,
+              80.6704,
+              87.2189,
+              71.20559999999999,
+              87.8905,
+              60.0654
+            ],
+            "p50_ms": 76.6333,
+            "p95_ms": 116.0684,
+            "failures": [],
+            "identity_error": null,
+            "input_integrity": {
+              "status": "verified_no_truncation",
+              "source": "installed Decima tokenizer and shared strict request plan before HTTP requests",
+              "state_tokens": [
+                19,
+                20,
+                19
+              ],
+              "option_tokens": [
+                [
+                  12,
+                  11
+                ],
+                [
+                  9,
+                  9
+                ],
+                [
+                  8,
+                  8,
+                  8
+                ]
+              ]
+            },
+            "execution_identity_sha256": "4f2528145e1e5987a9cba8b16c35cc95d0440c5a34f8a555480529929fba7d21"
+          },
+          {
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "binary_sha256": "23e7e481502e2f026b2775d396a40d41b9fc8797f9852399960d341b98880a7d",
+            "device": "cpu",
+            "workload_id": "short-v2",
+            "request_sha256": "70f99120ed59d2868c05e86919699dd2ae993baa428e7d2ad30a72c71959707e",
+            "endpoint": "/v1/systemone",
+            "boundary": "warm localhost HTTP; sequential; request serialization through response validation; excludes install/load/warmup",
+            "warmup_count": 2,
+            "samples": 30,
+            "requested_samples": 30,
+            "raw_samples_ms": [
+              108.16159999999999,
+              121.63759999999999,
+              103.67800000000001,
+              80.4536,
+              70.9943,
+              85.9582,
+              90.757,
+              92.4009,
+              112.7518,
+              121.26520000000001,
+              129.6713,
+              120.7097,
+              87.07520000000001,
+              93.5793,
+              88.7512,
+              72.8047,
+              60.4696,
+              91.3005,
+              63.0607,
+              66.3669,
+              63.4889,
+              73.0596,
+              84.258,
+              83.00399999999999,
+              93.7222,
+              76.99159999999999,
+              80.0425,
+              77.11959999999999,
+              73.7567,
+              75.7664
+            ],
+            "p50_ms": 85.9582,
+            "p95_ms": 121.63759999999999,
+            "failures": [],
+            "identity_error": null,
+            "input_integrity": {
+              "status": "verified_no_truncation",
+              "source": "installed Decima tokenizer and shared strict request plan before HTTP requests",
+              "state_tokens": [
+                19,
+                20,
+                19
+              ],
+              "option_tokens": [
+                [
+                  12,
+                  11
+                ],
+                [
+                  9,
+                  9
+                ],
+                [
+                  8,
+                  8,
+                  8
+                ]
+              ]
+            },
+            "execution_identity_sha256": "1e4e5844a69b0fee6567eb00d9c05bdfdf3794b4bfafc7017fd40708fbc1dc96"
+          }
+        ],
+        "terminal": {
+          "actual_terminal": false,
+          "scope": "native CLI plus shared renderer snapshots; no final ConPTY claim"
+        },
+        "regression_routes": [],
+        "shared_removal_and_idempotence": true,
+        "forbidden_tool_attempts": 0,
+        "owned_service_stopped": true,
+        "rust_test_targets": [
+          {
+            "passed": 142,
+            "failed": 0,
+            "ignored": 2
+          },
+          {
+            "passed": 18,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 21,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 18,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 0,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 4,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 17,
+            "failed": 0,
+            "ignored": 0
+          }
+        ],
+        "harness_correction": null
+      },
+      "original_checkouts_preserved": true,
+      "source04_large_options_and_deadline_controls": [
+        {
+          "name": "int8-255-option-probe",
+          "model": "decima-base-clean-int8-onnx-cpu",
+          "status": 200,
+          "seconds": 4.905999999988126,
+          "error": null
+        },
+        {
+          "name": "fp32-255-option-probe",
+          "model": "decima-base-clean-fp32-onnx-cpu",
+          "status": 200,
+          "seconds": 4.89100000000326,
+          "error": null
+        }
+      ],
+      "edited_suite_is_unmeasured": true,
+      "catalog_counts": {
+        "all": 52,
+        "integrated": 15
+      }
+    },
+    "linux": {
+      "numeric_reference": {
+        "int8": {
+          "binary_sha256": "87361a028a282cb0cb6c2f2dd781a429d1561893d952f56fca4bfdfc0186f034",
+          "mode": "independent",
+          "versions": {
+            "onnxruntime": "1.30.0",
+            "numpy": "2.2.6",
+            "transformers": "5.9.0",
+            "tokenizers": "0.22.2"
+          },
+          "reference_threads": 1,
+          "product_threads": 4,
+          "provider": "CPUExecutionProvider",
+          "packets": 35,
+          "questions": 66,
+          "failures": 0,
+          "max_public_difference": 0,
+          "cases": [
+            {
+              "id": "refund-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "cancel-medium",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "bug-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "refund-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-medium",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "cancel-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "bug-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "refund-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-en",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-ja",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-4",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-7",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-10",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-10",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-20",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-64",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-255",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "unicode-json",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "empty-instruction",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "long-question",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "whitespace",
+              "questions": 2,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-0",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-1",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-3",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-4",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-5",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-0",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-1",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-2",
+              "questions": 1,
+              "max_public_difference": 0
+            }
+          ]
+        },
+        "fp32": {
+          "binary_sha256": "87361a028a282cb0cb6c2f2dd781a429d1561893d952f56fca4bfdfc0186f034",
+          "mode": "batched",
+          "versions": {
+            "onnxruntime": "1.30.0",
+            "numpy": "2.2.6",
+            "transformers": "5.9.0",
+            "tokenizers": "0.22.2"
+          },
+          "reference_threads": 1,
+          "product_threads": 4,
+          "provider": "CPUExecutionProvider",
+          "packets": 35,
+          "questions": 66,
+          "failures": 0,
+          "max_public_difference": 0,
+          "cases": [
+            {
+              "id": "refund-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "cancel-medium",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "bug-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "refund-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-medium",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "cancel-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "bug-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "refund-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-en",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-ja",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-4",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-7",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-10",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-10",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-20",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-64",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-255",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "unicode-json",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "empty-instruction",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "long-question",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "whitespace",
+              "questions": 2,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-0",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-1",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-3",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-4",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-5",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-0",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-1",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-2",
+              "questions": 1,
+              "max_public_difference": 0
+            }
+          ]
+        }
+      },
+      "numeric_build_source_manifest_sha256": "bdf1570f6f36202c5c8f67a9233c629be3dcf1998d4fdafe2dd0663a82232874",
+      "source05_full_package_acceptance": {
+        "host": {
+          "os": "linux",
+          "arch": "x86_64",
+          "os_version": "Ubuntu 24.04.3 LTS",
+          "chip": "Intel(R) N100",
+          "memory_gib": 15
+        },
+        "binary_sha256": "123401d60459a980363eb3848b88820337a576010d60d1b197f04d78ae15c035",
+        "package": {
+          "schema_version": 1,
+          "version": "0.1.0-preview.1",
+          "platform": "linux",
+          "architecture": "x86_64",
+          "source_commit": "b4b046a16f697b50e73861881bec38288a7c99bd",
+          "source_dirty": true,
+          "release_status": "unsigned local release candidate",
+          "archive": "decfit-0.1.0-preview.1-linux-x86_64.tar.gz",
+          "bundle": "decfit-0.1.0-preview.1-linux-x86_64",
+          "size": 5232613,
+          "sha256": "9bb75714b1bc988c9a27d2f983873c2f41d2968235a129d6edd647cc6b5af50a",
+          "binary_sha256": "123401d60459a980363eb3848b88820337a576010d60d1b197f04d78ae15c035",
+          "build_identity_sha256": "55363ca8a24ea7818465aa5c2eaad6bec582e09191836554c8788158de1a61b5",
+          "checksums_sha256": "5042cd50d153dafa6d4c80657d70f88a20d0eba5cc295d0ee9d5683c1b1eda68",
+          "source_snapshot_sha256": "6fec9d172b950e85ecd0e1484de871e62999cee9cde51d2cd13d6ec825e9f71d",
+          "source_identity_scope": "verified exported working-tree snapshot; source_commit identifies its base only"
+        },
+        "asset_preparation": "seeded fixed assets; CLI reverifies; no empty-download-cache claim",
+        "source_still_verified": true,
+        "steps": [
+          {
+            "name": "int8-up",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 5.445866262540221
+          },
+          {
+            "name": "int8-eval",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 111.99616512097418
+          },
+          {
+            "name": "int8-formal-bench",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 24.720283957198262
+          },
+          {
+            "name": "int8-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.3158648069947958
+          },
+          {
+            "name": "int8-offline-restart",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 5.741633675992489
+          },
+          {
+            "name": "int8-offline-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.3270320128649473
+          },
+          {
+            "name": "fp32-up",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 9.099835315719247
+          },
+          {
+            "name": "fp32-eval",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 129.32270695269108
+          },
+          {
+            "name": "fp32-formal-bench",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 28.962218139320612
+          },
+          {
+            "name": "fp32-stop",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.32331779412925243
+          },
+          {
+            "name": "fp32-offline-restart",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 8.927848624065518
+          },
+          {
+            "name": "fp32-offline-stop",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.46845243498682976
+          },
+          {
+            "name": "quality-current",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.11556660570204258
+          },
+          {
+            "name": "quality-changed-cpu-environment",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.03198082372546196
+          },
+          {
+            "name": "quality-restored-environment",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.1143229566514492
+          },
+          {
+            "name": "terminal-final-owned-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.32149458676576614
+          },
+          {
+            "name": "regression-minilm-l6-rerank-onnx-cpu-up",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.8676625862717628
+          },
+          {
+            "name": "regression-minilm-l6-rerank-onnx-cpu-bench",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.26531392708420753
+          },
+          {
+            "name": "regression-minilm-l6-rerank-onnx-cpu-stop",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.11587548442184925
+          },
+          {
+            "name": "regression-minilm-l6-rerank-onnx-cpu-offline",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.7720773871988058
+          },
+          {
+            "name": "regression-minilm-l6-rerank-onnx-cpu-offline-stop",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.11666519194841385
+          },
+          {
+            "name": "regression-specialist-uninstall",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.00820683129131794
+          },
+          {
+            "name": "closeout-fp32-up",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 7.302829639986157
+          },
+          {
+            "name": "closeout-remove-running-fp32",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.32477050460875034
+          },
+          {
+            "name": "closeout-int8-offline",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 4.809874767437577
+          },
+          {
+            "name": "closeout-remove-last-decima",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.2170330546796322
+          },
+          {
+            "name": "closeout-repeat-decima-base-clean-int8-onnx-cpu",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.003669874742627144
+          },
+          {
+            "name": "closeout-repeat-decima-base-clean-fp32-onnx-cpu",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.0036380160599946976
+          }
+        ],
+        "task_suite": {
+          "id": "decision-regression-v2-frozen",
+          "sha256": "b83c8799dde522657ed53890f970e939a42ebfb265021475db99e72414993d17",
+          "summaries": {
+            "fp32": {
+              "metrics": {
+                "choice": {
+                  "count": 60,
+                  "correct": 59,
+                  "accuracy": 0.9833333333333333,
+                  "multiclass_brier": 0.04763295050000001
+                },
+                "noul": {
+                  "count": 60,
+                  "correct_at_0_5": 58,
+                  "accuracy_at_0_5": 0.9666666666666667,
+                  "binary_brier": 0.021598263333333333
+                },
+                "score": {
+                  "count": 60,
+                  "normalized_mae": 0.17295500000000005
+                }
+              },
+              "metrics_by_language": {
+                "en": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 20,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 0.031761350499999993
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 19,
+                    "accuracy_at_0_5": 0.95,
+                    "binary_brier": 0.04071286700000001
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.1317525
+                  }
+                },
+                "zh": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 19,
+                    "accuracy": 0.95,
+                    "multiclass_brier": 0.0496339015
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 20,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.0015433994999999997
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.1813125
+                  }
+                },
+                "ja": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 20,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 0.061503599500000006
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 19,
+                    "accuracy_at_0_5": 0.95,
+                    "binary_brier": 0.022538523499999998
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.20579999999999993
+                  }
+                }
+              },
+              "cases": 60,
+              "rejections": 12,
+              "contract_failures": 0
+            },
+            "int8": {
+              "metrics": {
+                "choice": {
+                  "count": 60,
+                  "correct": 58,
+                  "accuracy": 0.9666666666666667,
+                  "multiclass_brier": 0.04944671700000001
+                },
+                "noul": {
+                  "count": 60,
+                  "correct_at_0_5": 58,
+                  "accuracy_at_0_5": 0.9666666666666667,
+                  "binary_brier": 0.021710202999999997
+                },
+                "score": {
+                  "count": 60,
+                  "normalized_mae": 0.17213249999999997
+                }
+              },
+              "metrics_by_language": {
+                "en": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 20,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 0.030825133499999997
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 19,
+                    "accuracy_at_0_5": 0.95,
+                    "binary_brier": 0.04094024
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.1303125
+                  }
+                },
+                "zh": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 19,
+                    "accuracy": 0.95,
+                    "multiclass_brier": 0.05333874850000001
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 20,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.0015022609999999995
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.18128999999999998
+                  }
+                },
+                "ja": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 19,
+                    "accuracy": 0.95,
+                    "multiclass_brier": 0.064176269
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 19,
+                    "accuracy_at_0_5": 0.95,
+                    "binary_brier": 0.022688108000000002
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.204795
+                  }
+                }
+              },
+              "cases": 60,
+              "rejections": 12,
+              "contract_failures": 0
+            }
+          },
+          "comparison_scope": {
+            "kind": "exact_local_labeled_suite",
+            "suite": {
+              "id": "decision-regression-v2-frozen",
+              "sha256": "b83c8799dde522657ed53890f970e939a42ebfb265021475db99e72414993d17",
+              "cases": 60,
+              "rejections": 12,
+              "counts": {
+                "choice": 60,
+                "noul": 60,
+                "score": 60
+              },
+              "languages": {
+                "en": {
+                  "choice": 20,
+                  "noul": 20,
+                  "score": 20
+                },
+                "zh": {
+                  "choice": 20,
+                  "noul": 20,
+                  "score": 20
+                },
+                "ja": {
+                  "choice": 20,
+                  "noul": 20,
+                  "score": 20
+                }
+              }
+            },
+            "language": "any",
+            "models": [
+              "decima-base-clean-int8-onnx-cpu",
+              "decima-base-clean-fp32-onnx-cpu"
+            ],
+            "shortlist": [
+              "decima-base-clean-int8-onnx-cpu",
+              "decima-base-clean-fp32-onnx-cpu"
+            ],
+            "method": "Pareto comparison: choice/noul error and Brier, score normalized MAE; no weighted aggregate",
+            "evidence_scope": "descriptive results for this supplied suite and host only; not general quality, held-out validation or calibration"
+          },
+          "cpu_environment_invalidation": true
+        },
+        "benchmarks": [
+          {
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "binary_sha256": "123401d60459a980363eb3848b88820337a576010d60d1b197f04d78ae15c035",
+            "device": "cpu",
+            "workload_id": "short-v2",
+            "request_sha256": "70f99120ed59d2868c05e86919699dd2ae993baa428e7d2ad30a72c71959707e",
+            "endpoint": "/v1/systemone",
+            "boundary": "warm localhost HTTP; sequential; request serialization through response validation; excludes install/load/warmup",
+            "warmup_count": 2,
+            "samples": 30,
+            "requested_samples": 30,
+            "raw_samples_ms": [
+              887.072494,
+              683.9936309999999,
+              820.31442,
+              819.452343,
+              932.121683,
+              696.960805,
+              689.182589,
+              772.516272,
+              684.556334,
+              719.9356740000001,
+              780.9961880000001,
+              854.4462609999999,
+              823.8361239999999,
+              1047.472842,
+              808.98864,
+              745.054336,
+              726.734836,
+              634.708851,
+              859.2600809999999,
+              759.33501,
+              771.931063,
+              759.871365,
+              668.754041,
+              706.733171,
+              1032.406675,
+              743.59167,
+              881.517682,
+              733.426787,
+              788.527157,
+              720.4995739999999
+            ],
+            "p50_ms": 771.931063,
+            "p95_ms": 1032.406675,
+            "failures": [],
+            "identity_error": null,
+            "input_integrity": {
+              "status": "verified_no_truncation",
+              "source": "installed Decima tokenizer and shared strict request plan before HTTP requests",
+              "state_tokens": [
+                19,
+                20,
+                19
+              ],
+              "option_tokens": [
+                [
+                  12,
+                  11
+                ],
+                [
+                  9,
+                  9
+                ],
+                [
+                  8,
+                  8,
+                  8
+                ]
+              ]
+            },
+            "execution_identity_sha256": "63032cec7fc53e63f61463db8a9c7b364f64e50daa1b8c12171b57c89b227997"
+          },
+          {
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "binary_sha256": "123401d60459a980363eb3848b88820337a576010d60d1b197f04d78ae15c035",
+            "device": "cpu",
+            "workload_id": "short-v2",
+            "request_sha256": "70f99120ed59d2868c05e86919699dd2ae993baa428e7d2ad30a72c71959707e",
+            "endpoint": "/v1/systemone",
+            "boundary": "warm localhost HTTP; sequential; request serialization through response validation; excludes install/load/warmup",
+            "warmup_count": 2,
+            "samples": 30,
+            "requested_samples": 30,
+            "raw_samples_ms": [
+              549.2235989999999,
+              758.392081,
+              572.976857,
+              586.5897679999999,
+              552.853127,
+              653.9585030000001,
+              663.342239,
+              478.88149400000003,
+              586.272422,
+              564.506917,
+              559.3587709999999,
+              844.77881,
+              642.999899,
+              686.193441,
+              766.3697050000001,
+              728.653776,
+              872.322671,
+              865.459429,
+              840.7840130000001,
+              837.4655349999999,
+              833.6805830000001,
+              805.798492,
+              825.116164,
+              641.745597,
+              596.3702589999999,
+              570.698678,
+              608.203274,
+              858.7069710000001,
+              551.290034,
+              721.899273
+            ],
+            "p50_ms": 663.342239,
+            "p95_ms": 865.459429,
+            "failures": [],
+            "identity_error": null,
+            "input_integrity": {
+              "status": "verified_no_truncation",
+              "source": "installed Decima tokenizer and shared strict request plan before HTTP requests",
+              "state_tokens": [
+                19,
+                20,
+                19
+              ],
+              "option_tokens": [
+                [
+                  12,
+                  11
+                ],
+                [
+                  9,
+                  9
+                ],
+                [
+                  8,
+                  8,
+                  8
+                ]
+              ]
+            },
+            "execution_identity_sha256": "4b37b6982104e52e21109e8097d470f924069d3ee6434c434bcb2776474aa948"
+          }
+        ],
+        "terminal": {
+          "size": "80x24",
+          "actual_terminal": true,
+          "suite_profile": "quality",
+          "enter_deployment_real_CPU_API": true,
+          "q_retains_service": true,
+          "exit_code": 0
+        },
+        "regression_routes": [
+          "minilm-l6-rerank-onnx-cpu"
+        ],
+        "shared_removal_and_idempotence": true,
+        "forbidden_tool_attempts": 0,
+        "owned_service_stopped": true,
+        "rust_test_targets": [
+          {
+            "passed": 125,
+            "failed": 0,
+            "ignored": 2
+          },
+          {
+            "passed": 13,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 16,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 13,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 0,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 0,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 12,
+            "failed": 0,
+            "ignored": 0
+          }
+        ],
+        "harness_correction": "The first terminal controller pressed q after health200 but before deployment finished; product correctly cancelled and stopped. Wait for the real RUNNING screen before q. Preserve that control; source unchanged. Linux Laya remains blocked by its existing numeric gate and is excluded from regression."
+      },
+      "source06_text_followup": {
+        "host": {
+          "os": "linux",
+          "arch": "x86_64",
+          "os_version": "Ubuntu 24.04.3 LTS",
+          "chip": "Intel(R) N100",
+          "memory_gib": 15
+        },
+        "binary_sha256": "8e799142a25c9e19f5593d051007bde2b05b96f5c2d048f5e1a5fb8c119c8266",
+        "package": {
+          "schema_version": 1,
+          "version": "0.1.0-preview.1",
+          "platform": "linux",
+          "architecture": "x86_64",
+          "source_commit": "b4b046a16f697b50e73861881bec38288a7c99bd",
+          "source_dirty": true,
+          "release_status": "unsigned local release candidate",
+          "archive": "decfit-0.1.0-preview.1-linux-x86_64.tar.gz",
+          "bundle": "decfit-0.1.0-preview.1-linux-x86_64",
+          "size": 5232619,
+          "sha256": "3490d7c096f0422170dd3765709b99b66293dc635141eca69ae33c2064b0664d",
+          "binary_sha256": "8e799142a25c9e19f5593d051007bde2b05b96f5c2d048f5e1a5fb8c119c8266",
+          "build_identity_sha256": "0dcf82fe972e5c6c221e0a04db821a4c832e936b8235330965332cee7fea7fe4",
+          "checksums_sha256": "39a445f485850499a7dd2db61117ed5743d64895526b3e0bd5a693cecfeda630",
+          "source_snapshot_sha256": "47d01368be3d4bb6eb24cb56d7fa751e61da80e68d9f0afc3cf5e147fdc6c3ca",
+          "source_identity_scope": "verified exported working-tree snapshot; source_commit identifies its base only"
+        },
+        "asset_preparation": "seeded fixed assets; CLI reverifies; no empty-download-cache claim",
+        "source_still_verified": true,
+        "steps": [
+          {
+            "name": "int8-up",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 5.23328335955739
+          },
+          {
+            "name": "int8-eval",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 9.91176750138402
+          },
+          {
+            "name": "int8-formal-bench",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 21.40790214575827
+          },
+          {
+            "name": "int8-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.21487060748040676
+          },
+          {
+            "name": "int8-offline-restart",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 6.036806363612413
+          },
+          {
+            "name": "int8-offline-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.22127298638224602
+          },
+          {
+            "name": "fp32-up",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 9.408300945535302
+          },
+          {
+            "name": "fp32-eval",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 14.768132347613573
+          },
+          {
+            "name": "fp32-formal-bench",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 28.94869053736329
+          },
+          {
+            "name": "fp32-stop",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.4159097280353308
+          },
+          {
+            "name": "fp32-offline-restart",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 8.74813868291676
+          },
+          {
+            "name": "fp32-offline-stop",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.3188638612627983
+          },
+          {
+            "name": "quality-current",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.11534143052995205
+          },
+          {
+            "name": "quality-changed-cpu-environment",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.032108403742313385
+          },
+          {
+            "name": "quality-restored-environment",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.11426111496984959
+          },
+          {
+            "name": "terminal-owned-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.21828496269881725
+          },
+          {
+            "name": "regression-specialist-uninstall",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.003924120217561722
+          },
+          {
+            "name": "closeout-fp32-up",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 8.56286278925836
+          },
+          {
+            "name": "closeout-remove-running-fp32",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.31917924620211124
+          },
+          {
+            "name": "closeout-int8-offline",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 6.085064619779587
+          },
+          {
+            "name": "closeout-remove-last-decima",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.265596317127347
+          },
+          {
+            "name": "closeout-repeat-decima-base-clean-int8-onnx-cpu",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.0083524901419878
+          },
+          {
+            "name": "closeout-repeat-decima-base-clean-fp32-onnx-cpu",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.0082002654671669
+          }
+        ],
+        "task_suite": {
+          "id": "decision-regression-v1",
+          "sha256": "f23c8d677e7f1fdb4af519970e3c78a60ff9e47cb6b039d765506c08d733301e",
+          "summaries": {
+            "fp32": {
+              "metrics": {
+                "choice": {
+                  "count": 10,
+                  "correct": 10,
+                  "accuracy": 1.0,
+                  "multiclass_brier": 0.008077099999999999
+                },
+                "noul": {
+                  "count": 10,
+                  "correct_at_0_5": 10,
+                  "accuracy_at_0_5": 1.0,
+                  "binary_brier": 0.0012158440000000013
+                },
+                "score": {
+                  "count": 10,
+                  "normalized_mae": 0.169255
+                }
+              },
+              "metrics_by_language": {
+                "en": {
+                  "choice": {
+                    "count": 8,
+                    "correct": 8,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 0.010088226249999997
+                  },
+                  "noul": {
+                    "count": 8,
+                    "correct_at_0_5": 8,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.0014632000000000015
+                  },
+                  "score": {
+                    "count": 8,
+                    "normalized_mae": 0.17875624999999998
+                  }
+                },
+                "zh": {
+                  "choice": {
+                    "count": 2,
+                    "correct": 2,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 3.259499999999997e-05
+                  },
+                  "noul": {
+                    "count": 2,
+                    "correct_at_0_5": 2,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.00022642000000000026
+                  },
+                  "score": {
+                    "count": 2,
+                    "normalized_mae": 0.13124999999999998
+                  }
+                }
+              },
+              "cases": 10,
+              "rejections": 11,
+              "contract_failures": 0
+            },
+            "int8": {
+              "metrics": {
+                "choice": {
+                  "count": 10,
+                  "correct": 10,
+                  "accuracy": 1.0,
+                  "multiclass_brier": 0.008175908
+                },
+                "noul": {
+                  "count": 10,
+                  "correct_at_0_5": 10,
+                  "accuracy_at_0_5": 1.0,
+                  "binary_brier": 0.0012391789999999995
+                },
+                "score": {
+                  "count": 10,
+                  "normalized_mae": 0.16923500000000002
+                }
+              },
+              "metrics_by_language": {
+                "en": {
+                  "choice": {
+                    "count": 8,
+                    "correct": 8,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 0.010211221250000001
+                  },
+                  "noul": {
+                    "count": 8,
+                    "correct_at_0_5": 8,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.0014877012499999991
+                  },
+                  "score": {
+                    "count": 8,
+                    "normalized_mae": 0.17745625
+                  }
+                },
+                "zh": {
+                  "choice": {
+                    "count": 2,
+                    "correct": 2,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 3.465499999999982e-05
+                  },
+                  "noul": {
+                    "count": 2,
+                    "correct_at_0_5": 2,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.00024509000000000087
+                  },
+                  "score": {
+                    "count": 2,
+                    "normalized_mae": 0.13635
+                  }
+                }
+              },
+              "cases": 10,
+              "rejections": 11,
+              "contract_failures": 0
+            }
+          },
+          "comparison_scope": {
+            "kind": "exact_local_labeled_suite",
+            "suite": {
+              "id": "decision-regression-v1",
+              "sha256": "f23c8d677e7f1fdb4af519970e3c78a60ff9e47cb6b039d765506c08d733301e",
+              "cases": 10,
+              "rejections": 11,
+              "counts": {
+                "choice": 10,
+                "noul": 10,
+                "score": 10
+              },
+              "languages": {
+                "en": {
+                  "choice": 8,
+                  "noul": 8,
+                  "score": 8
+                },
+                "zh": {
+                  "choice": 2,
+                  "noul": 2,
+                  "score": 2
+                }
+              }
+            },
+            "language": "any",
+            "models": [
+              "decima-base-clean-int8-onnx-cpu",
+              "decima-base-clean-fp32-onnx-cpu"
+            ],
+            "shortlist": [
+              "decima-base-clean-int8-onnx-cpu",
+              "decima-base-clean-fp32-onnx-cpu"
+            ],
+            "method": "Pareto comparison: choice/noul error and Brier, score normalized MAE; no weighted aggregate",
+            "evidence_scope": "descriptive results for this supplied suite and host only; not general quality, held-out validation or calibration"
+          },
+          "cpu_environment_invalidation": true
+        },
+        "benchmarks": [
+          {
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "binary_sha256": "8e799142a25c9e19f5593d051007bde2b05b96f5c2d048f5e1a5fb8c119c8266",
+            "device": "cpu",
+            "workload_id": "short-v2",
+            "request_sha256": "70f99120ed59d2868c05e86919699dd2ae993baa428e7d2ad30a72c71959707e",
+            "endpoint": "/v1/systemone",
+            "boundary": "warm localhost HTTP; sequential; request serialization through response validation; excludes install/load/warmup",
+            "warmup_count": 2,
+            "samples": 30,
+            "requested_samples": 30,
+            "raw_samples_ms": [
+              721.604923,
+              657.1987230000001,
+              731.0688170000001,
+              862.4783550000001,
+              816.623604,
+              613.461859,
+              1004.3921760000001,
+              902.9958340000001,
+              824.0371349999999,
+              803.773074,
+              771.776045,
+              840.370395,
+              781.49024,
+              891.951363,
+              601.104141,
+              812.540059,
+              784.385707,
+              739.7610169999999,
+              1002.424712,
+              950.605035,
+              850.575965,
+              918.859869,
+              752.493894,
+              878.616929,
+              810.336883,
+              832.9533660000001,
+              691.512612,
+              797.131247,
+              898.5040730000001,
+              811.317711
+            ],
+            "p50_ms": 812.540059,
+            "p95_ms": 1002.424712,
+            "failures": [],
+            "identity_error": null,
+            "input_integrity": {
+              "status": "verified_no_truncation",
+              "source": "installed Decima tokenizer and shared strict request plan before HTTP requests",
+              "state_tokens": [
+                19,
+                20,
+                19
+              ],
+              "option_tokens": [
+                [
+                  12,
+                  11
+                ],
+                [
+                  9,
+                  9
+                ],
+                [
+                  8,
+                  8,
+                  8
+                ]
+              ]
+            },
+            "execution_identity_sha256": "dd62072f52c4cbecd34c0f5f991b90c2cab604f129a517e6e3eabbfd21f82851"
+          },
+          {
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "binary_sha256": "8e799142a25c9e19f5593d051007bde2b05b96f5c2d048f5e1a5fb8c119c8266",
+            "device": "cpu",
+            "workload_id": "short-v2",
+            "request_sha256": "70f99120ed59d2868c05e86919699dd2ae993baa428e7d2ad30a72c71959707e",
+            "endpoint": "/v1/systemone",
+            "boundary": "warm localhost HTTP; sequential; request serialization through response validation; excludes install/load/warmup",
+            "warmup_count": 2,
+            "samples": 30,
+            "requested_samples": 30,
+            "raw_samples_ms": [
+              841.49058,
+              820.951421,
+              537.502658,
+              602.340729,
+              610.695952,
+              530.468671,
+              452.642004,
+              562.059428,
+              543.287501,
+              537.477349,
+              499.272111,
+              668.617879,
+              465.713371,
+              532.649678,
+              463.548784,
+              484.056989,
+              734.939435,
+              482.737819,
+              591.930876,
+              752.34618,
+              614.26296,
+              492.158757,
+              700.193977,
+              579.572406,
+              473.591121,
+              636.7800689999999,
+              546.342569,
+              486.488359,
+              667.427089,
+              807.0057069999999
+            ],
+            "p50_ms": 562.059428,
+            "p95_ms": 820.951421,
+            "failures": [],
+            "identity_error": null,
+            "input_integrity": {
+              "status": "verified_no_truncation",
+              "source": "installed Decima tokenizer and shared strict request plan before HTTP requests",
+              "state_tokens": [
+                19,
+                20,
+                19
+              ],
+              "option_tokens": [
+                [
+                  12,
+                  11
+                ],
+                [
+                  9,
+                  9
+                ],
+                [
+                  8,
+                  8,
+                  8
+                ]
+              ]
+            },
+            "execution_identity_sha256": "fde500fa54be407bd781ebd3a02b8a4bddd464d77ff01deafd86327a2f075fa8"
+          }
+        ],
+        "terminal": {
+          "size": "80x24",
+          "actual_terminal": true,
+          "suite_profile": "quality",
+          "enter_deployment_real_CPU_API": true,
+          "q_retains_service": true,
+          "exit_code": 0
+        },
+        "regression_routes": [],
+        "shared_removal_and_idempotence": true,
+        "forbidden_tool_attempts": 0,
+        "owned_service_stopped": true,
+        "rust_test_targets": [
+          {
+            "passed": 125,
+            "failed": 0,
+            "ignored": 2
+          },
+          {
+            "passed": 13,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 16,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 13,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 0,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 0,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 12,
+            "failed": 0,
+            "ignored": 0
+          }
+        ],
+        "harness_correction": null
+      },
+      "original_checkouts_preserved": true,
+      "source04_large_options_and_deadline_controls": [
+        {
+          "name": "int8-255-option-probe",
+          "model": "decima-base-clean-int8-onnx-cpu",
+          "status": 200,
+          "seconds": 15.597847079858184,
+          "error": null
+        },
+        {
+          "name": "fp32-255-option-probe",
+          "model": "decima-base-clean-fp32-onnx-cpu",
+          "status": 200,
+          "seconds": 25.130794543772936,
+          "error": null
+        },
+        {
+          "name": "actual-inference-deadline-recovers",
+          "status": 503,
+          "seconds": 30.05901831202209,
+          "health_after": "ok",
+          "smaller_CNS_after": true
+        }
+      ],
+      "edited_suite_is_unmeasured": true,
+      "catalog_counts": {
+        "all": 40,
+        "integrated": 7
+      }
+    },
+    "macos": {
+      "numeric_reference": {
+        "int8": {
+          "binary_sha256": "a0af18f260619d12bfa9a6ede9edd924487f78c1fa716f28a5e90c5c0a4a6a5d",
+          "mode": "independent",
+          "versions": {
+            "onnxruntime": "1.30.0",
+            "numpy": "2.2.6",
+            "transformers": "5.9.0",
+            "tokenizers": "0.22.2"
+          },
+          "reference_threads": 1,
+          "product_threads": 4,
+          "provider": "CPUExecutionProvider",
+          "packets": 35,
+          "questions": 66,
+          "failures": 0,
+          "max_public_difference": 0,
+          "cases": [
+            {
+              "id": "refund-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "cancel-medium",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "bug-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "refund-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-medium",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "cancel-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "bug-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "refund-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-en",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-ja",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-4",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-7",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-10",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-10",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-20",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-64",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-255",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "unicode-json",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "empty-instruction",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "long-question",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "whitespace",
+              "questions": 2,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-0",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-1",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-3",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-4",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-5",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-0",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-1",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-2",
+              "questions": 1,
+              "max_public_difference": 0
+            }
+          ]
+        },
+        "fp32": {
+          "binary_sha256": "a0af18f260619d12bfa9a6ede9edd924487f78c1fa716f28a5e90c5c0a4a6a5d",
+          "mode": "batched",
+          "versions": {
+            "onnxruntime": "1.30.0",
+            "numpy": "2.2.6",
+            "transformers": "5.9.0",
+            "tokenizers": "0.22.2"
+          },
+          "reference_threads": 1,
+          "product_threads": 4,
+          "provider": "CPUExecutionProvider",
+          "packets": 35,
+          "questions": 66,
+          "failures": 0,
+          "max_public_difference": 0,
+          "cases": [
+            {
+              "id": "refund-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "cancel-medium",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "bug-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "refund-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-medium",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "cancel-high",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "bug-low",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "refund-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "shipping-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-en",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-zh",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "language-ja",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-4",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-7",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "score-10",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-10",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-20",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-64",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "options-255",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "unicode-json",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "empty-instruction",
+              "questions": 3,
+              "max_public_difference": 0
+            },
+            {
+              "id": "long-question",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "whitespace",
+              "questions": 2,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-0",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-1",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-2",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-3",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-4",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "permutation-5",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-0",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-1",
+              "questions": 1,
+              "max_public_difference": 0
+            },
+            {
+              "id": "same-length-2",
+              "questions": 1,
+              "max_public_difference": 0
+            }
+          ]
+        }
+      },
+      "source05_full_package_acceptance": {
+        "host": {
+          "os": "macos",
+          "arch": "aarch64",
+          "os_version": "27.0",
+          "chip": "Apple M4 Pro",
+          "memory_gib": 48
+        },
+        "binary_sha256": "0a4b6c3040c9d98138a2c3d33e57d10c656fe6be24928862786e583000e8281e",
+        "package": {
+          "schema_version": 1,
+          "version": "0.1.0-preview.1",
+          "platform": "macos",
+          "architecture": "aarch64",
+          "source_commit": "b4b046a16f697b50e73861881bec38288a7c99bd",
+          "source_dirty": true,
+          "release_status": "unsigned local release candidate",
+          "archive": "decfit-0.1.0-preview.1-macos-arm64.tar.gz",
+          "bundle": "decfit-0.1.0-preview.1-macos-arm64",
+          "size": 21314099,
+          "sha256": "03bb09f67499ec9d8e2e8beee9311b745f8f67c6bd9e1ce75990e7eb5dbdba96",
+          "binary_sha256": "0a4b6c3040c9d98138a2c3d33e57d10c656fe6be24928862786e583000e8281e",
+          "build_identity_sha256": "1ed96ca89b9ef36b843025a6cda75be480d15e2d5e5818708aa17fad06fe3557",
+          "checksums_sha256": "283018218ab47e63ccf9cf3c9f93048cd63233de5dfae07a5f70524323dd4409",
+          "wheel_sha256": "f993a7012f29831f144c8de4bc73c02f6c9da7d59dd44160f8a96915f683fa72",
+          "source_snapshot_sha256": "6fec9d172b950e85ecd0e1484de871e62999cee9cde51d2cd13d6ec825e9f71d",
+          "source_identity_scope": "verified exported working-tree snapshot; source_commit identifies its base only"
+        },
+        "asset_preparation": "seeded fixed assets; CLI reverifies; no empty-download-cache claim",
+        "source_still_verified": true,
+        "steps": [
+          {
+            "name": "int8-up",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 4.559371749870479
+          },
+          {
+            "name": "int8-eval",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 6.366655291058123
+          },
+          {
+            "name": "int8-formal-bench",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 2.211869167163968
+          },
+          {
+            "name": "int8-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.14582320814952254
+          },
+          {
+            "name": "int8-offline-restart",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 3.016209458000958
+          },
+          {
+            "name": "int8-offline-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.15046270797029138
+          },
+          {
+            "name": "fp32-up",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 6.818475750274956
+          },
+          {
+            "name": "fp32-eval",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 7.18709108280018
+          },
+          {
+            "name": "fp32-formal-bench",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 3.769278082996607
+          },
+          {
+            "name": "fp32-stop",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.14527391688898206
+          },
+          {
+            "name": "fp32-offline-restart",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 6.808591708075255
+          },
+          {
+            "name": "fp32-offline-stop",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.14860195899382234
+          },
+          {
+            "name": "quality-current",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.271144166123122
+          },
+          {
+            "name": "quality-changed-cpu-environment",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.13983174972236156
+          },
+          {
+            "name": "quality-restored-environment",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.2540645832195878
+          },
+          {
+            "name": "terminal-owned-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.1323100831359625
+          },
+          {
+            "name": "regression-laya-multilingual-up",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 60.084594334010035
+          },
+          {
+            "name": "regression-laya-multilingual-eval",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 1.963186708278954
+          },
+          {
+            "name": "regression-laya-multilingual-bench",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 1.5942122503183782
+          },
+          {
+            "name": "regression-laya-multilingual-stop",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 0.1328870002180338
+          },
+          {
+            "name": "regression-laya-multilingual-offline",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 8.074143708217889
+          },
+          {
+            "name": "regression-laya-multilingual-offline-stop",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 0.1314874580129981
+          },
+          {
+            "name": "regression-decider-0.8b-gguf-q8-cpu-up",
+            "model": "decider-0.8b-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 105.45528312539682
+          },
+          {
+            "name": "finally-owned-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.13040745817124844
+          },
+          {
+            "name": "regression-laya-multilingual-up",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 8.095091041177511
+          },
+          {
+            "name": "regression-laya-multilingual-eval",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 2.0146673750132322
+          },
+          {
+            "name": "regression-laya-multilingual-bench",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 1.642842875327915
+          },
+          {
+            "name": "regression-laya-multilingual-stop",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 0.1326174158602953
+          },
+          {
+            "name": "regression-laya-multilingual-offline",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 8.077766499947757
+          },
+          {
+            "name": "regression-laya-multilingual-offline-stop",
+            "model": "laya-multilingual",
+            "exit_code": 0,
+            "seconds": 0.13299029180780053
+          },
+          {
+            "name": "regression-decider-0.8b-gguf-q8-cpu-up",
+            "model": "decider-0.8b-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 6.185377917252481
+          },
+          {
+            "name": "regression-decider-0.8b-gguf-q8-cpu-eval",
+            "model": "decider-0.8b-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 6.065595583990216
+          },
+          {
+            "name": "regression-decider-0.8b-gguf-q8-cpu-bench",
+            "model": "decider-0.8b-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 3.041230292059481
+          },
+          {
+            "name": "regression-decider-0.8b-gguf-q8-cpu-stop",
+            "model": "decider-0.8b-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 0.12881887517869473
+          },
+          {
+            "name": "regression-decider-0.8b-gguf-q8-cpu-offline",
+            "model": "decider-0.8b-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 6.824587875045836
+          },
+          {
+            "name": "regression-decider-0.8b-gguf-q8-cpu-offline-stop",
+            "model": "decider-0.8b-gguf-q8-cpu",
+            "exit_code": 0,
+            "seconds": 0.1283082920126617
+          },
+          {
+            "name": "regression-minilm-l6-rerank-onnx-cpu-up",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 13.905750625301152
+          },
+          {
+            "name": "regression-minilm-l6-rerank-onnx-cpu-bench",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.35328974993899465
+          },
+          {
+            "name": "regression-minilm-l6-rerank-onnx-cpu-stop",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.1313626249320805
+          },
+          {
+            "name": "regression-minilm-l6-rerank-onnx-cpu-offline",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 1.0409902082756162
+          },
+          {
+            "name": "regression-minilm-l6-rerank-onnx-cpu-offline-stop",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.13101695803925395
+          },
+          {
+            "name": "regression-specialist-uninstall",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.020712542347609997
+          },
+          {
+            "name": "closeout-fp32-up",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 6.75913141714409
+          },
+          {
+            "name": "closeout-remove-running-fp32",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.13307716697454453
+          },
+          {
+            "name": "closeout-int8-offline",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 2.9451087079942226
+          },
+          {
+            "name": "closeout-remove-last-decima",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.12908554216846824
+          },
+          {
+            "name": "closeout-repeat-decima-base-clean-int8-onnx-cpu",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.02084550028666854
+          },
+          {
+            "name": "closeout-repeat-decima-base-clean-fp32-onnx-cpu",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.020451082848012447
+          }
+        ],
+        "task_suite": {
+          "id": "decision-regression-v2-frozen",
+          "sha256": "b83c8799dde522657ed53890f970e939a42ebfb265021475db99e72414993d17",
+          "summaries": {
+            "fp32": {
+              "metrics": {
+                "choice": {
+                  "count": 60,
+                  "correct": 59,
+                  "accuracy": 0.9833333333333333,
+                  "multiclass_brier": 0.04763295050000001
+                },
+                "noul": {
+                  "count": 60,
+                  "correct_at_0_5": 58,
+                  "accuracy_at_0_5": 0.9666666666666667,
+                  "binary_brier": 0.021598263333333333
+                },
+                "score": {
+                  "count": 60,
+                  "normalized_mae": 0.17295500000000005
+                }
+              },
+              "metrics_by_language": {
+                "en": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 20,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 0.031761350499999993
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 19,
+                    "accuracy_at_0_5": 0.95,
+                    "binary_brier": 0.04071286700000001
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.1317525
+                  }
+                },
+                "zh": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 19,
+                    "accuracy": 0.95,
+                    "multiclass_brier": 0.0496339015
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 20,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.0015433994999999997
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.1813125
+                  }
+                },
+                "ja": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 20,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 0.061503599500000006
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 19,
+                    "accuracy_at_0_5": 0.95,
+                    "binary_brier": 0.022538523499999998
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.20579999999999993
+                  }
+                }
+              },
+              "cases": 60,
+              "rejections": 12,
+              "contract_failures": 0
+            },
+            "int8": {
+              "metrics": {
+                "choice": {
+                  "count": 60,
+                  "correct": 58,
+                  "accuracy": 0.9666666666666667,
+                  "multiclass_brier": 0.050299652
+                },
+                "noul": {
+                  "count": 60,
+                  "correct_at_0_5": 58,
+                  "accuracy_at_0_5": 0.9666666666666667,
+                  "binary_brier": 0.020877175333333328
+                },
+                "score": {
+                  "count": 60,
+                  "normalized_mae": 0.1727766666666667
+                }
+              },
+              "metrics_by_language": {
+                "en": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 20,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 0.030398338999999996
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 19,
+                    "accuracy_at_0_5": 0.95,
+                    "binary_brier": 0.04068045549999999
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.13091499999999998
+                  }
+                },
+                "zh": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 19,
+                    "accuracy": 0.95,
+                    "multiclass_brier": 0.05290906500000001
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 20,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.0015099200000000005
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.1825375
+                  }
+                },
+                "ja": {
+                  "choice": {
+                    "count": 20,
+                    "correct": 19,
+                    "accuracy": 0.95,
+                    "multiclass_brier": 0.067591552
+                  },
+                  "noul": {
+                    "count": 20,
+                    "correct_at_0_5": 19,
+                    "accuracy_at_0_5": 0.95,
+                    "binary_brier": 0.0204411505
+                  },
+                  "score": {
+                    "count": 20,
+                    "normalized_mae": 0.20487749999999996
+                  }
+                }
+              },
+              "cases": 60,
+              "rejections": 12,
+              "contract_failures": 0
+            }
+          },
+          "comparison_scope": {
+            "kind": "exact_local_labeled_suite",
+            "suite": {
+              "id": "decision-regression-v2-frozen",
+              "sha256": "b83c8799dde522657ed53890f970e939a42ebfb265021475db99e72414993d17",
+              "cases": 60,
+              "rejections": 12,
+              "counts": {
+                "choice": 60,
+                "noul": 60,
+                "score": 60
+              },
+              "languages": {
+                "en": {
+                  "choice": 20,
+                  "noul": 20,
+                  "score": 20
+                },
+                "zh": {
+                  "choice": 20,
+                  "noul": 20,
+                  "score": 20
+                },
+                "ja": {
+                  "choice": 20,
+                  "noul": 20,
+                  "score": 20
+                }
+              }
+            },
+            "language": "any",
+            "models": [
+              "decima-base-clean-int8-onnx-cpu",
+              "decima-base-clean-fp32-onnx-cpu"
+            ],
+            "shortlist": [
+              "decima-base-clean-int8-onnx-cpu",
+              "decima-base-clean-fp32-onnx-cpu"
+            ],
+            "method": "Pareto comparison: choice/noul error and Brier, score normalized MAE; no weighted aggregate",
+            "evidence_scope": "descriptive results for this supplied suite and host only; not general quality, held-out validation or calibration"
+          },
+          "cpu_environment_invalidation": true
+        },
+        "benchmarks": [
+          {
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "binary_sha256": "0a4b6c3040c9d98138a2c3d33e57d10c656fe6be24928862786e583000e8281e",
+            "device": "cpu",
+            "workload_id": "short-v2",
+            "request_sha256": "70f99120ed59d2868c05e86919699dd2ae993baa428e7d2ad30a72c71959707e",
+            "endpoint": "/v1/systemone",
+            "boundary": "warm localhost HTTP; sequential; request serialization through response validation; excludes install/load/warmup",
+            "warmup_count": 2,
+            "samples": 30,
+            "requested_samples": 30,
+            "raw_samples_ms": [
+              29.787458,
+              29.178458,
+              33.975125,
+              29.089,
+              29.3025,
+              28.876792,
+              28.959374999999998,
+              28.936375,
+              29.187250000000002,
+              29.308958999999998,
+              29.025665999999998,
+              29.1165,
+              29.054709000000003,
+              28.980415999999998,
+              29.169917,
+              29.236417,
+              30.150792,
+              29.070999999999998,
+              29.376040999999997,
+              29.222417,
+              29.134208,
+              28.203583000000002,
+              28.793041,
+              28.805332999999997,
+              28.538791,
+              28.739167,
+              28.484583,
+              28.718166999999998,
+              29.036959,
+              27.826333
+            ],
+            "p50_ms": 29.070999999999998,
+            "p95_ms": 30.150792,
+            "failures": [],
+            "identity_error": null,
+            "input_integrity": {
+              "status": "verified_no_truncation",
+              "source": "installed Decima tokenizer and shared strict request plan before HTTP requests",
+              "state_tokens": [
+                19,
+                20,
+                19
+              ],
+              "option_tokens": [
+                [
+                  12,
+                  11
+                ],
+                [
+                  9,
+                  9
+                ],
+                [
+                  8,
+                  8,
+                  8
+                ]
+              ]
+            },
+            "execution_identity_sha256": "4334d09b14c8a937afdb48a5e805c4ac217d5666c1655a879f524cf25ff67372"
+          },
+          {
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "binary_sha256": "0a4b6c3040c9d98138a2c3d33e57d10c656fe6be24928862786e583000e8281e",
+            "device": "cpu",
+            "workload_id": "short-v2",
+            "request_sha256": "70f99120ed59d2868c05e86919699dd2ae993baa428e7d2ad30a72c71959707e",
+            "endpoint": "/v1/systemone",
+            "boundary": "warm localhost HTTP; sequential; request serialization through response validation; excludes install/load/warmup",
+            "warmup_count": 2,
+            "samples": 30,
+            "requested_samples": 30,
+            "raw_samples_ms": [
+              26.522791,
+              26.379375,
+              26.545417,
+              26.799792,
+              26.275042,
+              26.3335,
+              26.135583,
+              25.516707999999998,
+              26.540584,
+              25.727083,
+              25.879583,
+              25.406667000000002,
+              26.191208,
+              26.333125,
+              26.102458,
+              25.535709,
+              26.2515,
+              26.602500000000003,
+              26.432083,
+              25.656499999999998,
+              26.431333000000002,
+              26.747957999999997,
+              26.8645,
+              26.804499999999997,
+              26.150833,
+              26.144167,
+              26.86825,
+              26.124624999999998,
+              26.004625,
+              25.581166999999997
+            ],
+            "p50_ms": 26.275042,
+            "p95_ms": 26.8645,
+            "failures": [],
+            "identity_error": null,
+            "input_integrity": {
+              "status": "verified_no_truncation",
+              "source": "installed Decima tokenizer and shared strict request plan before HTTP requests",
+              "state_tokens": [
+                19,
+                20,
+                19
+              ],
+              "option_tokens": [
+                [
+                  12,
+                  11
+                ],
+                [
+                  9,
+                  9
+                ],
+                [
+                  8,
+                  8,
+                  8
+                ]
+              ]
+            },
+            "execution_identity_sha256": "a550d98dcfdcb6bb49016cac298fa4012e65ecdd307c5bd3208f29e9cb56d2fd"
+          }
+        ],
+        "terminal": {
+          "size": "80x24",
+          "actual_terminal": true,
+          "suite_profile": "quality",
+          "enter_deployment_real_CPU_API": true,
+          "q_retains_service": true,
+          "exit_code": 0
+        },
+        "regression_routes": [
+          "decider-0.8b-gguf-q8-cpu",
+          "laya-multilingual",
+          "minilm-l6-rerank-onnx-cpu"
+        ],
+        "shared_removal_and_idempotence": true,
+        "forbidden_tool_attempts": 0,
+        "owned_service_stopped": true,
+        "rust_test_targets": [
+          {
+            "passed": 127,
+            "failed": 0,
+            "ignored": 2
+          },
+          {
+            "passed": 13,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 17,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 13,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 0,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 0,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 12,
+            "failed": 0,
+            "ignored": 0
+          }
+        ],
+        "harness_correction": "Model-specific null contract: Gutsy needs nonempty instructions; Decider noul needs instructions or true/false descriptions. Bare null correctly returns422. Initial controllers wrongly expected200. Product source unchanged; completed Decima evaluations, environment checks and terminal evidence retained."
+      },
+      "source06_text_followup": {
+        "host": {
+          "os": "macos",
+          "arch": "aarch64",
+          "os_version": "27.0",
+          "chip": "Apple M4 Pro",
+          "memory_gib": 48
+        },
+        "binary_sha256": "850a999ffe46a0dfd2af701dcec34708e074a7ebc00c2e2a63810204cef64246",
+        "package": {
+          "schema_version": 1,
+          "version": "0.1.0-preview.1",
+          "platform": "macos",
+          "architecture": "aarch64",
+          "source_commit": "b4b046a16f697b50e73861881bec38288a7c99bd",
+          "source_dirty": true,
+          "release_status": "unsigned local release candidate",
+          "archive": "decfit-0.1.0-preview.1-macos-arm64.tar.gz",
+          "bundle": "decfit-0.1.0-preview.1-macos-arm64",
+          "size": 21314104,
+          "sha256": "6d0494e3b8ade2d50cd859bd54768fa1b90e6083d177666595ba8ca3762a57b2",
+          "binary_sha256": "850a999ffe46a0dfd2af701dcec34708e074a7ebc00c2e2a63810204cef64246",
+          "build_identity_sha256": "d6318909bde50ae9ff59c221f5eee571df22f1d0e61cd150cac2a066d89ca5f5",
+          "checksums_sha256": "03e3366a7a1c9b8c9eaecb107115ea7d53437bf6233151de4086fd4a75d159bb",
+          "wheel_sha256": "f993a7012f29831f144c8de4bc73c02f6c9da7d59dd44160f8a96915f683fa72",
+          "source_snapshot_sha256": "47d01368be3d4bb6eb24cb56d7fa751e61da80e68d9f0afc3cf5e147fdc6c3ca",
+          "source_identity_scope": "verified exported working-tree snapshot; source_commit identifies its base only"
+        },
+        "asset_preparation": "seeded fixed assets; CLI reverifies; no empty-download-cache claim",
+        "source_still_verified": true,
+        "steps": [
+          {
+            "name": "int8-up",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 3.875151500105858
+          },
+          {
+            "name": "int8-eval",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 1.3172264583408833
+          },
+          {
+            "name": "int8-formal-bench",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 2.1217867080122232
+          },
+          {
+            "name": "int8-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.13308720896020532
+          },
+          {
+            "name": "int8-offline-restart",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 2.942452915944159
+          },
+          {
+            "name": "int8-offline-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.13315970916301012
+          },
+          {
+            "name": "fp32-up",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 6.830274667125195
+          },
+          {
+            "name": "fp32-eval",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 2.8953370000235736
+          },
+          {
+            "name": "fp32-formal-bench",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 3.560818042140454
+          },
+          {
+            "name": "fp32-stop",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.26001745788380504
+          },
+          {
+            "name": "fp32-offline-restart",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 6.5923792496323586
+          },
+          {
+            "name": "fp32-offline-stop",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.14848612528294325
+          },
+          {
+            "name": "quality-current",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.26833691680803895
+          },
+          {
+            "name": "quality-changed-cpu-environment",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.14507891610264778
+          },
+          {
+            "name": "quality-restored-environment",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.2626313748769462
+          },
+          {
+            "name": "terminal-owned-stop",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.13903654133901
+          },
+          {
+            "name": "regression-specialist-uninstall",
+            "model": "minilm-l6-rerank-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.025326166301965714
+          },
+          {
+            "name": "closeout-fp32-up",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 6.620039250236005
+          },
+          {
+            "name": "closeout-remove-running-fp32",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.14600233314558864
+          },
+          {
+            "name": "closeout-int8-offline",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 2.905975957866758
+          },
+          {
+            "name": "closeout-remove-last-decima",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.15122891683131456
+          },
+          {
+            "name": "closeout-repeat-decima-base-clean-int8-onnx-cpu",
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.02276829117909074
+          },
+          {
+            "name": "closeout-repeat-decima-base-clean-fp32-onnx-cpu",
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "exit_code": 0,
+            "seconds": 0.024628958199173212
+          }
+        ],
+        "task_suite": {
+          "id": "decision-regression-v1",
+          "sha256": "f23c8d677e7f1fdb4af519970e3c78a60ff9e47cb6b039d765506c08d733301e",
+          "summaries": {
+            "fp32": {
+              "metrics": {
+                "choice": {
+                  "count": 10,
+                  "correct": 10,
+                  "accuracy": 1.0,
+                  "multiclass_brier": 0.008077099999999999
+                },
+                "noul": {
+                  "count": 10,
+                  "correct_at_0_5": 10,
+                  "accuracy_at_0_5": 1.0,
+                  "binary_brier": 0.0012158440000000013
+                },
+                "score": {
+                  "count": 10,
+                  "normalized_mae": 0.169255
+                }
+              },
+              "metrics_by_language": {
+                "en": {
+                  "choice": {
+                    "count": 8,
+                    "correct": 8,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 0.010088226249999997
+                  },
+                  "noul": {
+                    "count": 8,
+                    "correct_at_0_5": 8,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.0014632000000000015
+                  },
+                  "score": {
+                    "count": 8,
+                    "normalized_mae": 0.17875624999999998
+                  }
+                },
+                "zh": {
+                  "choice": {
+                    "count": 2,
+                    "correct": 2,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 3.259499999999997e-05
+                  },
+                  "noul": {
+                    "count": 2,
+                    "correct_at_0_5": 2,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.00022642000000000026
+                  },
+                  "score": {
+                    "count": 2,
+                    "normalized_mae": 0.13124999999999998
+                  }
+                }
+              },
+              "cases": 10,
+              "rejections": 11,
+              "contract_failures": 0
+            },
+            "int8": {
+              "metrics": {
+                "choice": {
+                  "count": 10,
+                  "correct": 10,
+                  "accuracy": 1.0,
+                  "multiclass_brier": 0.007794358000000003
+                },
+                "noul": {
+                  "count": 10,
+                  "correct_at_0_5": 10,
+                  "accuracy_at_0_5": 1.0,
+                  "binary_brier": 0.0012036829999999986
+                },
+                "score": {
+                  "count": 10,
+                  "normalized_mae": 0.17081999999999997
+                }
+              },
+              "metrics_by_language": {
+                "en": {
+                  "choice": {
+                    "count": 8,
+                    "correct": 8,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 0.009734128750000003
+                  },
+                  "noul": {
+                    "count": 8,
+                    "correct_at_0_5": 8,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.0014451974999999983
+                  },
+                  "score": {
+                    "count": 8,
+                    "normalized_mae": 0.18009999999999998
+                  }
+                },
+                "zh": {
+                  "choice": {
+                    "count": 2,
+                    "correct": 2,
+                    "accuracy": 1.0,
+                    "multiclass_brier": 3.5274999999999794e-05
+                  },
+                  "noul": {
+                    "count": 2,
+                    "correct_at_0_5": 2,
+                    "accuracy_at_0_5": 1.0,
+                    "binary_brier": 0.00023762499999999928
+                  },
+                  "score": {
+                    "count": 2,
+                    "normalized_mae": 0.13369999999999999
+                  }
+                }
+              },
+              "cases": 10,
+              "rejections": 11,
+              "contract_failures": 0
+            }
+          },
+          "comparison_scope": {
+            "kind": "exact_local_labeled_suite",
+            "suite": {
+              "id": "decision-regression-v1",
+              "sha256": "f23c8d677e7f1fdb4af519970e3c78a60ff9e47cb6b039d765506c08d733301e",
+              "cases": 10,
+              "rejections": 11,
+              "counts": {
+                "choice": 10,
+                "noul": 10,
+                "score": 10
+              },
+              "languages": {
+                "en": {
+                  "choice": 8,
+                  "noul": 8,
+                  "score": 8
+                },
+                "zh": {
+                  "choice": 2,
+                  "noul": 2,
+                  "score": 2
+                }
+              }
+            },
+            "language": "any",
+            "models": [
+              "decima-base-clean-int8-onnx-cpu",
+              "decima-base-clean-fp32-onnx-cpu"
+            ],
+            "shortlist": [
+              "decima-base-clean-int8-onnx-cpu",
+              "decima-base-clean-fp32-onnx-cpu"
+            ],
+            "method": "Pareto comparison: choice/noul error and Brier, score normalized MAE; no weighted aggregate",
+            "evidence_scope": "descriptive results for this supplied suite and host only; not general quality, held-out validation or calibration"
+          },
+          "cpu_environment_invalidation": true
+        },
+        "benchmarks": [
+          {
+            "model": "decima-base-clean-int8-onnx-cpu",
+            "binary_sha256": "850a999ffe46a0dfd2af701dcec34708e074a7ebc00c2e2a63810204cef64246",
+            "device": "cpu",
+            "workload_id": "short-v2",
+            "request_sha256": "70f99120ed59d2868c05e86919699dd2ae993baa428e7d2ad30a72c71959707e",
+            "endpoint": "/v1/systemone",
+            "boundary": "warm localhost HTTP; sequential; request serialization through response validation; excludes install/load/warmup",
+            "warmup_count": 2,
+            "samples": 30,
+            "requested_samples": 30,
+            "raw_samples_ms": [
+              28.704250000000002,
+              28.28925,
+              29.916417,
+              29.623165999999998,
+              29.593625,
+              30.231667,
+              31.466583,
+              29.346125,
+              29.078959,
+              29.576292000000002,
+              29.376541,
+              29.046292,
+              28.360208,
+              28.691166,
+              28.929,
+              28.915875,
+              28.434250000000002,
+              28.796292,
+              28.577292,
+              28.357708,
+              27.749541999999998,
+              28.637458000000002,
+              28.800417,
+              29.109917,
+              29.154458,
+              29.077458,
+              29.177000000000003,
+              28.893874999999998,
+              29.090666000000002,
+              28.770291999999998
+            ],
+            "p50_ms": 29.046292,
+            "p95_ms": 30.231667,
+            "failures": [],
+            "identity_error": null,
+            "input_integrity": {
+              "status": "verified_no_truncation",
+              "source": "installed Decima tokenizer and shared strict request plan before HTTP requests",
+              "state_tokens": [
+                19,
+                20,
+                19
+              ],
+              "option_tokens": [
+                [
+                  12,
+                  11
+                ],
+                [
+                  9,
+                  9
+                ],
+                [
+                  8,
+                  8,
+                  8
+                ]
+              ]
+            },
+            "execution_identity_sha256": "e18acbfb9669d9dc4d4855d088b905f43b9df2ff2ebb535db33a94bec6451a25"
+          },
+          {
+            "model": "decima-base-clean-fp32-onnx-cpu",
+            "binary_sha256": "850a999ffe46a0dfd2af701dcec34708e074a7ebc00c2e2a63810204cef64246",
+            "device": "cpu",
+            "workload_id": "short-v2",
+            "request_sha256": "70f99120ed59d2868c05e86919699dd2ae993baa428e7d2ad30a72c71959707e",
+            "endpoint": "/v1/systemone",
+            "boundary": "warm localhost HTTP; sequential; request serialization through response validation; excludes install/load/warmup",
+            "warmup_count": 2,
+            "samples": 30,
+            "requested_samples": 30,
+            "raw_samples_ms": [
+              26.511167,
+              26.120334,
+              25.862459,
+              26.377291,
+              27.460667,
+              26.01775,
+              25.544542,
+              25.897707999999998,
+              26.075166,
+              26.416375,
+              26.326208,
+              25.541874999999997,
+              26.241708,
+              26.025333,
+              26.073167,
+              25.960957999999998,
+              25.590374999999998,
+              26.221541000000002,
+              25.897,
+              26.266000000000002,
+              25.949333000000003,
+              26.222583,
+              26.032041999999997,
+              26.030208,
+              25.907959,
+              25.594749999999998,
+              25.831166999999997,
+              25.726542000000002,
+              26.117792,
+              26.090083
+            ],
+            "p50_ms": 26.032041999999997,
+            "p95_ms": 26.511167,
+            "failures": [],
+            "identity_error": null,
+            "input_integrity": {
+              "status": "verified_no_truncation",
+              "source": "installed Decima tokenizer and shared strict request plan before HTTP requests",
+              "state_tokens": [
+                19,
+                20,
+                19
+              ],
+              "option_tokens": [
+                [
+                  12,
+                  11
+                ],
+                [
+                  9,
+                  9
+                ],
+                [
+                  8,
+                  8,
+                  8
+                ]
+              ]
+            },
+            "execution_identity_sha256": "42e996f48b8a33d0c369ba51b88b7bff10a883c0a37a6f5c5986a8df906c22c2"
+          }
+        ],
+        "terminal": {
+          "size": "80x24",
+          "actual_terminal": true,
+          "suite_profile": "quality",
+          "enter_deployment_real_CPU_API": true,
+          "q_retains_service": true,
+          "exit_code": 0
+        },
+        "regression_routes": [],
+        "shared_removal_and_idempotence": true,
+        "forbidden_tool_attempts": 0,
+        "owned_service_stopped": true,
+        "rust_test_targets": [
+          {
+            "passed": 127,
+            "failed": 0,
+            "ignored": 2
+          },
+          {
+            "passed": 13,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 17,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 13,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 0,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 0,
+            "failed": 0,
+            "ignored": 0
+          },
+          {
+            "passed": 12,
+            "failed": 0,
+            "ignored": 0
+          }
+        ],
+        "harness_correction": null
+      },
+      "catalog_counts": {
+        "all": 36,
+        "integrated": 16
+      }
+    }
+  },
+  "historical_source02_windows": {
+    "binary_sha256": "827b01857f042f5d96805d9257fff6d976a69fade9747213dc22a065d0068f9d",
+    "source_archive_sha256": "2e8d9f5f0a8d5468bacbbfe01c7b2f0ad40305c1ad72eebbed45694b382046cc",
+    "references": {
+      "int8": {
+        "mode": "independent",
+        "versions": {
+          "onnxruntime": "1.30.0",
+          "numpy": "2.2.6",
+          "transformers": "5.9.0",
+          "tokenizers": "0.22.2"
+        },
+        "providers": {
+          "encoder": [
+            "CPUExecutionProvider"
+          ],
+          "scorer": [
+            "CPUExecutionProvider"
+          ]
+        },
+        "packets": 35,
+        "questions": 66,
+        "failures": 0,
+        "max_public_difference": 0,
+        "cases": [
+          {
+            "id": "refund-high",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "shipping-low",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "cancel-medium",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "bug-high",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "refund-low",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "shipping-medium",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "cancel-high",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "bug-low",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "refund-zh",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "shipping-zh",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "language-en",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "language-zh",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "language-ja",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "score-2",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "score-4",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "score-7",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "score-10",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "options-2",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "options-10",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "options-20",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "options-64",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "options-255",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "unicode-json",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "empty-instruction",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "long-question",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "whitespace",
+            "questions": 2,
+            "max_public_difference": 0
+          },
+          {
+            "id": "permutation-0",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "permutation-1",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "permutation-2",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "permutation-3",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "permutation-4",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "permutation-5",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "same-length-0",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "same-length-1",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "same-length-2",
+            "questions": 1,
+            "max_public_difference": 0
+          }
+        ]
+      },
+      "fp32": {
+        "mode": "batched",
+        "versions": {
+          "onnxruntime": "1.30.0",
+          "numpy": "2.2.6",
+          "transformers": "5.9.0",
+          "tokenizers": "0.22.2"
+        },
+        "providers": {
+          "encoder": [
+            "CPUExecutionProvider"
+          ],
+          "scorer": [
+            "CPUExecutionProvider"
+          ]
+        },
+        "packets": 35,
+        "questions": 66,
+        "failures": 0,
+        "max_public_difference": 0,
+        "cases": [
+          {
+            "id": "refund-high",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "shipping-low",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "cancel-medium",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "bug-high",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "refund-low",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "shipping-medium",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "cancel-high",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "bug-low",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "refund-zh",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "shipping-zh",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "language-en",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "language-zh",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "language-ja",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "score-2",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "score-4",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "score-7",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "score-10",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "options-2",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "options-10",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "options-20",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "options-64",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "options-255",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "unicode-json",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "empty-instruction",
+            "questions": 3,
+            "max_public_difference": 0
+          },
+          {
+            "id": "long-question",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "whitespace",
+            "questions": 2,
+            "max_public_difference": 0
+          },
+          {
+            "id": "permutation-0",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "permutation-1",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "permutation-2",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "permutation-3",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "permutation-4",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "permutation-5",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "same-length-0",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "same-length-1",
+            "questions": 1,
+            "max_public_difference": 0
+          },
+          {
+            "id": "same-length-2",
+            "questions": 1,
+            "max_public_difference": 0
+          }
+        ]
+      }
+    },
+    "closeout": {
+      "complete": true,
+      "selected_models_removed": true,
+      "last_shared_ort_removed": true,
+      "unrelated_asset_preserved": true,
+      "server_state_absent": true,
+      "reference_assets_preserved_privately": true,
+      "binary_sha256": "827b01857f042f5d96805d9257fff6d976a69fade9747213dc22a065d0068f9d"
+    },
+    "empty_model_runtime_cache": true,
+    "suite": "v1 10 contexts / 30 labels; does not replace v2"
+  },
+  "failure_controls": [
+    {
+      "source": "02",
+      "platform": "linux",
+      "binary_sha256": "5fe3a567022305f2f0ff81d149f54cd94f4019c3d44de4c3ce5137e8cea95a44",
+      "failure": "255 options exceeded30-second single-thread deadline; later requests degraded",
+      "classification": "runtime deadline/recovery failure, not a numeric mismatch",
+      "fixed_and_retested_in": "04; actual503 request_timeout then healthy smallCNS"
+    },
+    {
+      "source": "03",
+      "platform": "all three",
+      "failure": "raw evaluation schema2 copied into cache validator expecting1; valid evaluations did not enter Quality selection",
+      "fixed_and_retested_in": "04 and05; cache owns schema1 and records source_report_schema_version2"
+    }
+  ],
+  "limits": [
+    "Public rounded answers, not raw tensor equality or all SDK modes.",
+    "INT8 independent-question parity does not imply padded upstream multi-question parity.",
+    "Authored labels are regression evidence, not representative held-out quality or calibration.",
+    "Existing maintainer hosts; no clean-OS, other-host or GPU acceptance.",
+    "Complete archive hashes establish integrity, not publisher authentication.",
+    "Source snapshots are dirty working trees; base commit alone is not build identity. Formal clean-source/public signing/distribution gates remain incomplete.",
+    "Exclusive peak memory, general quality/calibration and other-host latency remain unknown.",
+    "Competitor control is separate and uses different checkpoints."
+  ],
+  "all_owned_services_stopped": true,
+  "public_release_ready": false
+}

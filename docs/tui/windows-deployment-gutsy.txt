@@ -1,0 +1,36 @@
+┌ DecFit - local decision models ────────────────────────────────────────────────────────────────────────────┐
+│Intel i9-13900K (sample) | RAM 64 GiB | disk free 120 GiB | NVIDIA detected; verify execution at deploy |   │
+│windows / x86_64                                                                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│[1 Browse] [2 Detail] [3 Deployment] [4 Service] [5 Help]   Balanced decision any | All | Search:           │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Deployment plan ───────────────────────────────────────────────────────────────────────────────────────────┐
+│Selected: gutsy-0.8b-v04-gguf-q8-cpu                                                                        │
+│Binding: 0.8B v0.4 GGUF Q8_0 / CPU                                                                          │
+│Device: cpu                                                                                                 │
+│Download: 774 MiB                                                                                           │
+│License: Apache-2.0                                                                                         │
+│Source: https://huggingface.co/kouhxp/gutsy/tree/f9995fe26a337f1a4ea3f1a5ed38c9799e5a8f63                   │
+│Limit: Windows x86_64 CPU only; fixed shared native runtime; new runtime and OS isolation need their own    │
+│acceptance; no user Python. English-only, 8192 row tokens, 64 questions, 16 options; no shortlist or prefix │
+│reuse. Author reject/calibration semantics preserved. Quality and calibration quality unknown.              │
+│                                                                                                            │
+│ONE-CLICK STAGES                                                                                            │
+│1  Detect hardware and runtime support                                                                      │
+│2  Check license, size, quality and limits                                                                  │
+│3  Download pinned weights and runtime with resume                                                          │
+│4  Verify SHA-256 and model/runtime identity                                                                │
+│5  Start loopback service and confirm actual device                                                         │
+│6  Verify selected model task and response                                                                  │
+│7  Show endpoint, SDK/curl example, status and stop                                                         │
+│                                                                                                            │
+│READY: Enter downloads, verifies and runs the selected binding.                                             │
+│                                                                                                            │
+│u: uninstall this managed binding.                                                                          │
+│                                                                                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Status ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                                                  │
+│Enter deploy/retry  u uninstall  Esc browse  q quit  h help                                                 │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘

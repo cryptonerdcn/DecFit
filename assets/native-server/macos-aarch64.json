@@ -1,0 +1,202 @@
+{
+  "version": "b11946",
+  "commit": "8ca4060b7e30e76baaa5670ee1ec1b760b7f8552",
+  "archive": "llama-b11946-bin-macos-arm64.tar.gz",
+  "size": 16438371,
+  "sha256": "d618da5e7bbb19077f086e6a7e1d77eab55b9bfd481f7531aadada86d13db9ed",
+  "executable": "llama-b11946/llama-server",
+  "files": {
+    "llama-b11946/llama-mtmd-debug": {
+      "size": 75824,
+      "sha256": "9f5810450fd86d817e776626c1821a4ba34006ffef5324a0f0a85584ac158013"
+    },
+    "llama-b11946/llama-tokenize": {
+      "size": 58736,
+      "sha256": "8ea4e7c1f4f28d34f5bde11a88bafff0653eff9596ea83806e9413148fd60d6c"
+    },
+    "llama-b11946/llama-cli": {
+      "size": 49960,
+      "sha256": "67b08224c590a337389e8b46a8d6e49902b959be9922e572ffd81645bac1b084"
+    },
+    "llama-b11946/llama-batched-bench": {
+      "size": 33488,
+      "sha256": "64f9f09bd2bf1f9f2e9748e36a4dc802704ce8c3fa20eddfc314c6bebd3006a0"
+    },
+    "llama-b11946/llama-minicpmv-cli": {
+      "size": 35344,
+      "sha256": "4baffe08bb410686ee032b1b2ff9a948bbde3fdc014dddf750f36978e3b40589"
+    },
+    "llama-b11946/llama-connect": {
+      "size": 8251536,
+      "sha256": "a2e54e1198276037f05882b5142641cd4c55c7fbdd748fcb10a4a8109c723d59"
+    },
+    "llama-b11946/libllama.0.7.0.dylib": {
+      "size": 3654016,
+      "sha256": "9d64f8803c83c36682ad170899fc91aa897b3861fd7911d9268844040c98f6cc"
+    },
+    "llama-b11946/libmtmd.0.7.0.dylib": {
+      "size": 1600096,
+      "sha256": "ca00bc96c7d75b3944c5c20878ccc20fc2a329f0d48d0f2343d8dfd40a588261"
+    },
+    "llama-b11946/libllama-common.0.7.0.dylib": {
+      "size": 8025192,
+      "sha256": "cd47b03296d26f10306af1f7e7ea5f6c0669a77d92bceff128140e4b1112b8a5"
+    },
+    "llama-b11946/LICENSE": {
+      "size": 1078,
+      "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d"
+    },
+    "llama-b11946/libggml-cpu.0.27.0.dylib": {
+      "size": 941200,
+      "sha256": "d3e86b1cfdedbabe63a37e1e216ab12a0292d67e93447684111220c530281023"
+    },
+    "llama-b11946/libggml.0.27.0.dylib": {
+      "size": 60016,
+      "sha256": "a97bc40525aea78834fdf28197b5b21f149b6d5ac2d3b615b95b86f775a69477"
+    },
+    "llama-b11946/llama-results": {
+      "size": 58912,
+      "sha256": "285e2f56294394a737bb245ba99351a9955d3f1f885d5b747930273ddaa81ce1"
+    },
+    "llama-b11946/libllama-server-impl.dylib": {
+      "size": 9719384,
+      "sha256": "fab57579f7ac28a51278279b8dcf10da864d4cdcbab122777a43fff314cfd4ac"
+    },
+    "llama-b11946/llama-gguf-split": {
+      "size": 59952,
+      "sha256": "2d3a3c644c370a976a36011b5bc49335306fa84bf3194732bfaa053e547b2d7b"
+    },
+    "llama-b11946/libggml-metal.0.27.0.dylib": {
+      "size": 5620936,
+      "sha256": "f4e31c355e06c1a6d6489c953145cc1572eef7ac9627d16201d865fe5293b35c"
+    },
+    "llama-b11946/llama-perplexity": {
+      "size": 33472,
+      "sha256": "2efff38c7c52e14a9d9ba0d34319a572b514c79d1fb5f7804fbf87ae061980c4"
+    },
+    "llama-b11946/llama-imatrix": {
+      "size": 206320,
+      "sha256": "afd090f3d0fcbe06b3f207c2c12b4e64f4a94dd4fb0a2c82f1f59eea644985f1"
+    },
+    "llama-b11946/llama-fit-params": {
+      "size": 33472,
+      "sha256": "ceb4c943e71f731a60cbdb351928999822cd973b261b160c89e245b16fe8ba61"
+    },
+    "llama-b11946/ggml-rpc-server": {
+      "size": 133136,
+      "sha256": "e5e80be949739e616bd11ec7bee841e80d22c11af0e5945bf987cff6e8e6daff"
+    },
+    "llama-b11946/llama-qwen2vl-cli": {
+      "size": 35344,
+      "sha256": "9be4a36b2587c0216009b1ed59ac79b1e4dd2e885f326e8aeffac8aa37761d31"
+    },
+    "llama-b11946/libggml-rpc.0.27.0.dylib": {
+      "size": 242800,
+      "sha256": "456460720893a4d3ed484c421205695dcbf004f1afdb8376ae46246f0fa2f5a1"
+    },
+    "llama-b11946/libggml-blas.0.27.0.dylib": {
+      "size": 58776,
+      "sha256": "12aefdc8dd4873d69554dc85a0dd09fffef9828e1fc9ecf6b48913ef2106b33a"
+    },
+    "llama-b11946/llama-gemma3-cli": {
+      "size": 35344,
+      "sha256": "f7f9126b0881654bdb4c9ceab6de40f42e31998fa0c775505b5979ef7e8e567e"
+    },
+    "llama-b11946/libllama-completion-impl.dylib": {
+      "size": 121808,
+      "sha256": "89e6da25325f3ba7357f44f32d527e0811f85d36960881987d10d74c5511bd2e"
+    },
+    "llama-b11946/libllama-bench-impl.dylib": {
+      "size": 323016,
+      "sha256": "ea6fa62e642e08cbbd2ca581299cac911a9f30f4dfa70f2d7d51c17a3c27ccc7"
+    },
+    "llama-b11946/libllama-perplexity-impl.dylib": {
+      "size": 156384,
+      "sha256": "f2ecb7bf44b61b943c9075ba0dfe3108b76ea10f76993ebaea3462b0b95bf849"
+    },
+    "llama-b11946/llama-mtmd-cli": {
+      "size": 103648,
+      "sha256": "522194c3fc467e441d03cc113f4017fe45cb595a3d1dab27f6b5e1440d3d1098"
+    },
+    "llama-b11946/libggml-base.0.27.0.dylib": {
+      "size": 751896,
+      "sha256": "192d8625c2c9430210eeada263b8c404b1f9389a54b77b4779779e36609bb6bb"
+    },
+    "llama-b11946/ggml-metal-tuning": {
+      "size": 87696,
+      "sha256": "72162323fcee7d7889190899ca69ddbc1423c29e5f1f502e9bfd6dad003d8317"
+    },
+    "llama-b11946/llama-cvector-generator": {
+      "size": 102296,
+      "sha256": "32c88acbbfd53d4bf57aba820f6c757363076fc3dbe5a116d2e53a6a1dae6dcf"
+    },
+    "llama-b11946/libllama-quantize-impl.dylib": {
+      "size": 96496,
+      "sha256": "582dadbf515289d7a5dd5aa27be5fdcbe58cad0a2eb4eaa72a15087ad9d26864"
+    },
+    "llama-b11946/llama-completion": {
+      "size": 33472,
+      "sha256": "2b14c5f6bf13aec0118c0917797178d1300d85f8b8321a301fc8fc206c38a934"
+    },
+    "llama-b11946/llama-bench": {
+      "size": 33464,
+      "sha256": "8e381bc0e4463985ccf1425e3628566664992230d545d4db0482f58482a4fb45"
+    },
+    "llama-b11946/libllama-cli-impl.dylib": {
+      "size": 255144,
+      "sha256": "81b1ecdc3511dfaaf9d65b5bb65120ab8fa46a65cc23f8e2b1fab0a7c2ee2b17"
+    },
+    "llama-b11946/llama-server": {
+      "size": 49984,
+      "sha256": "981b460a278e9a0c880cef32d6fab42785a119084456b16845304cf38c32cf69"
+    },
+    "llama-b11946/libllama-batched-bench-impl.dylib": {
+      "size": 56576,
+      "sha256": "7254f18fd16105ae17fddeb19783089ee2554b445da162c325132b0f22498dc6"
+    },
+    "llama-b11946/llama-llava-cli": {
+      "size": 35344,
+      "sha256": "9a77293c34faa94ae6955f9b1da3dca9fa55cf09fcd0fff87c96f5ec44b9d547"
+    },
+    "llama-b11946/llama-tts": {
+      "size": 58792,
+      "sha256": "c14915ec3c6dbaf0b8aa03f37d98093f1836b34880a1032fc9e5509b43b8bfb7"
+    },
+    "llama-b11946/llama-quantize": {
+      "size": 33472,
+      "sha256": "88a670a6136af2b1877305ece7e92fe470078a2425986b68ea25f886ddc9685b"
+    },
+    "llama-b11946/llama-export-lora": {
+      "size": 99856,
+      "sha256": "771182836e1fd638a7a70caf94e4dad23bc82d8d80baa0cd51a3df3e552f553f"
+    },
+    "llama-b11946/libllama-fit-params-impl.dylib": {
+      "size": 55264,
+      "sha256": "abaccd747bb36df8fb67cb4a708ab3e0e7a07ce4dfeeb0bc3fb9b06a6b5aed58"
+    },
+    "llama-b11946/llama": {
+      "size": 107320,
+      "sha256": "5c2c936503757e94cd22cb4d27067bd64a095b65ec9e5c41cd78c4b077126d1f"
+    }
+  },
+  "links": {
+    "llama-b11946/libggml-rpc.0.dylib": "libggml-rpc.0.27.0.dylib",
+    "llama-b11946/libllama.0.dylib": "libllama.0.7.0.dylib",
+    "llama-b11946/libmtmd.0.dylib": "libmtmd.0.7.0.dylib",
+    "llama-b11946/libggml.dylib": "libggml.0.dylib",
+    "llama-b11946/libggml.0.dylib": "libggml.0.27.0.dylib",
+    "llama-b11946/libmtmd.dylib": "libmtmd.0.dylib",
+    "llama-b11946/libggml-base.dylib": "libggml-base.0.dylib",
+    "llama-b11946/libggml-blas.dylib": "libggml-blas.0.dylib",
+    "llama-b11946/libggml-metal.0.dylib": "libggml-metal.0.27.0.dylib",
+    "llama-b11946/libllama-common.0.dylib": "libllama-common.0.7.0.dylib",
+    "llama-b11946/libllama.dylib": "libllama.0.dylib",
+    "llama-b11946/libggml-cpu.dylib": "libggml-cpu.0.dylib",
+    "llama-b11946/libggml-metal.dylib": "libggml-metal.0.dylib",
+    "llama-b11946/libllama-common.dylib": "libllama-common.0.dylib",
+    "llama-b11946/libggml-base.0.dylib": "libggml-base.0.27.0.dylib",
+    "llama-b11946/libggml-blas.0.dylib": "libggml-blas.0.27.0.dylib",
+    "llama-b11946/libggml-rpc.dylib": "libggml-rpc.0.dylib",
+    "llama-b11946/libggml-cpu.0.dylib": "libggml-cpu.0.27.0.dylib"
+  }
+}

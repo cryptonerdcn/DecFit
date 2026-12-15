@@ -1,0 +1,24 @@
+┌ DecFit - local decision models ──────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk 120 GiB | device cpu                │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│1 Browse  2 Detail  3 Deploy  4 Service  5 Help                               │
+│Balanced classify en | All | Search:                                          │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Model browser (38) ──────────────────────────────────────────────────────────┐
+│  Model / binding                          Host fit    DecFit       Scope     │
+│> modernbert-large-classify-onnx-cpu       READY       ONE-CLICK    MATCH     │
+│  modernbert-large-classify-int8-onnx-cpu  CANDIDATE   RESEARCH     REVIEW    │
+│  gliner2.5-multi-decide-torch-cpu         CANDIDATE   RESEARCH     REVIEW    │
+│  julia-1-gguf-q8-cpu                      READY       ONE-CLICK    OTHER     │
+│  minilm-l6-rerank-int8-onnx-cpu           READY       ONE-CLICK    OTHER     │
+│  coba-150m-ternary-onnx-cpu               READY       ONE-CLICK    OTHER     │
+│  minilm-l6-rerank-onnx-cpu                READY       ONE-CLICK    OTHER     │
+│  decima-base-clean-int8-onnx-cpu          READY       ONE-CLICK    OTHER     │
+│  vela-2.0-onnx-cpu                        READY       ONE-CLICK    OTHER     │
+│  decima-base-clean-fp32-onnx-cpu          READY       ONE-CLICK    OTHER     │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Status ──────────────────────────────────────────────────────────────────────┐
+│Pick: modernbert-large-classify-onnx-cpu (cpu) | Balanced                     │
+│Enter details  3 deploy  i import  v plan  c compare  / search  q quit        │
+└──────────────────────────────────────────────────────────────────────────────┘

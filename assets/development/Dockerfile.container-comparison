@@ -1,0 +1,24 @@
+# Maintainer experiment. This image does not enable Linux product support.
+# Base digests were resolved on 2026-10-06 for linux/arm64.
+FROM rust@sha256:cf9dd0ec73e75f827fe59123fff9dc65af1a1c8363c3c31ee8d7f8ad0b6a5fb2 AS build
+RUN apt-get update && apt-get install -y --no-install-recommends g++ make pkg-config \
+    && rm -rf /var/lib/apt/lists/*
+WORKDIR /source
+COPY Cargo.toml Cargo.lock ./
+COPY src ./src
+COPY assets ./assets
+COPY examples ./examples
+COPY licenses ./licenses
+RUN cargo build --locked --release --features research-container --example container_comparison_server
+
+FROM ubuntu@sha256:534baea6a22c03a63003dbc8dbe78fe34bc0d7e595d9a9dc9834884ff530eb55
+RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 libstdc++6 ca-certificates \
+    && dpkg-query -W > /runtime-packages.txt && rm -rf /var/lib/apt/lists/*
+COPY --from=build /source/target/release/examples/container_comparison_server /usr/local/bin/decfit-research
+COPY runtimes /opt/decfit-runtimes
+COPY licenses /opt/decfit-licenses
+COPY assets.json /opt/decfit-assets.json
+ENV DECFIT_RESEARCH_THREADS=4
+USER 65534:65534
+EXPOSE 24736
+ENTRYPOINT ["/usr/local/bin/decfit-research"]

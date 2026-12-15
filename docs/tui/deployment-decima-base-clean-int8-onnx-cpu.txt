@@ -1,0 +1,36 @@
+┌ DecFit - local decision models ────────────────────────────────────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk free 120 GiB | Metal available | macos / aarch64                  │
+│Selected device: cpu | hardware fit and DecFit integration are separate                                     │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│[1 Browse] [2 Detail] [3 Deployment] [4 Service] [5 Help]   Balanced decision any | All | Search:           │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Deployment plan ───────────────────────────────────────────────────────────────────────────────────────────┐
+│Selected: decima-base-clean-int8-onnx-cpu                                                                   │
+│Binding: base-clean INT8 ONNX encoder + scorer / Rust CPU                                                   │
+│Device: cpu                                                                                                 │
+│Download: 354 MiB                                                                                           │
+│License: Apache-2.0 contributions; mmBERT MIT; inherited Gemma tokenizer terms                              │
+│Source: https://huggingface.co/amyrmahdy/decima-base-clean                                                  │
+│Limit: Fixed clean checkpoint; native two-stage CPU graphs and ordinal head. 512 question+state tokens, 64  │
+│option tokens; overflow rejected. Model-card language scope, task quality unknown.                          │
+│                                                                                                            │
+│ONE-CLICK STAGES                                                                                            │
+│1  Detect hardware and runtime support                                                                      │
+│2  Check license, size, quality and limits                                                                  │
+│3  Download pinned weights and runtime with resume                                                          │
+│4  Verify SHA-256 and model/runtime identity                                                                │
+│5  Start loopback service and confirm actual device                                                         │
+│6  Verify selected model task and response                                                                  │
+│7  Show endpoint, SDK/curl example, status and stop                                                         │
+│                                                                                                            │
+│READY: Enter downloads, verifies and runs the selected binding.                                             │
+│                                                                                                            │
+│u: uninstall this managed binding.                                                                          │
+│                                                                                                            │
+│                                                                                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Status ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                                                  │
+│Enter deploy/retry  u uninstall  Esc browse  q quit  h help                                                 │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘

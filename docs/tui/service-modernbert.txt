@@ -1,0 +1,36 @@
+┌ DecFit - local decision models ────────────────────────────────────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk free 120 GiB | Metal available | macos / aarch64                  │
+│Selected device: cpu | hardware fit and DecFit integration are separate                                     │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│[1 Browse] [2 Detail] [3 Deployment] [4 Service] [5 Help]   Balanced decision any | All | Search:           │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Local service & connection ────────────────────────────────────────────────────────────────────────────────┐
+│RUNNING                                                                                                     │
+│Model: modernbert-large-classify-onnx-cpu                                                                   │
+│Actual device: cpu / managed                                                                                │
+│Tasks: classify                                                                                             │
+│Endpoint: https://127.0.0.1:11436/v1/classify                                                               │
+│Base URL: https://127.0.0.1:11436                                                                           │
+│Authenticated: /health | /v1/models                                                                         │
+│Log: <sample cache>/decfit-server.log                                                                       │
+│                                                                                                            │
+│Try the API: press a                                                                                        │
+│                                                                                                            │
+│JSON response in your terminal:                                                                             │
+│decfit --cache-dir '<sample cache>' --model modernbert-large-classify-onnx-cpu --port 11436 request         │
+│For your input, add --file request.json.                                                                    │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Status ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│Sample running service; no process was started.                                                             │
+│a try API  s stop  b benchmark  l logs  q quit  h help                                                      │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘

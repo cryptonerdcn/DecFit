@@ -1,0 +1,36 @@
+┌ DecFit - local decision models ────────────────────────────────────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk free 120 GiB | Metal available | macos / aarch64                  │
+│Selected device: cpu | hardware fit and DecFit integration are separate                                     │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│[1 Browse] [2 Detail] [3 Deployment] [4 Service] [5 Help]   Balanced decision any | All | Search:           │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Help & product contract ───────────────────────────────────────────────────────────────────────────────────┐
+│FIRST USE                                                                                                   │
+│Pick a READY row, press 3 then Enter to deploy, and press a on Service to try the API.                      │
+│For your own input, press i and enter the path to a JSON request or labeled suite.                          │
+│A request opens the plan. For a suite, press c, choose a result, then Enter for Deployment.                 │
+│                                                                                                            │
+│KEYS                                                                                                        │
+│1-5 / Tab   Browse, Detail, Deployment, Service, Help                                                       │
+│j/k or arrows   Move among model bindings                                                                   │
+│i / v      Import a file or check the highlighted model's deployment plan                                   │
+│/          Search name, family or backend; Enter to finish                                                  │
+│f          Filter All / Ready / Candidates                                                                  │
+│r          Balanced: RAM gate; Fastest: comparable local probe; Quality: local suite or unknown             │
+│t / g      Cycle decision/rerank/classify/vision/extract task / language scope; all rows remain visible     │
+│p          Cycle exact choice/noul/score combinations; switches to decision                                 │
+│d          Change device preference; show REVIEW reason for blocked routes                                  │
+│Enter      Open next view; on Deployment, install and start a READY binding                                 │
+│u          Uninstall selected integrated binding on Deployment                                              │
+│c          Compare two admitted CPU bindings with an imported suite or --suite; Esc/q cancels               │
+│a / s / b / l  Send the example, stop, benchmark or view logs from Service                                  │
+│Esc        Cancel deployment; otherwise clear search / Browse                                               │
+│q          Cancel unfinished deployment, then quit; ready service stays running                             │
+│                                                                                                            │
+│STATUS LABELS                                                                                               │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Status ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                                                  │
+│1 browse  Tab next page  Esc browse  q quit                                                                 │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘

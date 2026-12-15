@@ -1,0 +1,24 @@
+┌ DecFit - local decision models ──────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk 120 GiB | device cpu                │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│1 Browse  2 Detail  3 Deploy  4 Service  5 Help                               │
+│Balanced decision any | All | Search:                                         │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Local service & connection ──────────────────────────────────────────────────┐
+│No DecFit-managed service is running.                                         │
+│                                                                              │
+│Browse READY bindings, open Deployment, then press Enter.                     │
+│The TUI will run the pinned download, verified runtime and task check.        │
+│                                                                              │
+│After success, this page shows the endpoint, actual device, logs and stop     │
+│action.                                                                       │
+│                                                                              │
+│Deploy an integrated binding to start its local API.                          │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Status ──────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                    │
+│1 browse  3 deployment  q quit  h help                                        │
+└──────────────────────────────────────────────────────────────────────────────┘

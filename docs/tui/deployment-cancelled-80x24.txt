@@ -1,0 +1,24 @@
+┌ DecFit - local decision models ──────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk 120 GiB | device cpu                │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│1 Browse  2 Detail  3 Deploy  4 Service  5 Help                               │
+│Balanced decision any | All | Search:                                         │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Deployment plan ─────────────────────────────────────────────────────────────┐
+│DEPLOYMENT FAILED: julia-1-gguf-q8-cpu                                        │
+│Stage: runtime                                                                │
+│Cancelled; owned processes cleaned.                                           │
+│Code: cancelled                                                               │
+│Next: Press Enter or run the same command to resume. Verified assets and      │
+│usable partial downloads are retained.                                        │
+│Log: <cache>/logs/operation.log                                               │
+│Verified assets and partial downloads are retained.                           │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Status ──────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                    │
+│Enter retry  l logs  Esc browse  q quit  h help                               │
+└──────────────────────────────────────────────────────────────────────────────┘

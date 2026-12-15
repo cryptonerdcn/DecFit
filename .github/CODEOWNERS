@@ -1,0 +1,17 @@
+# Required review also needs server-side branch protection or repository rules.
+/.github/ @cryptonerdcn
+/Cargo.toml @cryptonerdcn
+/Cargo.lock @cryptonerdcn
+/assets/ @cryptonerdcn
+/packaging/ @cryptonerdcn
+/scripts/security* @cryptonerdcn
+/scripts/verify_release.py @cryptonerdcn
+/scripts/release_common.py @cryptonerdcn
+/scripts/prepare_first_release.py @cryptonerdcn
+/src/auth.rs @cryptonerdcn
+/src/safe_fs* @cryptonerdcn
+/src/process_env.rs @cryptonerdcn
+/src/security_policy.rs @cryptonerdcn
+/src/download.rs @cryptonerdcn
+/src/runtime/ @cryptonerdcn
+/SECURITY* @cryptonerdcn

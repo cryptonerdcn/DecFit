@@ -1,0 +1,24 @@
+┌ DecFit - local decision models ──────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk 120 GiB | device cpu                │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────────────────────┐
+│1 Browse  2 Detail  3 Deploy  4 Service  5 Help                               │
+│Balanced decision any | All | Search:                                         │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Model detail - evidence before ranking ──────────────────────────────────────┐
+│MODEL: bge-reranker-v2-m3-onnx-cpu                                            │
+│PRIMITIVES: rerank | INPUT: text                                              │
+│DECFIT: ONE-CLICK | FIT: READY                                                │
+│DEVICE: cpu | PRECISION: FP32                                                 │
+│AUTO: requested task/primitives mismatch                                      │
+│LIMITS: pairs/labels 32; pair 512 / request 8192 tokens; overflow rejected    │
+│LANGUAGE: en,zh,ja,multi                                                      │
+│TASK SUITE: unmeasured; general quality unknown                               │
+│                                                                              │
+│                                                                              │
+│                                                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+┌ Status ──────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                    │
+│Enter deployment  v plan  i import  j/k move  Esc browse  q quit              │
+└──────────────────────────────────────────────────────────────────────────────┘

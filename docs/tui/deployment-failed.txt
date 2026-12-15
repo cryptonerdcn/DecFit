@@ -1,0 +1,36 @@
+┌ DecFit - local decision models ────────────────────────────────────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk free 120 GiB | Metal available | macos / aarch64                  │
+│Selected device: cpu | hardware fit and DecFit integration are separate                                     │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│[1 Browse] [2 Detail] [3 Deployment] [4 Service] [5 Help]   Balanced decision any | All | Search:           │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Deployment plan ───────────────────────────────────────────────────────────────────────────────────────────┐
+│DEPLOYMENT FAILED: julia-1-gguf-q8-cpu                                                                      │
+│Stage: runtime                                                                                              │
+│Pinned runtime is missing.                                                                                  │
+│Code: runtime_missing                                                                                       │
+│Next: Run decfit up with the same model, device, cache and port options, with network access. If the bundled│
+│runtime is missing, use the complete matching precompiled package.                                          │
+│Log: <cache>/logs/operation.log                                                                             │
+│Verified assets and partial downloads are retained.                                                         │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+│                                                                                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Status ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                                                  │
+│Enter retry  l logs  Esc browse  q quit  h help                                                             │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘

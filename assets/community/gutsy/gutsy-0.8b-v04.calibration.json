@@ -1,0 +1,16 @@
+{
+  "temperatures": {
+    "choice": 1.0627611560799335,
+    "yes_no": 0.765182131376029,
+    "score": 1.0
+  },
+  "n": {
+    "choice": 357,
+    "yes_no": 266,
+    "score": 26
+  },
+  "fitted_on": [
+    "data_v04_val"
+  ],
+  "note": "score fixed at 1.0: only 26 score items in val; yes_no and choice fitted on data_v04_val"
+}

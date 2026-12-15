@@ -1,0 +1,36 @@
+┌ DecFit - local decision models ────────────────────────────────────────────────────────────────────────────┐
+│Apple M4 Pro (sample) | RAM 48 GiB | disk free 120 GiB | Metal available | macos / aarch64                  │
+│Selected device: cpu | hardware fit and DecFit integration are separate                                     │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│[1 Browse] [2 Detail] [3 Deployment] [4 Service] [5 Help]   Balanced decision any | All | Search:           │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Model detail - evidence before ranking ────────────────────────────────────────────────────────────────────┐
+│MODEL: julia-1-gguf-q8-cpu | FAMILY: Julia                                                                  │
+│BINDING: 144M GGUF Q8_0 / native CPU                                                                        │
+│PRIMITIVES: choice,noul,score | INPUT: text                                                                 │
+│ENDPOINT: /v1/systemone                                                                                     │
+│DEVICE: cpu | PRECISION: Q8_0                                                                               │
+│HOST FIT: READY | RAM guide: 6 GiB | disk guide: 5 GiB                                                      │
+│DECFIT: ONE-CLICK | DOWNLOAD: 193 MiB                                                                       │
+│LIMITS: context 512 / row 512 tokens; head 256 / question unknown / option 48 tokens; questions 32; options │
+│64; rejects overflow and reserved special tokens; canonical text; no truncation                             │
+│LANGUAGE SCOPE: en,zh,ja,multi                                                                              │
+│LANGUAGE SOURCE: https://huggingface.co/SupersonicLabs/Julia-1/tree/a85b127321d580d65176c89ced8273f305745d85│
+│LANGUAGE EVIDENCE: publisher multilingual scope (52 MASSIVE locales); independent per-language task quality │
+│unknown                                                                                                     │
+│QUALITY EVIDENCE: unknown                                                                                   │
+│SELECTION: task, language scope and preliminary host gates match; quality is unknown                        │
+│SOURCE: https://huggingface.co/ggml-org/Julia-1-GGUF/tree/1e6b48a6983d7467f8eedc2cb0d21267b5fc052d          │
+│LICENSE: Apache-2.0 contributions; mmBERT MIT; inherited Gemma tokenizer terms | REVISION:                  │
+│1e6b48a6983d7467f8eedc2cb0d21267b5fc052d                                                                    │
+│BINDING LIMITS: Fixed Julia Q8 and independent llama.cpp b11946 CPU server. Automatic native deployment;    │
+│canonical text, strict 512 row/256 head/48 option limits; upstream architecture context8192 is separate     │
+│research. Wrapper protocol reference is separate from author float parity and task quality; peak memory     │
+│unknown.                                                                                                    │
+│Enter opens deployment. READY runs the real flow; research stays blocked.                                   │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+┌ Status ────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│Pick: julia-1-gguf-q8-cpu (cpu) | Balanced                                                                  │
+│Enter deployment  v plan  i import  j/k move  Esc browse  q quit                                            │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────┘

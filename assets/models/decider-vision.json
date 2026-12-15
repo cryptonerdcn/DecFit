@@ -1,0 +1,61 @@
+{
+  "id": "decider-2b-vision-mps",
+  "repo": "Mapika/decider-2b-vision",
+  "revision": "863e290863655f1d6b69324d77d09ac972d21609",
+  "assets": [
+    {
+      "name": "model.safetensors",
+      "size": 4426558864,
+      "sha256": "ac99c16652524d0c6a8017c987efb8aeaca5050f0bf3c7a3d92b927a57ec17ec",
+      "kind": "safetensors"
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 19989493,
+      "sha256": "b6d27c11283798debbfbcb1bd3bbdbcebac6c9b20d0be0c5b79231c97de97501",
+      "kind": "tokenizer"
+    },
+    {
+      "name": "config.json",
+      "size": 2712,
+      "sha256": "5f3f3c430ad91ade79382728d2cd78d369d32bc3d00fbe67aae8852dad272aeb",
+      "kind": "metadata"
+    },
+    {
+      "name": "decider_config.json",
+      "size": 83,
+      "sha256": "60542f70aa972bcc3f3ecb8de3a9c4b7c0c7cba0437916d5ebd237b1e8a743b1",
+      "kind": "metadata"
+    },
+    {
+      "name": "generation_config.json",
+      "size": 116,
+      "sha256": "62153eb6c69f2e1f426beaa8002b7186437e949c7588167085df14e10e9c0a73",
+      "kind": "metadata"
+    },
+    {
+      "name": "processor_config.json",
+      "size": 1221,
+      "sha256": "9ad79dcc3fc51f5eaa519b43adcb3ff5b748a5a0af959237ad7b68b710b9e041",
+      "kind": "metadata"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 1273,
+      "sha256": "373d791501872a8e15fb6810b0ac44cc559c5d111be703355853380e7fa04033",
+      "kind": "metadata"
+    },
+    {
+      "name": "chat_template.jinja",
+      "size": 7755,
+      "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80",
+      "kind": "metadata"
+    },
+    {
+      "name": "README.md",
+      "size": 5920,
+      "sha256": "b1fe93c0abd9ea30860ef9b850567eca2d2766c5fbd76b03ab3dcb17275ebc55",
+      "kind": "metadata"
+    }
+  ]
+}

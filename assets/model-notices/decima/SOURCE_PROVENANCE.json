@@ -1,0 +1,30 @@
+{
+  "decima_repository": "https://huggingface.co/amyrmahdy/decima-base-clean/tree/a37e006fd4015c3c96176c341f3d6620f8a101f3",
+  "clean_config_backbone": "jhu-clsp/mmBERT-base",
+  "mmbert_repository": "https://huggingface.co/jhu-clsp/mmBERT-base/tree/c5955035435e2bf121cde7f3c8863ef52ff35d82",
+  "mmbert_card_declaration": "MIT; Tokenizer: Gemma 2",
+  "mmbert_training_configuration": "https://github.com/jhu-clsp/mmBERT/blob/108ffb376ad65c2512801bb88931933dcd286baf/configs/mmBERT-base.yaml",
+  "tokenizer_source_parameter": "tokenizer_name: google/gemma-2-9b",
+  "tokenizer_comparison": {
+    "mmbert_revision": "c5955035435e2bf121cde7f3c8863ef52ff35d82",
+    "mmbert_tokenizer_sha256": "197d4cc5406ee12cc50c8b5511f2393cc32d9db321545979ce041c1199178356",
+    "decima_tokenizer_sha256": "d941237f7b665542273cd22102ae14fdacf54d3aaf0bd45da55022c46b4cc006",
+    "semantic_tokenizer_sections_equal": {
+      "model": false,
+      "normalizer": true,
+      "pre_tokenizer": false,
+      "post_processor": true,
+      "decoder": true,
+      "added_tokens": false
+    },
+    "vocab_size": 256000,
+    "vocabulary_equal": true,
+    "merges_equal_after_serialization_normalization": true,
+    "added_ids_and_text_equal": true,
+    "note": "Differences include old/new tokenizers serialization and special-token lstrip flags; no full runtime equivalence or original Google byte equality claim"
+  },
+  "google_terms_source": "https://ai.google.dev/gemma/terms",
+  "terms_last_modified": "2026-04-01",
+  "retained_legal_text_snapshot": "https://huggingface.co/vllm-sr/Vela-2.0-0.3B/tree/d6f03aa9baca4f9017fa8f8e9c2764d3bed3f409/LICENSES/gemma",
+  "scope": "inherited tokenizer material; not a claim that all Decima weights are Gemma weights or that the tokenizer is byte-identical to original Google files"
+}
