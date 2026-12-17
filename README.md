@@ -8,25 +8,73 @@
 
 <p align="center">
   <a href="#get-decfit">Get DecFit</a> ·
-  <a href="https://raw.githubusercontent.com/cryptonerdcn/DecFit/main/demo/DecFit-Beat.zip">Download the game</a> ·
+  <a href="#local-api">Local API</a> ·
+  <a href="#compare-models">Compare models</a> ·
   <a href="docs/README.md">Docs</a> ·
   <a href="README_cn.md">简体中文</a>
 </p>
 
+DecFit is a command-line tool for local decision models. Your application can use these models to choose an action, rank search results or classify text with your own labels.
+
+DecFit checks your devices, available memory and task requirements before you download a model. See which models you can deploy, then [compare speed and accuracy on your own data](#compare-models).
+
 <p align="center">
-  <a href="docs/guides/beat.md"><img src="demo/beat-preview.webp" width="416" alt="DecFit Beat. Coba plays the red and blue drums and skips bombs at 128 BPM."></a>
+  <a href="docs/guides/tui-spec.md"><img src="docs/brand/browse.svg" width="780" alt="DecFit terminal example. Coba is selected in the list of models available for deployment on an M4 Pro."></a>
 </p>
 
-<p align="center"><strong>65 notes. 4 bombs. No misses.</strong><br>
-Coba 150M on an Apple M4 Pro CPU · 40.9 ms median per local API request</p>
+## Get DecFit
 
-## Play DecFit Beat
+Use the [one-command installer](docs/guides/one-line-install.md) or a complete **v0.1.0** archive. You need no compiler, Python environment or administrator access.
 
-[Download the ZIP](https://raw.githubusercontent.com/cryptonerdcn/DecFit/main/demo/DecFit-Beat.zip), extract all files and open `index.html` in a browser. The game runs offline. You can also open [demo/beat/index.html](demo/beat/index.html) from a local checkout.
+| Platform | Download | Run after extraction |
+| --- | --- | --- |
+| [macOS · Apple Silicon](docs/platforms/mac-support-matrix.md) | [tar.gz](https://github.com/cryptonerdcn/DecFit/releases/download/v0.1.0/decfit-0.1.0-macos-arm64.tar.gz) | `./bin/decfit` |
+| [Windows · x64](docs/platforms/windows-support-matrix.md) | [ZIP](https://github.com/cryptonerdcn/DecFit/releases/download/v0.1.0/decfit-0.1.0-windows-x86_64.zip) | `.\decfit.exe` |
+| [Linux · x86-64](docs/platforms/linux-support-matrix.md) | [tar.gz](https://github.com/cryptonerdcn/DecFit/releases/download/v0.1.0/decfit-0.1.0-linux-x86_64.tar.gz) | `./bin/decfit` |
 
-- **Play** a 15-second round. Press **D** for red and **F** for blue, or tap the drums. Skip the bombs.
-- **Coba replay** shows the run above. The game sent one text cue at a time to DecFit. Coba chose `left`, `right` or `wait`. It had no access to the screen, music or future notes.
-- **Load run** lets you see how Coba did on your CPU. Run the commands below first.
+[Check the SHA-256](docs/guides/getting-started.md) against the [release notes](https://github.com/cryptonerdcn/DecFit/releases/tag/v0.1.0). Extract all files into a private folder. The builds have no publisher signature or Apple notarization. Linux requires glibc 2.39 or later, AVX2 and FMA.
+
+Start DecFit and select a `READY` model. Press **3** and then **Enter**. DecFit downloads and verifies the files, starts the service and runs inference. When the check passes, the terminal shows the local API address.
+
+Press **a** to send a request, **s** to stop the service or **q** to leave it running. [Terminal guide](docs/guides/tui-spec.md)
+
+<p align="center">
+  <a href="#demo"><img src="demo/beat-preview.webp" width="336" alt="Coba hits all 65 notes on two drums through the DecFit local API."></a>
+</p>
+
+<p align="center">Left drum, right drum or wait? The game calls the DecFit local API to let Coba 150M choose.<br>
+M4 Pro CPU · 65 of 65 notes hit · 40.9 ms median per request in this run · <a href="#demo">Try the demo</a></p>
+
+## Local API
+
+The default address is `https://127.0.0.1:11436`. The CLI handles authentication. Run `decfit api-example` for a curl or PowerShell example. If `decfit` is not on your `PATH`, use the executable path from the installation table.
+
+After the first download, add `--offline` before `up` to restart the model from the cache.
+
+| Task | Example models | Endpoint |
+| --- | --- | --- |
+| Choose an action, check a statement or score an item | Coba, Decima, Laya, Decider | `/v1/systemone` |
+| Rank search results | MiniLM, BGE | `/v1/rerank` |
+| Classify text with your own labels | ModernBERT | `/v1/classify` |
+| Extract spans from text | Vela | `/v1/extract` |
+| Choose an answer about one image | Decider Vision on Apple Silicon | `/v1/vision/choice` |
+
+[Models and devices](docs/models/model-selection.md) · [API examples](docs/reference/specialist-api.md) · [Authentication](docs/reference/local-api-security.md)
+
+## Compare models
+
+Run `decfit example --suite --output suite.json` to create a sample file. Replace the examples with your inputs and expected answers. In the model browser, press **i** to import the file, then **c** to start the comparison.
+
+DecFit runs eligible CPU models one at a time. Compare latency and accuracy, review the cases each model missed and select a model to deploy. [Comparison guide](docs/models/task-comparison.md) · [Local benchmarks](docs/models/benchmark-evidence.md)
+
+## Demo
+
+**DecFit Beat** is a 15-second rhythm game. [Download the ZIP](https://raw.githubusercontent.com/cryptonerdcn/DecFit/main/demo/DecFit-Beat.zip), extract all files and open `index.html` in a browser. If you cloned the repository, open [demo/beat/index.html](demo/beat/index.html) on your computer.
+
+- Select **Play**. Press **D** for red and **F** for blue, or tap the drums. Skip the bombs.
+- Select **Coba replay** to watch the recorded run. The model received one text cue at a time. It had no access to the screen, music or future notes.
+
+Both options work offline without DecFit. To test your CPU, run a new round with Coba.
 
 <details>
 <summary><strong>Run Coba on your computer</strong></summary>
@@ -53,38 +101,10 @@ $dfbin = "$HOME\Downloads\decfit-0.1.0-windows-x86_64\decfit.exe"
 
 Select **Load run** and open the new `beat-*.json`. Each hit counts when the reply arrives. The scripts start the CLI for each request. That time counts, so the score can differ from the original direct API run.
 
-[Game rules and setup](docs/guides/beat.md) · [Game source](demo/beat/)
-
 </details>
 
-## Get DecFit
+[Game rules and setup](docs/guides/beat.md) · [Game source](demo/beat/)
 
-DecFit checks your hardware before you download a model. You can [compare speed and accuracy on your own examples](docs/models/task-comparison.md), then deploy the model you choose. DecFit checks the files, starts the runtime and runs inference before it reports success.
-
-Use the [one-command installer](docs/guides/one-line-install.md) or a complete **v0.1.0** archive. You need no compiler, Python environment or administrator access.
-
-| Platform | Download | Run after extraction |
-| --- | --- | --- |
-| [macOS · Apple Silicon](docs/platforms/mac-support-matrix.md) | [tar.gz](https://github.com/cryptonerdcn/DecFit/releases/download/v0.1.0/decfit-0.1.0-macos-arm64.tar.gz) | `./bin/decfit` |
-| [Windows · x64](docs/platforms/windows-support-matrix.md) | [ZIP](https://github.com/cryptonerdcn/DecFit/releases/download/v0.1.0/decfit-0.1.0-windows-x86_64.zip) | `.\decfit.exe` |
-| [Linux · x86-64](docs/platforms/linux-support-matrix.md) | [tar.gz](https://github.com/cryptonerdcn/DecFit/releases/download/v0.1.0/decfit-0.1.0-linux-x86_64.tar.gz) | `./bin/decfit` |
-
-[Check the SHA-256](docs/guides/getting-started.md) against the [release notes](https://github.com/cryptonerdcn/DecFit/releases/tag/v0.1.0). Extract all files into a private folder. The builds have no publisher signature or Apple notarization. Linux requires glibc 2.39 or later, AVX2 and FMA.
-
-Select a `READY` model. Press **3** and then **Enter** to deploy it. Press **a** to send a request, **s** to stop the service or **q** to leave it running. [Terminal guide](docs/guides/tui-spec.md)
-
-## Local API
-
-The CLI handles authentication for `https://127.0.0.1:11436`. Run `decfit api-example` for a curl or PowerShell example. After the first download, use `--offline` before `up` to reuse cached files.
-
-| Task | Example models | Endpoint |
-| --- | --- | --- |
-| Choose an action, check a statement or score an item | Coba, Decima, Laya, Decider | `/v1/systemone` |
-| Rank search results | MiniLM, BGE | `/v1/rerank` |
-| Classify text with your own labels | ModernBERT | `/v1/classify` |
-| Extract spans from text | Vela | `/v1/extract` |
-| Choose an answer about one image | Decider Vision on Apple Silicon | `/v1/vision/choice` |
-
-[Model support](docs/models/model-selection.md) depends on the task and device. Only `READY` configurations can deploy. A game score applies to that chart and run. Use [local measurements](docs/models/benchmark-evidence.md) for your workload.
+---
 
 [Documentation](docs/README.md) · [API access](docs/reference/local-api-security.md) · [Security](SECURITY.md) · [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
