@@ -1,6 +1,6 @@
 # Decima clean：三平台原生验收
 
-[English](decima-clean-cross-platform-2026-10-23.md)
+[文档目录](../README_cn.md) · [English](decima-clean-cross-platform-2026-10-23.md)
 
 日期：2026-10-23。本记录新增 `decima-base-clean-int8-onnx-cpu` 和 `decima-base-clean-fp32-onnx-cpu` 两条本地决定路线，使用 Rust 和固定 ONNX Runtime 1.30.0 CPU provider。产品无需准备 Python 环境或编译器。[机器可读证据](decima-clean-cross-platform-2026-10-23.json)分开记录数值对照构建、最终已安装包、早期空缓存检查和失败对照。旧证据保留原构建身份。
 

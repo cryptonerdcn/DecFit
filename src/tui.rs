@@ -1,4 +1,4 @@
-//! Local decision model TUI. See docs/tui-spec.md.
+//! Local decision model TUI. See docs/guides/tui-spec.md.
 
 use std::io::{self, IsTerminal, Read, Seek, SeekFrom};
 use std::path::{Path, PathBuf};

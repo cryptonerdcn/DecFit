@@ -6,6 +6,8 @@
 .DS_Store
 __pycache__/
 /:memory:.ses
+/beat-*.json
+/demo/beat/beat-*.json
 
 /docs/linux-development-handoff-2026-10-06.md
 /docs/evidence/linux-host-2026-10-06.json

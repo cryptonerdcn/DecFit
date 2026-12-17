@@ -20,9 +20,9 @@ DecFit 安装模型数据，并以当前用户权限执行 native 库或固定 w
 
 ## 安全边界
 
-- 默认 API 在 IPv4 loopback 上使用 HTTPS，自动管理私有本地证书、owner 凭据、服务身份证明和实例会话密钥。它不是共享多用户网络服务。参见[本地 API 访问](docs/local-api-security_cn.md)。
+- 默认 API 在 IPv4 loopback 上使用 HTTPS，自动管理私有本地证书、owner 凭据、服务身份证明和实例会话密钥。它不是共享多用户网络服务。参见[本地 API 访问](docs/reference/local-api-security_cn.md)。
 - worker 和 native 库属于受信任执行输入。过滤环境和设置离线标志不会建立 OS 安全沙箱。已经以同一 OS 用户运行的代码，可能具有相近的文件和进程访问权限。
 - 请把模型输出当作不可信数据。不能仅凭决定或分数授权执行命令、文件操作或访问。功能可用和上游一致性不能证明校准、抵抗对抗输入或没有模型后门。
-- benchmark/evaluation 记录和运行时日志可能包含私人输入或输出。请保密原始记录，只分享已检查的摘要。参见[安全控制和限制](docs/security_cn.md)。
+- benchmark/evaluation 记录和运行时日志可能包含私人输入或输出。请保密原始记录，只分享已检查的摘要。参见[安全控制和限制](docs/reference/security_cn.md)。
 
 已知依赖版本与利用路径分别检查。持续公告检查和秘密扫描是工程控制，不保证没有未知漏洞。不完整或失败的检查不能视为安全通过。

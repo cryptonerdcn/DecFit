@@ -69,7 +69,7 @@ def main():
                 tar.extractall(stage)
             (Path(stage) / "python").rename(python.parent.parent)
     if not python.exists() or digest(python) != identity["executable_sha256"]:
-        p.error("restore the fixed full CPython installation described in docs/mac-development.md")
+        p.error("restore the fixed full CPython installation described in docs/maintainers/mac-development.md")
     env = dict(os.environ, UV_CACHE_DIR=str(cache / "uv"),
                UV_PYTHON_DOWNLOADS="never", PYTHONDONTWRITEBYTECODE="1")
     if a.offline:

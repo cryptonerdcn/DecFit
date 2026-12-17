@@ -1,5 +1,7 @@
 # Decider Metal 与 Kev 自动批处理修正
 
+[文档目录](../README_cn.md) · [English](metal-safe-batch-m4pro-2026-10-03.md)
+
 历史测试日期为 2026 年 10 月 3 日。主机为 macOS 27、M4 Pro、48 GiB 内存。
 
 ## 结果与支持范围

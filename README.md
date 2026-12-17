@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/brand/decfit.svg" width="92" height="92" alt="">
+  <img src="docs/brand/decfit.svg" width="72" height="72" alt="">
 </p>
 
 <h1 align="center">DecFit</h1>
@@ -8,76 +8,83 @@
 
 <p align="center">
   <a href="#get-decfit">Get DecFit</a> ·
-  <a href="#try-a-decision">Try a decision</a> ·
-  <a href="docs/task-comparison.md">Compare models</a> ·
-  <a href="docs/local-api-security.md">API access</a> ·
+  <a href="https://raw.githubusercontent.com/cryptonerdcn/DecFit/main/demo/DecFit-Beat.zip">Download the game</a> ·
+  <a href="docs/README.md">Docs</a> ·
   <a href="README_cn.md">简体中文</a>
 </p>
 
-Should a support ticket go to billing or shipping? Which search result best answers a question? DecFit runs small models on your own hardware and returns structured JSON your application can use.
-
 <p align="center">
-  <img src="docs/brand/browse.svg" width="780" alt="Model browser example on an Apple M4 Pro. Coba is selected. Julia, Decima and Vela also fit this sample host.">
+  <a href="docs/guides/beat.md"><img src="demo/beat-preview.webp" width="416" alt="DecFit Beat. Coba plays the red and blue drums and skips bombs at 128 BPM."></a>
 </p>
 
-- **Choose by task and hardware.** Check memory, disk space, devices and input limits before you download a model.
-- **Deploy from the terminal.** DecFit verifies the downloads, sets up the runtime and runs real inference before it reports success.
-- **Compare on your own data.** Give DecFit labeled cases and see where the models disagree. Measure speed on the computer that will run them.
+<p align="center"><strong>65 notes. 4 bombs. No misses.</strong><br>
+Coba 150M on an Apple M4 Pro CPU · 40.9 ms median per local API request</p>
+
+## Play DecFit Beat
+
+[Download the ZIP](https://raw.githubusercontent.com/cryptonerdcn/DecFit/main/demo/DecFit-Beat.zip), extract all files and open `index.html` in a browser. The game runs offline. You can also open [demo/beat/index.html](demo/beat/index.html) from a local checkout.
+
+- **Play** a 15-second round. Press **D** for red and **F** for blue, or tap the drums. Skip the bombs.
+- **Coba replay** shows the run above. The game sent one text cue at a time to DecFit. Coba chose `left`, `right` or `wait`. It had no access to the screen, music or future notes.
+- **Load run** lets you see how Coba did on your CPU. Run the commands below first.
+
+<details>
+<summary><strong>Run Coba on your computer</strong></summary>
+
+[Get DecFit](#get-decfit). Open a terminal in the game folder next to `index.html`. Set the path to your DecFit executable. The first run downloads about 67 MB of model files. If Coba is already running, skip `up` and `stop`.
+
+**macOS or Linux** with Perl and the default DecFit installation
+
+```sh
+dfbin="$HOME/.local/decfit/bin/decfit"
+"$dfbin" --model coba-150m-ternary-onnx-cpu --device cpu up
+perl play.pl "$dfbin"
+"$dfbin" stop
+```
+
+**Windows PowerShell 5.1** with the complete DecFit ZIP extracted under Downloads
+
+```powershell
+$dfbin = "$HOME\Downloads\decfit-0.1.0-windows-x86_64\decfit.exe"
+& $dfbin --model coba-150m-ternary-onnx-cpu --device cpu up
+.\play.ps1 -DecFit $dfbin
+& $dfbin stop
+```
+
+Select **Load run** and open the new `beat-*.json`. Each hit counts when the reply arrives. The scripts start the CLI for each request. That time counts, so the score can differ from the original direct API run.
+
+[Game rules and setup](docs/guides/beat.md) · [Game source](demo/beat/)
+
+</details>
 
 ## Get DecFit
 
-Look for **v0.1.0** in [GitHub Releases](https://github.com/cryptonerdcn/DecFit/releases). Use the [one-command installer](docs/one-line-install.md) when the release lists it, or download the complete archive below. No Python, Rust, Docker or administrator access is required.
+DecFit checks your hardware before you download a model. You can [compare speed and accuracy on your own examples](docs/models/task-comparison.md), then deploy the model you choose. DecFit checks the files, starts the runtime and runs inference before it reports success.
 
-| Platform | Archive in the release | Run after extraction |
+Use the [one-command installer](docs/guides/one-line-install.md) or a complete **v0.1.0** archive. You need no compiler, Python environment or administrator access.
+
+| Platform | Download | Run after extraction |
 | --- | --- | --- |
-| [macOS · Apple Silicon](docs/mac-support-matrix.md) | `decfit-0.1.0-macos-arm64.tar.gz` | `./bin/decfit` |
-| [Windows · x64](docs/windows-support-matrix.md) | `decfit-0.1.0-windows-x86_64.zip` | `.\decfit.exe` |
-| [Linux · x86-64](docs/linux-support-matrix.md) | `decfit-0.1.0-linux-x86_64.tar.gz` | `./bin/decfit` |
+| [macOS · Apple Silicon](docs/platforms/mac-support-matrix.md) | [tar.gz](https://github.com/cryptonerdcn/DecFit/releases/download/v0.1.0/decfit-0.1.0-macos-arm64.tar.gz) | `./bin/decfit` |
+| [Windows · x64](docs/platforms/windows-support-matrix.md) | [ZIP](https://github.com/cryptonerdcn/DecFit/releases/download/v0.1.0/decfit-0.1.0-windows-x86_64.zip) | `.\decfit.exe` |
+| [Linux · x86-64](docs/platforms/linux-support-matrix.md) | [tar.gz](https://github.com/cryptonerdcn/DecFit/releases/download/v0.1.0/decfit-0.1.0-linux-x86_64.tar.gz) | `./bin/decfit` |
 
-Check the [SHA-256](docs/getting-started.md) before you extract the archive. Keep the files together. These builds have no publisher signature or Apple notarization. Linux requires glibc 2.39 or later, AVX2 and FMA.
+[Check the SHA-256](docs/guides/getting-started.md) against the [release notes](https://github.com/cryptonerdcn/DecFit/releases/tag/v0.1.0). Extract all files into a private folder. The builds have no publisher signature or Apple notarization. Linux requires glibc 2.39 or later, AVX2 and FMA.
 
-**In the terminal**, highlight a `READY` model, press `3` and then `Enter`. On the Service page, press `a` to send a sample request. Press `s` to stop the service or `q` to leave it running. [Keyboard guide](docs/tui-spec.md)
+Select a `READY` model. Press **3** and then **Enter** to deploy it. Press **a** to send a request, **s** to stop the service or **q** to leave it running. [Terminal guide](docs/guides/tui-spec.md)
 
-## Try a decision
+## Local API
 
-Route a refund request with **Coba 150M**. This English example uses ONNX Runtime on the CPU. The first run downloads about 67 MB of model files. Run these commands in the extracted directory. On Windows, replace `./bin/decfit` with `.\decfit.exe`.
+The CLI handles authentication for `https://127.0.0.1:11436`. Run `decfit api-example` for a curl or PowerShell example. After the first download, use `--offline` before `up` to reuse cached files.
 
-```sh
-./bin/decfit --model coba-150m-ternary-onnx-cpu up
-./bin/decfit --model coba-150m-ternary-onnx-cpu request
-```
-
-The built-in request asks the model to choose between `refund` and `other` for “A customer asks for a refund.” On an M4 Pro, the response included these fields. Your app can read `answers.intent.choice` to route the ticket.
-
-```json
-{"answers":{"intent":{"type":"choice","choice":"refund"}}}
-```
-
-### Try your own text
-
-```sh
-./bin/decfit --model coba-150m-ternary-onnx-cpu example --output ticket.json
-# Edit ticket.json to try your own text and labels.
-./bin/decfit --model coba-150m-ternary-onnx-cpu request --file ticket.json
-./bin/decfit stop
-```
-
-The CLI handles authentication for `https://127.0.0.1:11436`. Run `api-example` in place of `request` to get a curl or PowerShell example. Once the files are cached, add `--offline` before `up` to restart without downloads.
-
-## Pick a model with your own tickets
-
-Run `./bin/decfit example --suite --output suite.json` to generate [six sample tickets](assets/examples/support-triage-suite.json). Replace them with your own cases and expected answers. Press `i` in the model browser to import the file, then `c` to compare. DecFit downloads and runs eligible CPU models one at a time. [Metrics and download scope](docs/task-comparison.md)
-
-## What can you run?
-
-| Task | Example models | Local endpoint |
+| Task | Example models | Endpoint |
 | --- | --- | --- |
-| Choose a label, check a statement or score an item | Coba, Decima, Laya, Decider | `/v1/systemone` |
+| Choose an action, check a statement or score an item | Coba, Decima, Laya, Decider | `/v1/systemone` |
 | Rank search results | MiniLM, BGE | `/v1/rerank` |
 | Classify text with your own labels | ModernBERT | `/v1/classify` |
 | Extract spans from text | Vela | `/v1/extract` |
 | Choose an answer about one image | Decider Vision on Apple Silicon | `/v1/vision/choice` |
 
-Each model supports specific tasks and devices. `READY` means DecFit can deploy that configuration. Research entries show other candidates and their sources. Quality and speed stay `unknown` until you have matching evidence.
+[Model support](docs/models/model-selection.md) depends on the task and device. Only `READY` configurations can deploy. A game score applies to that chart and run. Use [local measurements](docs/models/benchmark-evidence.md) for your workload.
 
-[Quick start](docs/getting-started.md) · [Task examples](docs/specialist-api.md) · [Local benchmarks](docs/benchmark-evidence.md) · [Security](SECURITY.md) · [License](LICENSE) · [Model and runtime licenses](THIRD_PARTY_NOTICES.md)
+[Documentation](docs/README.md) · [API access](docs/reference/local-api-security.md) · [Security](SECURITY.md) · [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)

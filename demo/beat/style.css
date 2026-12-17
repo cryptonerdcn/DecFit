@@ -1,0 +1,48 @@
+:root {color-scheme:dark;font:16px/1.5 system-ui,sans-serif;color:#faf8ff;background:#100d23}
+* {box-sizing:border-box}
+body {margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at 30% 47%,#38225c 0%,transparent 66%)}
+main {width:min(94vw,1140px,calc(92svh + 370px));display:grid;grid-template-columns:minmax(0,1fr) minmax(305px,33%);gap:20px clamp(25px,5vw,76px);padding:20px 0 36px}
+header,h1,.commands {display:flex;align-items:center}
+header {grid-column:1/-1;gap:9px}
+h1 {margin:0 auto 0 0;letter-spacing:-1px;font-size:28px;font-weight:900}
+svg {width:40px;margin-right:7px}
+em {color:#ffdc55;margin-left:6px}
+button,summary {color:inherit;cursor:pointer;font:inherit;font-weight:700}
+button {background:#292442;border:1px solid #554d76;border-radius:13px;padding:13px 14px;touch-action:manipulation}
+button:disabled {opacity:.52;cursor:default}
+button:hover:enabled {filter:brightness(1.18)}
+button:focus-visible,summary:focus-visible {outline:3px solid #58dcff;outline-offset:3px}
+header button {font-size:14px;padding:8px 14px}
+.arena {position:relative;border-radius:4%;box-shadow:0 20px 76px #07051b77;overflow:hidden;outline:1px solid #64588c;align-self:center}
+canvas {width:100%;display:block;aspect-ratio:1}
+#pads {position:absolute;inset:15% 0 0;display:flex}
+#pads button {width:50%;background:none;border:0;border-radius:0;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+#pads button:focus-visible {outline-offset:-4px}
+#deck {align-self:center}
+.tempo {color:#c4b4fe;letter-spacing:.12em;font-weight:800;font-size:14px;margin:0}
+.tempo b {color:#fd806e;padding:0 5px}
+h2 {line-height:1.12;font-size:clamp(33px,4.5vw,53px);letter-spacing:-.04em;margin:12px 0 20px}
+#hint,#details,output {color:#c5c1db}
+#hint {font-size:17px}
+.commands {flex-wrap:wrap;gap:10px;margin-top:28px}
+.commands button {flex:1 0 40%;padding:13px 8px}
+#start {flex-basis:100%;background:#ffdf58;border-color:#ffdf58;color:#22143e;font-size:21px;font-weight:850}
+#load {background:none}
+output {display:block;font-size:14px;margin:14px 0;color:#9ee9f4}
+details {padding-top:10px;font-size:14px}
+summary {color:#f4d47b}
+#details {white-space:pre-line;overflow-wrap:anywhere}
+@media (max-width:790px) {
+  main {display:block;width:min(94vw,66svh,590px);padding:9px 0 20px}
+  header {margin-bottom:10px}
+  header button {padding:7px 9px;font-size:13px}
+  h1 {font-size:22px}
+  svg {width:34px}
+  #deck {padding:0 3px}
+  .tempo {display:none}
+  h2 {margin:15px 0 5px;font-size:26px}
+  #hint {font-size:14px;margin:4px 0}
+  .commands {margin-top:10px;gap:6px}
+  .commands button,#start {flex:1 1 auto;padding:10px 4px;font-size:14px}
+  output {margin:9px 0 0}
+}

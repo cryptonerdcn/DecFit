@@ -1,6 +1,6 @@
 # Decima clean: native three-platform acceptance
 
-[Chinese](decima-clean-cross-platform-2026-10-23_cn.md)
+[All docs](../README.md) · [简体中文](decima-clean-cross-platform-2026-10-23_cn.md)
 
 Date: 2026-10-23. This record adds two local decision bindings: `decima-base-clean-int8-onnx-cpu` and `decima-base-clean-fp32-onnx-cpu`. They use Rust and fixed ONNX Runtime 1.30.0, with the CPU provider. No product Python environment or compiler is required. The [machine-readable evidence](decima-clean-cross-platform-2026-10-23.json) separates numeric-reference builds, final installed packages, earlier empty-cache checks and failure controls. Older evidence keeps its original build identity.
 

@@ -1,5 +1,7 @@
 # P2-C：Decider Metal 数值研究
 
+[文档目录](../README_cn.md) · [English](decider-metal-p2c-2026-10-04.md)
+
 研究始于2026-10-04，收尾于2026-10-05。设备限定macOS 27 / Apple M4 Pro / 48 GiB。
 
 ## 已得到的结果

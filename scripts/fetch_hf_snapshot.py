@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download selected fixed Hub files; see docs/maintainer-downloads.md."""
+"""Download selected fixed Hub files; see docs/maintainers/maintainer-downloads.md."""
 import argparse
 from pathlib import Path
 from maintainer_download import fetch_fixed

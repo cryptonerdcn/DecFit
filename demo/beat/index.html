@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; media-src 'self' file:; style-src 'self' file:; script-src 'self' file:">
+<title>DecFit Beat</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="chart.js"></script>
+<script defer src="replay.js"></script>
+<script defer src="game.js"></script>
+<script defer src="stage.js"></script>
+</head>
+<body>
+<main>
+  <header>
+    <h1><svg aria-hidden="true" viewBox="0 0 128 128"><path fill="#ff6746" d="M12 10h48a54 54 0 0 1 0 108H12z"/><path fill="#142033" d="M12 28h48a36 36 0 0 1 0 72H12z"/><path fill="#fff9f1" d="m31 42 23 22-23 22-8-8 15-14-15-14z"/><path fill="#ff7956" d="M54 75h23v10H54z"/></svg>DecFit <em>Beat</em></h1>
+    <button id="mute" aria-pressed="false">Sound on</button>
+    <button id="language">中文</button>
+  </header>
+  <section class="arena">
+    <canvas width="1080" height="1080" id="stage" aria-label="Rhythm game"></canvas>
+    <div id="pads"><button id="left" aria-label="Left drum"></button><button id="right" aria-label="Right drum"></button></div>
+  </section>
+  <section id="deck">
+    <p class="tempo">128 BPM <b>•</b> 15 s</p>
+    <h2 id="heading">Hit all 65 notes</h2>
+    <p id="hint"></p>
+    <div class="commands">
+      <button id="start" disabled>Play</button>
+      <button id="replay" disabled>Watch Coba</button>
+      <button id="load" disabled>Load a run</button>
+      <input id="file" type="file" accept=".json,application/json" hidden>
+    </div>
+    <output aria-live="polite" id="status"></output>
+    <details id="guide">
+      <summary id="about">Run Coba on your CPU</summary>
+      <p id="details"></p>
+    </details>
+  </section>
+  <audio id="track" preload="auto" src="beat.mp3"></audio>
+</main>
+</body>
+</html>

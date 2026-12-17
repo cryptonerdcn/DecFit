@@ -1,7 +1,6 @@
 # P2-C: Decider Metal Numerical Study
 
-Chinese
-
+[All docs](../README.md) · [简体中文](decider-metal-p2c-2026-10-04_cn.md)
 
 The research started with 2026-10-04 and ended with 2026-10-05. Device limited to macOS 27 / Apple M4 Pro / 48 GiB.
 

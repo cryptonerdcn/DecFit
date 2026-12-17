@@ -283,7 +283,7 @@ pub const COREML_LIMITS: DecisionLimits = DecisionLimits {
     request_encoded_tokens: None,
     inference_seconds: None,
     overflow: "unknown",
-    source: "docs/tui-spec.md; assets/coreml/worker.py",
+    source: "docs/guides/tui-spec.md; assets/coreml/worker.py",
 };
 pub const BRANCH_LIMITS: DecisionLimits = DecisionLimits {
     context_tokens: Some(3072),

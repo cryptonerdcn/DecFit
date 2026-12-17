@@ -1,7 +1,6 @@
 # Decider Metal and Kev automatic batch correction
 
-Chinese
-
+[All docs](../README.md) · [简体中文](metal-safe-batch-m4pro-2026-10-03_cn.md)
 
 Historical test on October 3, 2026. The host was an Apple M4 Pro with macOS 27 and 48 GiB of memory.
 
